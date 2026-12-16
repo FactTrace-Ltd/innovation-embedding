@@ -1,0 +1,275 @@
+{
+  "schema_version": "factual-geometry-fixture/1",
+  "description": "Curated 8-claim sanity fixture spanning short (<25 tok) and multi-slot (40-80 tok) scientific claims, surface vs. context Consensus rewrites, and all 7 Conflict mutation types.",
+  "claims": [
+    {
+      "seed_id": "FG-01",
+      "source_text": "Treatment reduced 30-day hospital readmission by 25% compared with standard care.",
+      "consensus": [
+        {
+          "variant_id": "FG-01-S1",
+          "subtype": "surface",
+          "text": "Compared with usual care, the intervention lowered 30-day hospital readmissions by a quarter."
+        },
+        {
+          "variant_id": "FG-01-S2",
+          "subtype": "surface",
+          "text": "Thirty-day hospital readmission dropped by 25 percent in the treated group relative to standard care."
+        },
+        {
+          "variant_id": "FG-01-C1",
+          "subtype": "context",
+          "text": "In the multicenter randomized inpatient trial of adults discharged after heart failure across twelve European hospitals, treatment reduced 30-day hospital readmission by 25% compared with standard care."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-01-X1",
+          "conflict_type": "Number",
+          "text": "Treatment reduced 30-day hospital readmission by 25 percentage points compared with standard care."
+        },
+        {
+          "variant_id": "FG-01-X2",
+          "conflict_type": "Direction",
+          "text": "Treatment increased 30-day hospital readmission by 25% compared with standard care."
+        },
+        {
+          "variant_id": "FG-01-X3",
+          "conflict_type": "Certainty",
+          "text": "Treatment may have reduced 30-day hospital readmission by 25% compared with standard care."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-02",
+      "source_text": "Sixty-two percent of patients achieved sustained remission at week 12.",
+      "consensus": [
+        {
+          "variant_id": "FG-02-S1",
+          "subtype": "surface",
+          "text": "At week 12, 62% of enrolled patients reached sustained remission."
+        },
+        {
+          "variant_id": "FG-02-C1",
+          "subtype": "context",
+          "text": "Among adults with moderate-to-severe ulcerative colitis evaluated in the phase 3 open-label extension cohort, 62% of patients achieved sustained clinical remission at week 12."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-02-X1",
+          "conflict_type": "Number",
+          "text": "Seventy-one percent of patients achieved sustained remission at week 12."
+        },
+        {
+          "variant_id": "FG-02-X2",
+          "conflict_type": "Scope",
+          "text": "Sixty-two percent of patients achieved sustained remission at week 24."
+        },
+        {
+          "variant_id": "FG-02-X3",
+          "conflict_type": "Attribution",
+          "text": "Prior work reported that 62% of patients achieved sustained remission at week 12."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-03",
+      "source_text": "Higher serum vitamin D was significantly associated with lower systolic blood pressure (p = 0.004).",
+      "consensus": [
+        {
+          "variant_id": "FG-03-S1",
+          "subtype": "surface",
+          "text": "Elevated serum vitamin D levels correlated significantly with reduced systolic blood pressure (p = 0.004)."
+        },
+        {
+          "variant_id": "FG-03-C1",
+          "subtype": "context",
+          "text": "In the longitudinal Nordic population cohort adjusting for age, body mass index, and season of blood draw, higher serum vitamin D was significantly associated with lower systolic blood pressure (p = 0.004)."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-03-X1",
+          "conflict_type": "Significance",
+          "text": "Higher serum vitamin D was not significantly associated with lower systolic blood pressure (p = 0.24)."
+        },
+        {
+          "variant_id": "FG-03-X2",
+          "conflict_type": "Causal wording",
+          "text": "Higher serum vitamin D significantly lowered systolic blood pressure (p = 0.004)."
+        },
+        {
+          "variant_id": "FG-03-X3",
+          "conflict_type": "Direction",
+          "text": "Higher serum vitamin D was significantly associated with higher systolic blood pressure (p = 0.004)."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-04",
+      "source_text": "Drip irrigation increased tomato marketable yield across all four experimental seasons.",
+      "consensus": [
+        {
+          "variant_id": "FG-04-S1",
+          "subtype": "surface",
+          "text": "Marketable tomato yield rose under drip irrigation in every one of the four trial seasons."
+        },
+        {
+          "variant_id": "FG-04-C1",
+          "subtype": "context",
+          "text": "In open-field agronomic trials on sandy loam soil in Murcia comparing water-saving schedules, drip irrigation increased tomato marketable yield across all four experimental seasons."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-04-X1",
+          "conflict_type": "Scope",
+          "text": "Drip irrigation increased tomato marketable yield in two of the four experimental seasons."
+        },
+        {
+          "variant_id": "FG-04-X2",
+          "conflict_type": "Direction",
+          "text": "Drip irrigation decreased tomato marketable yield across all four experimental seasons."
+        },
+        {
+          "variant_id": "FG-04-X3",
+          "conflict_type": "Certainty",
+          "text": "Drip irrigation appeared to increase tomato marketable yield across all four experimental seasons."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-05",
+      "source_text": "In a randomized double-blind placebo-controlled trial of 418 adults aged 50 to 75 with stage 2 hypertension across 14 outpatient clinics over 24 weeks, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 8.4 mmHg compared with placebo (95% CI 6.1 to 10.7, p < 0.001).",
+      "consensus": [
+        {
+          "variant_id": "FG-05-S1",
+          "subtype": "surface",
+          "text": "Over 24 weeks in a double-blind randomized trial enrolling 418 adults aged 50-75 with stage 2 hypertension at 14 outpatient centers, once-daily 10 mg oral compound X lowered mean seated systolic blood pressure by 8.4 mmHg versus placebo (95% CI 6.1-10.7, p < 0.001)."
+        },
+        {
+          "variant_id": "FG-05-C1",
+          "subtype": "context",
+          "text": "As part of the Phase III CARDIO-BETA program using standardized automated oscillometric cuffs after five minutes of rest and intention-to-treat mixed modeling, this 24-week double-blind placebo-controlled trial of 418 adults aged 50 to 75 with stage 2 hypertension across 14 outpatient clinics showed daily oral 10 mg compound X reduced mean seated systolic blood pressure by 8.4 mmHg versus placebo (95% CI 6.1 to 10.7, p < 0.001)."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-05-X1",
+          "conflict_type": "Number",
+          "text": "In a randomized double-blind placebo-controlled trial of 418 adults aged 50 to 75 with stage 2 hypertension across 14 outpatient clinics over 24 weeks, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 4.8 mmHg compared with placebo (95% CI 6.1 to 10.7, p < 0.001)."
+        },
+        {
+          "variant_id": "FG-05-X2",
+          "conflict_type": "Significance",
+          "text": "In a randomized double-blind placebo-controlled trial of 418 adults aged 50 to 75 with stage 2 hypertension across 14 outpatient clinics over 24 weeks, daily oral 10 mg compound X did not significantly reduce mean seated systolic blood pressure compared with placebo (p = 0.14)."
+        },
+        {
+          "variant_id": "FG-05-X3",
+          "conflict_type": "Scope",
+          "text": "In a randomized double-blind placebo-controlled trial of 418 adults aged 50 to 75 with stage 2 hypertension across 14 outpatient clinics over 24 weeks, daily oral 20 mg compound X reduced mean seated systolic blood pressure by 8.4 mmHg compared with placebo (95% CI 6.1 to 10.7, p < 0.001)."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-06",
+      "source_text": "Across 1,240 community-dwelling older adults followed for 5 years in three urban districts, baseline plasma neurofilament light chain concentration was positively correlated with annual cognitive decline score relative to age-matched low-biomarker peers (r = 0.42, p < 0.001), after adjusting for education and APOE genotype.",
+      "consensus": [
+        {
+          "variant_id": "FG-06-S1",
+          "subtype": "surface",
+          "text": "In 1,240 community-dwelling elderly participants tracked over five years across three metropolitan districts, baseline plasma NfL levels correlated positively with yearly cognitive decline compared to age-matched low-biomarker controls (r = 0.42, p < 0.001) after controlling for education and APOE status."
+        },
+        {
+          "variant_id": "FG-06-C1",
+          "subtype": "context",
+          "text": "Within the longitudinal METRO-AGING prospective cohort using ultrasensitive single-molecule array assays and repeated Montreal Cognitive Assessment batteries across 1,240 community-dwelling older adults followed for 5 years in three urban districts, baseline plasma neurofilament light chain concentration was positively correlated with annual cognitive decline score relative to age-matched low-biomarker peers (r = 0.42, p < 0.001) after adjusting for education and APOE genotype."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-06-X1",
+          "conflict_type": "Causal wording",
+          "text": "Across 1,240 community-dwelling older adults followed for 5 years in three urban districts, baseline plasma neurofilament light chain concentration drove annual cognitive decline score relative to age-matched low-biomarker peers (r = 0.42, p < 0.001), after adjusting for education and APOE genotype."
+        },
+        {
+          "variant_id": "FG-06-X2",
+          "conflict_type": "Direction",
+          "text": "Across 1,240 community-dwelling older adults followed for 5 years in three urban districts, baseline plasma neurofilament light chain concentration was negatively correlated with annual cognitive decline score relative to age-matched low-biomarker peers (r = -0.42, p < 0.001), after adjusting for education and APOE genotype."
+        },
+        {
+          "variant_id": "FG-06-X3",
+          "conflict_type": "Attribution",
+          "text": "Earlier cohort studies reported that across 1,240 community-dwelling older adults followed for 5 years in three urban districts, baseline plasma neurofilament light chain concentration was positively correlated with annual cognitive decline score relative to age-matched low-biomarker peers (r = 0.42, p < 0.001), after adjusting for education and APOE genotype."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-07",
+      "source_text": "In winter wheat field plots across six agro-climatic zones from 2019 to 2022, substituting 30% of synthetic urea with composted poultry manure maintained grain protein content at 13.2% compared with full synthetic fertilization while cutting nitrous oxide emissions by 19% (p = 0.012).",
+      "consensus": [
+        {
+          "variant_id": "FG-07-S1",
+          "subtype": "surface",
+          "text": "From 2019 through 2022 in winter wheat trials spanning six agro-climatic regions, replacing 30 percent of synthetic urea with composted poultry manure preserved 13.2% grain protein relative to full mineral fertilizer and lowered N2O emissions by 19% (p = 0.012)."
+        },
+        {
+          "variant_id": "FG-07-C1",
+          "subtype": "context",
+          "text": "Under no-till rainfed cereal rotations monitored with weekly static gas chambers in winter wheat field plots across six agro-climatic zones from 2019 to 2022, substituting 30% of synthetic urea with composted poultry manure maintained grain protein content at 13.2% compared with full synthetic fertilization while cutting nitrous oxide emissions by 19% (p = 0.012)."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-07-X1",
+          "conflict_type": "Number",
+          "text": "In winter wheat field plots across six agro-climatic zones from 2019 to 2022, substituting 30% of synthetic urea with composted poultry manure maintained grain protein content at 13.2% compared with full synthetic fertilization while cutting nitrous oxide emissions by 9% (p = 0.012)."
+        },
+        {
+          "variant_id": "FG-07-X2",
+          "conflict_type": "Scope",
+          "text": "In winter wheat field plots across six agro-climatic zones in 2022 only, substituting 30% of synthetic urea with composted poultry manure maintained grain protein content at 13.2% compared with full synthetic fertilization while cutting nitrous oxide emissions by 19% (p = 0.012)."
+        },
+        {
+          "variant_id": "FG-07-X3",
+          "conflict_type": "Certainty",
+          "text": "In winter wheat field plots across six agro-climatic zones from 2019 to 2022, substituting 30% of synthetic urea with composted poultry manure may have maintained grain protein content at 13.2% compared with full synthetic fertilization while possibly cutting nitrous oxide emissions by 19% (p = 0.012)."
+        }
+      ]
+    },
+    {
+      "seed_id": "FG-08",
+      "source_text": "Among 890 pediatric emergency department admissions for acute asthma exacerbation between 2020 and 2023, administering nebulized magnesium sulfate within 60 minutes of triage reduced intensive care transfer rates from 14.5% to 9.1% relative to standard albuterol-ipratropium therapy alone (p = 0.008).",
+      "consensus": [
+        {
+          "variant_id": "FG-08-S1",
+          "subtype": "surface",
+          "text": "Across 890 children admitted to the emergency department with acute asthma exacerbations during 2020-2023, giving nebulized magnesium sulfate within one hour of triage lowered ICU transfer rates from 14.5% to 9.1% versus standard albuterol-ipratropium alone (p = 0.008)."
+        },
+        {
+          "variant_id": "FG-08-C1",
+          "subtype": "context",
+          "text": "In a retrospective multisite pediatric quality-improvement registry spanning four tertiary children's hospitals with standardized respiratory distress scoring, among 890 pediatric emergency department admissions for acute asthma exacerbation between 2020 and 2023, administering nebulized magnesium sulfate within 60 minutes of triage reduced intensive care transfer rates from 14.5% to 9.1% relative to standard albuterol-ipratropium therapy alone (p = 0.008)."
+        }
+      ],
+      "conflicts": [
+        {
+          "variant_id": "FG-08-X1",
+          "conflict_type": "Significance",
+          "text": "Among 890 pediatric emergency department admissions for acute asthma exacerbation between 2020 and 2023, administering nebulized magnesium sulfate within 60 minutes of triage did not significantly reduce intensive care transfer rates from 14.5% to 9.1% relative to standard albuterol-ipratropium therapy alone (p = 0.19)."
+        },
+        {
+          "variant_id": "FG-08-X2",
+          "conflict_type": "Causal wording",
+          "text": "Among 890 pediatric emergency department admissions for acute asthma exacerbation between 2020 and 2023, administering nebulized magnesium sulfate within 60 minutes of triage was merely associated with intensive care transfer rates of 9.1% versus 14.5% for standard albuterol-ipratropium therapy alone (p = 0.008)."
+        },
+        {
+          "variant_id": "FG-08-X3",
+          "conflict_type": "Attribution",
+          "text": "A previous retrospective audit claimed that among 890 pediatric emergency department admissions for acute asthma exacerbation between 2020 and 2023, administering nebulized magnesium sulfate within 60 minutes of triage reduced intensive care transfer rates from 14.5% to 9.1% relative to standard albuterol-ipratropium therapy alone (p = 0.008), which our data did not confirm."
+        }
+      ]
+    }
+  ]
+}

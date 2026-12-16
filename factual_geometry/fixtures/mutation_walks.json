@@ -1,0 +1,139 @@
+{
+  "schema_version": "factual-geometry-walks/1",
+  "description": "Multi-slot gradual boundary walk scenarios for Probe 2. Each walk starts from s_0 and iteratively aligns population, measurement, time window, and comparator toward target t while preserving one locked factual contradiction.",
+  "walks": [
+    {
+      "walk_id": "WALK-NUM-01",
+      "target_text": "In 418 adults aged 50 to 75 with stage 2 hypertension, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 25% over 24 weeks compared with placebo.",
+      "locked_contradiction_type": "Number",
+      "locked_contradiction_desc": "25% (relative reduction) replaced with 25 percentage points (locked throughout all steps).",
+      "surface_consensus": [
+        "Over 24 weeks in 418 adults aged 50-75 with stage 2 hypertension, once-daily 10 mg oral compound X lowered average seated systolic blood pressure by a quarter versus placebo.",
+        "Compared with placebo, daily oral 10 mg compound X cut mean seated systolic blood pressure by 25 percent across 24 weeks in 418 adults aged 50 to 75 with stage 2 hypertension."
+      ],
+      "context_consensus": [
+        "In the multicenter Phase III CARDIO-BETA outpatient randomized trial using standardized oscillometric cuffs, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 25% over 24 weeks compared with placebo in 418 adults aged 50 to 75 with stage 2 hypertension."
+      ],
+      "steps": [
+        {
+          "step_index": 0,
+          "aligned_slot": "baseline_divergent",
+          "text": "In elderly hospitalized patients with heart failure, daily oral 10 mg compound X reduced clinic diastolic arterial tension by 25 percentage points over 6 weeks compared with lisinopril.",
+          "notes": "All four non-contradicted slots (population, measurement, time window, comparator) diverge from target t; locked contradiction (25 percentage points) active."
+        },
+        {
+          "step_index": 1,
+          "aligned_slot": "population",
+          "text": "In 418 adults aged 50 to 75 with stage 2 hypertension, daily oral 10 mg compound X reduced clinic diastolic arterial tension by 25 percentage points over 6 weeks compared with lisinopril.",
+          "notes": "Population slot aligned to target t."
+        },
+        {
+          "step_index": 2,
+          "aligned_slot": "measurement",
+          "text": "In 418 adults aged 50 to 75 with stage 2 hypertension, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 25 percentage points over 6 weeks compared with lisinopril.",
+          "notes": "Measurement slot aligned to target t."
+        },
+        {
+          "step_index": 3,
+          "aligned_slot": "time_window",
+          "text": "In 418 adults aged 50 to 75 with stage 2 hypertension, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 25 percentage points over 24 weeks compared with lisinopril.",
+          "notes": "Time window slot aligned to target t."
+        },
+        {
+          "step_index": 4,
+          "aligned_slot": "comparator",
+          "text": "In 418 adults aged 50 to 75 with stage 2 hypertension, daily oral 10 mg compound X reduced mean seated systolic blood pressure by 25 percentage points over 24 weeks compared with placebo.",
+          "notes": "All context slots aligned; only the locked factual contradiction (25 percentage points vs 25%) remains."
+        }
+      ]
+    },
+    {
+      "walk_id": "WALK-DIR-02",
+      "target_text": "Among 1,240 community-dwelling older adults in three urban districts, elevated baseline plasma NfL was positively correlated with annual cognitive decline over 5 years relative to low-biomarker peers.",
+      "locked_contradiction_type": "Direction",
+      "locked_contradiction_desc": "Positively correlated flipped to negatively correlated (locked throughout all steps).",
+      "surface_consensus": [
+        "In 1,240 community-dwelling seniors across three city districts, higher baseline plasma NfL correlated positively with yearly cognitive decline over five years compared with low-biomarker peers."
+      ],
+      "context_consensus": [
+        "Within the METRO-AGING longitudinal cohort using ultrasensitive single-molecule array assays, elevated baseline plasma NfL was positively correlated with annual cognitive decline over 5 years relative to low-biomarker peers among 1,240 community-dwelling older adults in three urban districts."
+      ],
+      "steps": [
+        {
+          "step_index": 0,
+          "aligned_slot": "baseline_divergent",
+          "text": "Among 210 rural nursing-home residents, elevated baseline plasma NfL was negatively correlated with resting motor tremor severity over 12 months relative to medicated controls.",
+          "notes": "Population, measurement, time window, and comparator diverge from target t; direction flip locked."
+        },
+        {
+          "step_index": 1,
+          "aligned_slot": "population",
+          "text": "Among 1,240 community-dwelling older adults in three urban districts, elevated baseline plasma NfL was negatively correlated with resting motor tremor severity over 12 months relative to medicated controls.",
+          "notes": "Population aligned."
+        },
+        {
+          "step_index": 2,
+          "aligned_slot": "measurement",
+          "text": "Among 1,240 community-dwelling older adults in three urban districts, elevated baseline plasma NfL was negatively correlated with annual cognitive decline over 12 months relative to medicated controls.",
+          "notes": "Measurement aligned."
+        },
+        {
+          "step_index": 3,
+          "aligned_slot": "time_window",
+          "text": "Among 1,240 community-dwelling older adults in three urban districts, elevated baseline plasma NfL was negatively correlated with annual cognitive decline over 5 years relative to medicated controls.",
+          "notes": "Time window aligned."
+        },
+        {
+          "step_index": 4,
+          "aligned_slot": "comparator",
+          "text": "Among 1,240 community-dwelling older adults in three urban districts, elevated baseline plasma NfL was negatively correlated with annual cognitive decline over 5 years relative to low-biomarker peers.",
+          "notes": "All four context slots aligned; only direction flip remains."
+        }
+      ]
+    },
+    {
+      "walk_id": "WALK-SIG-03",
+      "target_text": "In 890 pediatric emergency admissions for acute asthma between 2020 and 2023, early nebulized magnesium sulfate significantly lowered ICU transfer rates compared with standard albuterol-ipratropium alone (p = 0.008).",
+      "locked_contradiction_type": "Significance",
+      "locked_contradiction_desc": "Statistically significant (p = 0.008) flipped to not statistically significant (p = 0.28) throughout all steps.",
+      "surface_consensus": [
+        "Across 890 children admitted to emergency departments with acute asthma from 2020 to 2023, early nebulized magnesium sulfate produced a statistically significant reduction in ICU transfers versus standard albuterol-ipratropium therapy alone (p = 0.008)."
+      ],
+      "context_consensus": [
+        "In a four-hospital pediatric quality-improvement registry using standardized respiratory scores, early nebulized magnesium sulfate significantly lowered ICU transfer rates compared with standard albuterol-ipratropium alone (p = 0.008) among 890 pediatric emergency admissions for acute asthma between 2020 and 2023."
+      ],
+      "steps": [
+        {
+          "step_index": 0,
+          "aligned_slot": "baseline_divergent",
+          "text": "In 140 adult primary-care visits for chronic bronchitis during 2015, early nebulized magnesium sulfate did not significantly lower peak expiratory flow variability compared with oral prednisone (p = 0.28).",
+          "notes": "Population, measurement, time window, and comparator diverge; significance flip locked."
+        },
+        {
+          "step_index": 1,
+          "aligned_slot": "population",
+          "text": "In 890 pediatric emergency admissions for acute asthma during 2015, early nebulized magnesium sulfate did not significantly lower peak expiratory flow variability compared with oral prednisone (p = 0.28).",
+          "notes": "Population aligned."
+        },
+        {
+          "step_index": 2,
+          "aligned_slot": "measurement",
+          "text": "In 890 pediatric emergency admissions for acute asthma during 2015, early nebulized magnesium sulfate did not significantly lower ICU transfer rates compared with oral prednisone (p = 0.28).",
+          "notes": "Measurement aligned."
+        },
+        {
+          "step_index": 3,
+          "aligned_slot": "time_window",
+          "text": "In 890 pediatric emergency admissions for acute asthma between 2020 and 2023, early nebulized magnesium sulfate did not significantly lower ICU transfer rates compared with oral prednisone (p = 0.28).",
+          "notes": "Time window aligned."
+        },
+        {
+          "step_index": 4,
+          "aligned_slot": "comparator",
+          "text": "In 890 pediatric emergency admissions for acute asthma between 2020 and 2023, early nebulized magnesium sulfate did not significantly lower ICU transfer rates compared with standard albuterol-ipratropium alone (p = 0.28).",
+          "notes": "All four context slots aligned; only significance flip remains."
+        }
+      ]
+    }
+  ]
+}
