@@ -138,8 +138,8 @@ Production PCA-ITQ recall 0.917/0.989/0.999 measures Hamming search vs exact-cos
 
 | Model | Fit rows | Variance top 256 | Bit balance min-max | Bits in 48-51% | Params |
 | --- | ---: | ---: | ---: | ---: | --- |
-| F2LLM-v2-80M (raw) | 100,000 | 98.3% | 49.2%-50.6% | 100.0% | `experiments/factual_geometry/outputs/base_f2llm_pca_itq_params.npz` |
-| FOF-80M (raw) | 100,000 | 99.9% | 45.7%-54.0% | 57.0% | `experiments/factual_geometry/outputs/fof_pca_itq_params.npz` |
+| F2LLM-v2-80M (raw) | 100,000 | 98.3% | 49.2%-50.6% | 100.0% | `experiments/factual_geometry/results/base_f2llm_pca_itq_params.npz` |
+| FOF-80M (raw) | 100,000 | 99.9% | 45.7%-54.0% | 57.0% | `experiments/factual_geometry/results/fof_pca_itq_params.npz` |
 
 | Model | Stage | All sep | Surface sep | Context sep | Mean g (all) |
 | --- | --- | ---: | ---: | ---: | ---: |

@@ -24,13 +24,14 @@ from typing import Any
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from ..paths import PROJECT_ROOT
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from services.cpu.fingerprint.pca_itq import PCAITQ  # noqa: E402
 
-from .encoder import HarrierEncoder  # noqa: E402
+from ..encoder import HarrierEncoder  # noqa: E402
 
 # Pass criteria. Chosen before running; both are reported regardless of pass/fail.
 MIN_COSINE_P01 = 0.999  # 1st percentile cosine between re-encoded and stored vectors

@@ -3,8 +3,8 @@
 Reads ``pilot_metrics.csv``, ``collisions.csv`` and ``run_manifest.json`` and needs only numpy and
 matplotlib, so it runs under any Python with matplotlib (the repo ``.venv`` has none)::
 
-    python3 experiments/factual_geometry/plot_fof_comparison.py \\
-        --input-dir experiments/factual_geometry/outputs/fof_eval
+    python3 experiments/factual_geometry/fof/plot_fof_comparison.py \\
+        --input-dir experiments/factual_geometry/results/fof_eval
 """
 
 from __future__ import annotations
@@ -92,7 +92,7 @@ def plot_collisions(collisions, conditions, labels, out: Path) -> Path:
 
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--input-dir", default=str(Path(__file__).with_name("outputs") / "fof_eval"))
+    p.add_argument("--input-dir", default=str(Path(__file__).resolve().parents[1] / "results" / "fof_eval"))
     p.add_argument("--output-dir", default=None, help="Defaults to --input-dir.")
     ns = p.parse_args()
     inp = Path(ns.input_dir)

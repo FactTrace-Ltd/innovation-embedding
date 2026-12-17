@@ -11,7 +11,7 @@ import numpy as np
 import pytest
 
 from experiments.factual_geometry.encoder import HarrierEncoder, l2_normalize
-from experiments.factual_geometry.eval_fof_benchmark import (
+from experiments.factual_geometry.fof.eval_fof_benchmark import (
     Condition,
     assert_params_match,
     bit_balance,
@@ -26,7 +26,7 @@ from experiments.factual_geometry.eval_fof_benchmark import (
     slice_metrics,
     true_source_ranks,
 )
-from experiments.factual_geometry.fof_encoder import EmbeddingCache, HFEmbeddingEncoder
+from experiments.factual_geometry.fof.fof_encoder import EmbeddingCache, HFEmbeddingEncoder
 from experiments.factual_geometry.loaders import ClaimGroup, ClaimVariant
 from experiments.factual_geometry.metrics import (
     cohens_d,

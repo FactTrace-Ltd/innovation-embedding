@@ -19,25 +19,25 @@ from experiments.factual_geometry.loaders import (
     MutationWalkStep,
     load_curated_fixture,
 )
-from experiments.factual_geometry.probe_1_factual_gap import (
+from experiments.factual_geometry.probes.probe_1_factual_gap import (
     STAGE_NAMES,
     render_probe_1_markdown,
     run_probe_1,
     write_probe_1_outputs,
 )
-from experiments.factual_geometry.probe_2_mutation_walk import (
+from experiments.factual_geometry.probes.probe_2_mutation_walk import (
     render_probe_2_markdown,
     run_probe_2,
     write_probe_2_outputs,
 )
-from experiments.factual_geometry.probe_3_subspace_diagnostics import (
+from experiments.factual_geometry.probes.probe_3_subspace_diagnostics import (
     difference_energy_split,
     fit_full_pca,
     render_probe_3_markdown,
     run_probe_3,
     write_probe_3_outputs,
 )
-from experiments.factual_geometry.probe_4_instruction_ablation import (
+from experiments.factual_geometry.probes.probe_4_instruction_ablation import (
     PromptCondition,
     render_probe_4_markdown,
     run_probe_4,

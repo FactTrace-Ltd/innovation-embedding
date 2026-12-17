@@ -17,7 +17,7 @@
 
 ## 1. Probe 1 — Multi-Stage Factual Gap (5,748 groups)
 
-![Probe 1 and Probe 4 summary](figures/summary_plot.png)
+![Probe 1 and Probe 4 summary](../results/harrier/summary_plot.png)
 
 | Stage | Subset | N | Sep Rate (`g>0`) | Mean `r_in` | Mean `r*` | Mean `g(t)` | Median `g(t)` |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -36,7 +36,7 @@
 
 ## 2. Conflict Types & Subspace Diagnostics (Probe 1 + Probe 3)
 
-![Conflict types and Probe 3 subspace energy](figures/conflict_and_subspace.png)
+![Conflict types and Probe 3 subspace energy](../results/harrier/conflict_and_subspace.png)
 
 **Probe 3 (50,000-vector corpus PCA; top 256 PCs retain `76.81%` of corpus variance):**
 - **Energy split:** `56–71%` of factual-mutation difference energy already sits in the retained PCs `1–256` (and production `W` captures the same share). Only **Number** (`43.7%` tail) and **surface paraphrases** (`42.4%` tail) put >40% in the dropped tail `257–1024`.
@@ -71,7 +71,7 @@ Aligning study-context slots (`population → measurement → time_window → co
 
 ## 5. Embedding Space View (400 random pilot groups, 1,584 claims)
 
-![Harrier embedding space](figures/embedding_space.png)
+![Harrier embedding space](../results/harrier/embedding_space.png)
 
 - **PCA (left):** Top 2 PCs capture only `8.3%` of variance (`5.4% + 2.9%`); global linear projection is uninformative.
 - **t-SNE (right, cosine):** Claims cluster tightly by source topic, with paraphrases and contradictions interleaved inside each cluster — visually confirming that factual contradictions sit in the same local neighborhood as valid paraphrases.

@@ -21,18 +21,19 @@ from typing import Any, Mapping, Sequence
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from ..paths import FIXTURES_DIR, PROJECT_ROOT, RESULTS_DIR
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from services.cpu.fingerprint.pca_itq import PARAMS_PATH, load_params  # noqa: E402
 
-from .encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
-from .loaders import MutationWalkCase, load_mutation_walks  # noqa: E402
-from .metrics import format_float  # noqa: E402
+from ..encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
+from ..loaders import MutationWalkCase, load_mutation_walks  # noqa: E402
+from ..metrics import format_float  # noqa: E402
 from .probe_1_factual_gap import STAGE_NAMES, stage_distances_to_target  # noqa: E402
 
-DEFAULT_WALKS_FIXTURE = Path(__file__).with_name("fixtures") / "mutation_walks.json"
+DEFAULT_WALKS_FIXTURE = FIXTURES_DIR / "mutation_walks.json"
 
 
 @dataclass
@@ -298,7 +299,7 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--cache-dir", default=None, help="Optional local cache dir for Harrier vectors.")
     p.add_argument(
         "--output-dir",
-        default="experiments/factual_geometry/results/probe_2",
+        default=str(RESULTS_DIR / "probe_2"),
         help="Output directory for CSVs and Markdown summary.",
     )
     return p.parse_args(argv)

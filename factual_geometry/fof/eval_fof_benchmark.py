@@ -15,13 +15,13 @@ cosine distribution stats, and per-triplet margin shifts ``Δm``. FOF compresses
 absolute cosines and ``g`` magnitudes are descriptive only.
 
 Optional, off by default: ``--run-retrieval`` (cosine Recall@k over the pilot sources plus a ``claims.csv``
-slice) and ``--fit-itq`` (fresh 320 -> 256 PCA-ITQ fits written only under ``outputs/``, followed by
+slice) and ``--fit-itq`` (fresh 320 -> 256 PCA-ITQ fits written only under ``results/``, followed by
 Probe 1 and Probe 3 on the fitted codes). The production ``pca_itq_params.npz`` is never applied to 320-d vectors.
 
-Usage (from the repo root)::
+Usage (from the FactTrace-Prod repo root)::
 
     PYTHONPATH=$(pwd) FG_DATA_DIR=/home/ubuntu/data/factual_geometry \\
-        .venv/bin/python -m experiments.factual_geometry.eval_fof_benchmark --device cuda
+        .venv/bin/python -m experiments.factual_geometry.fof.eval_fof_benchmark --device cuda
 """
 
 from __future__ import annotations
@@ -39,11 +39,12 @@ from typing import Any, Callable, Mapping, Sequence
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from ..paths import FIXTURES_DIR, PROJECT_ROOT, RESULTS_DIR
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from .encoder import HarrierEncoder, l2_normalize  # noqa: E402
+from ..encoder import HarrierEncoder, l2_normalize  # noqa: E402
 from .fof_encoder import (  # noqa: E402
     BASE_MODEL_ID,
     DEFAULT_CACHE_DIR,
@@ -51,14 +52,14 @@ from .fof_encoder import (  # noqa: E402
     MODEL_ALIASES,
     HFEmbeddingEncoder,
 )
-from .loaders import (  # noqa: E402
+from ..loaders import (  # noqa: E402
     CANONICAL_CONFLICT_TYPES,
     ClaimGroup,
     _default_local_dir,
     collect_unique_texts,
     load_claim_groups,
 )
-from .metrics import (  # noqa: E402
+from ..metrics import (  # noqa: E402
     LENGTH_BUCKETS,
     FactualGapResult,
     aggregate_gap_results,
@@ -72,16 +73,16 @@ from .metrics import (  # noqa: E402
     pairwise_preference_rate,
     roc_auc,
 )
-from .text_norm import NORM_MODES, has_non_ascii, normalize_text  # noqa: E402
+from ..text_norm import NORM_MODES, has_non_ascii, normalize_text  # noqa: E402
 
 LOG = logging.getLogger("fof_eval")
 
-OUTPUTS_DIR = Path(__file__).with_name("outputs")
-DEFAULT_OUTPUT_DIR = OUTPUTS_DIR / "fof_eval"
-DEFAULT_COLLISIONS = Path(__file__).with_name("fixtures") / "collision_pairs.json"
+OUTPUTS_DIR = RESULTS_DIR
+DEFAULT_OUTPUT_DIR = RESULTS_DIR / "fof_eval"
+DEFAULT_COLLISIONS = FIXTURES_DIR / "collision_pairs.json"
 ITQ_PARAM_FILES = {
-    FOF_MODEL_ID: OUTPUTS_DIR / "fof_pca_itq_params.npz",
-    BASE_MODEL_ID: OUTPUTS_DIR / "base_f2llm_pca_itq_params.npz",
+    FOF_MODEL_ID: RESULTS_DIR / "fof_pca_itq_params.npz",
+    BASE_MODEL_ID: RESULTS_DIR / "base_f2llm_pca_itq_params.npz",
 }
 
 EXPECTED_PILOT_GROUPS = 5748
@@ -550,7 +551,7 @@ def assert_params_match(c: np.ndarray, W: np.ndarray, dim: int) -> None:
 
 
 def fit_itq(corpus: np.ndarray, *, bits: int = 256, iters: int = 50, sample: int = 50000, seed: int = 42):
-    from .transforms import StandardPCAITQTransform
+    from ..transforms import StandardPCAITQTransform
 
     t = StandardPCAITQTransform(bits=bits, itq_iters=iters, itq_sample=sample, seed=seed).fit(corpus)
     c, W = t.to_pca_itq_params()
@@ -1047,9 +1048,9 @@ def run_retrieval_and_itq(
             res.retrieval_rows += recall_rows("harrier_raw", q_sets, ranks, pool_size)
 
     if args["fit_itq"]:
-        from .probe_1_factual_gap import run_probe_1
-        from .probe_3_subspace_diagnostics import run_probe_3
-        from .transforms import export_pca_itq_npz
+        from ..probes.probe_1_factual_gap import run_probe_1
+        from ..probes.probe_3_subspace_diagnostics import run_probe_3
+        from ..transforms import export_pca_itq_npz
 
         for cond in model_conds:
             X = corpus_vecs[cond.name]

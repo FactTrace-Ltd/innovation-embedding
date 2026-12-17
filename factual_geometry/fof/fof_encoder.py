@@ -27,8 +27,9 @@ from typing import Any, Callable, Sequence
 
 import numpy as np
 
-from .encoder import l2_normalize
-from .text_norm import NORM_MODES, normalize_text
+from ..encoder import l2_normalize
+from ..paths import CACHE_DIR
+from ..text_norm import NORM_MODES, normalize_text
 
 LOG = logging.getLogger(__name__)
 
@@ -39,7 +40,7 @@ MODEL_LABELS: dict[str, str] = {FOF_MODEL_ID: "FOF-80M", BASE_MODEL_ID: "F2LLM-v
 EXPECTED_DIM = 320
 DEFAULT_MAX_SEQ_LENGTH = 1024
 EXPECTED_POOLING = "lasttoken"
-DEFAULT_CACHE_DIR = Path(__file__).with_name("cache")
+DEFAULT_CACHE_DIR = CACHE_DIR
 
 _IDENTITY_FIELDS = ("model_id", "revision", "norm_mode", "pooling", "dtype", "max_seq_length")
 

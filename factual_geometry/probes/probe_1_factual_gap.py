@@ -31,20 +31,21 @@ from typing import Any, Mapping, Sequence
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from ..paths import FIXTURES_DIR, PROJECT_ROOT, RESULTS_DIR
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from services.cpu.fingerprint.pca_itq import PARAMS_PATH, load_params  # noqa: E402
 
-from .encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
-from .loaders import (  # noqa: E402
+from ..encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
+from ..loaders import (  # noqa: E402
     CANONICAL_CONFLICT_TYPES,
     ClaimGroup,
     collect_unique_texts,
     load_claim_groups,
 )
-from .metrics import (  # noqa: E402
+from ..metrics import (  # noqa: E402
     FactualGapResult,
     aggregate_gap_results,
     classify_failure_mode,
@@ -60,7 +61,7 @@ STAGE_NAMES: tuple[str, str, str] = (
     "stage3_pca_itq_256bit_bin",
 )
 
-DEFAULT_FIXTURE = Path(__file__).with_name("fixtures") / "probe_sanity.json"
+DEFAULT_FIXTURE = FIXTURES_DIR / "probe_sanity.json"
 
 
 @dataclass(frozen=True)
@@ -462,7 +463,7 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--cache-dir", default=None, help="Optional local cache dir for Harrier vectors.")
     p.add_argument(
         "--output-dir",
-        default="experiments/factual_geometry/results/probe_1",
+        default=str(RESULTS_DIR / "probe_1"),
         help="Output directory for CSVs and Markdown summary.",
     )
     return p.parse_args(argv)

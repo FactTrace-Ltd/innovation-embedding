@@ -25,16 +25,17 @@ from typing import Any, Sequence
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from ..paths import PROJECT_ROOT, RESULTS_DIR
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from services.cpu.fingerprint.pca_itq import PARAMS_PATH, load_params  # noqa: E402
 from shared.libs.claim_matcher.settings import TARGET_PROMPT  # noqa: E402
 
-from .encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
-from .loaders import ClaimGroup, collect_unique_texts, load_claim_groups  # noqa: E402
-from .metrics import format_float  # noqa: E402
+from ..encoder import HarrierEncoder, TextEncoder, encode_text_map  # noqa: E402
+from ..loaders import ClaimGroup, collect_unique_texts, load_claim_groups  # noqa: E402
+from ..metrics import format_float  # noqa: E402
 from .probe_1_factual_gap import (  # noqa: E402
     DEFAULT_FIXTURE,
     STAGE_NAMES,
@@ -304,7 +305,7 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--cache-dir", default=None)
     p.add_argument(
         "--output-dir",
-        default="experiments/factual_geometry/results/probe_4",
+        default=str(RESULTS_DIR / "probe_4"),
     )
     return p.parse_args(argv)
 

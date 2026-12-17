@@ -31,7 +31,8 @@ from typing import Any, Mapping, Sequence
 
 import numpy as np
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+from .paths import PROJECT_ROOT, RESULTS_DIR
+
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
@@ -52,8 +53,8 @@ from .metrics import (  # noqa: E402
     format_float,
     hamming_distance,
 )
-from .probe_1_factual_gap import DEFAULT_FIXTURE, STAGE_NAMES, run_probe_1  # noqa: E402
-from .probe_3_subspace_diagnostics import FullPCAFit, fit_full_pca  # noqa: E402
+from .probes.probe_1_factual_gap import DEFAULT_FIXTURE, STAGE_NAMES, run_probe_1  # noqa: E402
+from .probes.probe_3_subspace_diagnostics import FullPCAFit, fit_full_pca  # noqa: E402
 
 
 def _fit_itq_rotation(
@@ -768,7 +769,7 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--export-transform", default=None, help="Optional transform name to export as drop-in .npz.")
     p.add_argument(
         "--export-path",
-        default="experiments/factual_geometry/results/transforms/exported_params.npz",
+        default=str(RESULTS_DIR / "transforms" / "exported_params.npz"),
         help="Destination path for exported drop-in .npz (never overwrites production pca_itq_params.npz).",
     )
     p.add_argument("--device", default=None)
@@ -776,7 +777,7 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--cache-dir", default=None)
     p.add_argument(
         "--output-dir",
-        default="experiments/factual_geometry/results/transforms",
+        default=str(RESULTS_DIR / "transforms"),
     )
     return p.parse_args(argv)
 

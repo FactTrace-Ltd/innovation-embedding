@@ -3,7 +3,7 @@
 **Dataset:** Same pilot set as `RESULTS_REPORT.md`: **5,748** source claims with both Consensus (`surface` = `min`, `context` = `ctx`) and Conflict variants (**22,532** unique texts, **12,379** source / paraphrase / contradiction triplets).  
 **Models:** `MaxDevv/FOF-80M` @ `25ed05b1751d` (fine-tuned) and its base `codefuse-ai/F2LLM-v2-80M` @ `ad88d7a12671`, both `320-d`, last-token pooling, `float32`, max 1,024 tokens (0 truncated), no instruction prefix. Harrier rows reuse the `RESULTS_REPORT.md` caches (`raw` and `contradiction_sensitive`).  
 **Metric:** Factual gap `g = r* - r_in` on cosine distance, separable if `g > 0`. Because the 80M models use a different cosine scale from Harrier, the scale-free metrics carry the comparison: separability, triplet preference `Pr(cos(A,P) > cos(A,N))` and ROC-AUC. Raw distances and `g` are only comparable within a model.  
-**Full tables:** `outputs/fof_eval/FOF_COMPARISON_REPORT.md` and CSVs beside it. Reproduce with `eval_fof_benchmark.py --run-retrieval --fit-itq` (see `README.md`).
+**Full tables:** [`../results/fof_eval/FOF_COMPARISON_REPORT.md`](../results/fof_eval/FOF_COMPARISON_REPORT.md) and CSVs beside it. Reproduce with `python -m experiments.factual_geometry.fof.eval_fof_benchmark --run-retrieval --fit-itq` (see `README.md`).
 
 ---
 
@@ -19,7 +19,7 @@
 
 ## 1. Headline separability (5,748 groups, raw text)
 
-![Separability and ROC-AUC by subset and conflict type](outputs/fof_eval/fof_separability_auc.png)
+![Separability and ROC-AUC by subset and conflict type](../results/fof_eval/fof_separability_auc.png)
 
 | Condition | Subset | N | Sep (`g>0`) | Pref | ROC-AUC |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -66,7 +66,7 @@ Cells are separability / ROC-AUC.
 
 These are the nine claim pairs from `collisions_and_near_neighbors.md` whose stored 256-bit fingerprints are identical (Hamming distance 0).
 
-![Cosine of the nine collision pairs](outputs/fof_eval/fof_collisions.png)
+![Cosine of the nine collision pairs](../results/fof_eval/fof_collisions.png)
 
 | Condition | Trivial pair 6 cos | Closest numeric/entity pair | Margin | Numeric/entity pairs below all trivial |
 | --- | ---: | ---: | ---: | ---: |
@@ -105,7 +105,7 @@ Pool: the 5,748 pilot sources plus 100,000 `claims.csv` distractors. Each Consen
 
 ## 5. Fresh 320 → 256-bit PCA-ITQ fits
 
-Each fit uses 100,000 `claims.csv` vectors (50,000-row ITQ sample, 50 iterations, seed 42). The parameters are saved to `outputs/{fof,base_f2llm}_pca_itq_params.npz`, and Harrier's production `pca_itq_params.npz` was not used or modified.
+Each fit uses 100,000 `claims.csv` vectors (50,000-row ITQ sample, 50 iterations, seed 42). The parameters are saved to `results/{fof,base_f2llm}_pca_itq_params.npz`, and Harrier's production `pca_itq_params.npz` was not used or modified.
 
 | Model | Variance in top 256 PCs | Bit balance min–max | Bits within 48–51% | Sep 320-d → 256-d → 256-bit |
 | --- | ---: | ---: | ---: | --- |
