@@ -32,6 +32,10 @@ stratified into `surface` vs. `context` rewrites), and factual contradictions $x
 | `probe_3_subspace_diagnostics.py` | Full 1024d corpus PCA tail-variance energy (PCs 1–256 vs. 257–1024) + context-vs-mutation angle $\theta$ |
 | `probe_4_instruction_ablation.py` | Raw string encoding vs. `TARGET_PROMPT` and verification-aware `Instruct: ...\nQuery: ` prefixes |
 | `transforms.py` | ABTT, PCA-Whitening, ZCA-Whitening, Dual-Subspace (`128` retrieval + `128` factual bits), and drop-in `float32` `.npz` export/verification |
+| `text_norm.py` | Normalization modes `raw`, `unicode_ws` (NFC, keeps scientific symbols), `fof_paper_ascii` (the FOF model card's `clean`, verbatim) |
+| `fof_encoder.py` | Cached last-token 320-d encoder for `MaxDevv/FOF-80M` and `codefuse-ai/F2LLM-v2-80M` (max 1,024 tokens, dimension and pooling checks) |
+| `eval_fof_benchmark.py` | FOF-80M vs F2LLM-v2-80M vs Harrier on the pilot groups: separability, preference, ROC-AUC, Cohen's d, `Δm`, collision pairs, optional retrieval and 320 → 256 PCA-ITQ fits |
+| `plot_fof_comparison.py` | Figures from the benchmark CSVs (runs under any Python with matplotlib) |
 
 ## Running the Unit Tests (CPU, No Model Download)
 
@@ -112,3 +116,47 @@ PYTHONPATH=$(pwd) python -m experiments.factual_geometry.transforms \
   --export-path experiments/factual_geometry/results/transforms/dual_128_128.npz \
   --cache-dir /tmp/harrier_cache
 ```
+
+### FOF-80M vs F2LLM-v2-80M benchmark
+
+Compares `MaxDevv/FOF-80M`, its base `codefuse-ai/F2LLM-v2-80M` and Harrier on the 5,748 pilot groups
+(22,532 texts). Harrier vectors come from the Probe 1/4 caches (`<data-dir>/harrier_cache/`), so Harrier is
+not re-encoded. Model vectors are cached under `experiments/factual_geometry/cache/` (gitignored); outputs go to
+`experiments/factual_geometry/outputs/fof_eval/` (`FOF_COMPARISON_REPORT.md`, CSVs, `decision_gate.json`).
+The written-up results of the full pilot run are in `FOF_RESULTS_REPORT.md`.
+
+Data layout under `FG_DATA_DIR`: `pilot_stage/{consensus,conflict}.csv`, `harrier_cache/`, and for the
+optional stages `claims.csv`, `embeddings.npy`, `embeddings_ids.csv` (from `s3://facttrace-pilot-deliverables/scalability/`).
+
+```bash
+export PYTHONPATH=$(pwd) FG_DATA_DIR=/home/ubuntu/data/factual_geometry
+
+# Dry run: 50 groups, all three normalization modes (about 15 s on a T4)
+.venv/bin/python -m experiments.factual_geometry.eval_fof_benchmark --max-groups 50 --device cuda \
+  --output-dir /tmp/fof_dry_run
+
+# Full pilot, chosen normalization modes only
+.venv/bin/python -m experiments.factual_geometry.eval_fof_benchmark --device cuda \
+  --norm-mode raw fof_paper_ascii --primary-norm raw
+
+# Full pilot + Step-1 retrieval and fresh 320 -> 256 PCA-ITQ fits on a 100k claims.csv slice
+nohup .venv/bin/python -m experiments.factual_geometry.eval_fof_benchmark --device cuda \
+  --run-retrieval --fit-itq --corpus-size 100000 \
+  > $FG_DATA_DIR/results/fof_eval.log 2>&1 &
+
+# Figures (system python3 has matplotlib; the locked .venv does not)
+python3 experiments/factual_geometry/plot_fof_comparison.py
+```
+
+- `--norm-mode`: any of `raw`, `unicode_ws`, `fof_paper_ascii`. `fof_paper_ascii` deletes `−`, `–`, `±`, Greek
+  letters and superscripts (`(− 2.0SD)` becomes `( 2.0SD)`), so it is a test of the card's preprocessing, not a default.
+- `--primary-norm` (default `raw`, the same input as the Harrier caches) selects the headline tables, retrieval and ITQ.
+- `--run-retrieval`: pool = pilot sources + `--corpus-size` random `claims.csv` claims; every Consensus and Conflict
+  variant queries for its source by exact cosine. Harrier runs on the same pool using the stored `embeddings.npy`.
+- `--fit-itq`: fits `(c, W)` (`320`, `320 x 256`) with the production recipe (seed 42, 50 ITQ iterations, 50k ITQ
+  sample) on the same slice and writes only `outputs/fof_pca_itq_params.npz` and `outputs/base_f2llm_pca_itq_params.npz`,
+  then reruns Probe 1 and Probe 3. The production `pca_itq_params.npz` is never applied to 320-d vectors.
+
+Hardware and runtime (Tesla T4, `float32`): about 50 s per model per normalization mode for the pilot texts, so about
+6 minutes for 2 models x 3 modes; the 100k retrieval/ITQ slice adds about 5 minutes per model. The full 1.23M slice
+needs about 1 hour and 1.6 GB of cache per model. CPU works but is roughly 10x slower.

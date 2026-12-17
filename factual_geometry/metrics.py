@@ -393,3 +393,80 @@ def summarize_by_key(
             rec[f"median_{mk}"] = float(np.median(vals)) if vals else math.nan
         summary.append(rec)
     return summary
+
+
+# Scale-free comparisons across embedding models whose cosine ranges differ (e.g. FOF-80M's
+# compressed 0.80-0.98 band vs Harrier). Inputs are similarities, so larger means closer.
+
+
+def pairwise_preference_rate(
+    cos_ap: Sequence[float] | np.ndarray,
+    cos_an: Sequence[float] | np.ndarray,
+) -> float:
+    """Fraction of aligned triplets with ``cos(A, P) > cos(A, N)`` (ties count as failures)."""
+    ap = np.asarray(cos_ap, dtype=np.float64).ravel()
+    an = np.asarray(cos_an, dtype=np.float64).ravel()
+    if ap.shape != an.shape:
+        raise ValueError(f"Shape mismatch: {ap.shape} vs {an.shape}")
+    if ap.size == 0:
+        return math.nan
+    return float(np.mean(ap > an))
+
+
+def margin_shift(
+    m_new: Sequence[float] | np.ndarray,
+    m_base: Sequence[float] | np.ndarray,
+) -> dict[str, float | int]:
+    """Summarize per-triplet ``Δm_i = m_i(new) - m_i(base)`` for aligned margins."""
+    new = np.asarray(m_new, dtype=np.float64).ravel()
+    base = np.asarray(m_base, dtype=np.float64).ravel()
+    if new.shape != base.shape:
+        raise ValueError(f"Shape mismatch: {new.shape} vs {base.shape}")
+    if new.size == 0:
+        return {"n": 0, "mean": math.nan, "median": math.nan, "frac_positive": math.nan}
+    delta = new - base
+    return {
+        "n": int(delta.size),
+        "mean": float(np.mean(delta)),
+        "median": float(np.median(delta)),
+        "frac_positive": float(np.mean(delta > 0.0)),
+    }
+
+
+def cohens_d(pos: Sequence[float] | np.ndarray, neg: Sequence[float] | np.ndarray) -> float:
+    """Cohen's ``d = (mean(pos) - mean(neg)) / pooled_sd`` with ``ddof=1`` variances."""
+    p = np.asarray(pos, dtype=np.float64).ravel()
+    n = np.asarray(neg, dtype=np.float64).ravel()
+    if p.size < 2 or n.size < 2:
+        return math.nan
+    pooled = math.sqrt(((p.size - 1) * p.var(ddof=1) + (n.size - 1) * n.var(ddof=1)) / (p.size + n.size - 2))
+    if pooled == 0.0:
+        return math.nan
+    return float((p.mean() - n.mean()) / pooled)
+
+
+def _average_ranks(values: np.ndarray) -> np.ndarray:
+    """1-based ranks with ties assigned their average rank."""
+    _, inverse, counts = np.unique(values, return_inverse=True, return_counts=True)
+    upper = np.cumsum(counts)
+    return (upper - (counts - 1) / 2.0)[inverse]
+
+
+def roc_auc(pos: Sequence[float] | np.ndarray, neg: Sequence[float] | np.ndarray) -> float:
+    """ROC-AUC of scores ``pos`` vs ``neg`` via the Mann-Whitney U statistic (ties count 0.5)."""
+    p = np.asarray(pos, dtype=np.float64).ravel()
+    n = np.asarray(neg, dtype=np.float64).ravel()
+    if p.size == 0 or n.size == 0:
+        return math.nan
+    ranks = _average_ranks(np.concatenate([p, n]))
+    u = ranks[: p.size].sum() - p.size * (p.size + 1) / 2.0
+    return float(u / (p.size * n.size))
+
+
+def cosine_distribution_stats(values: Sequence[float] | np.ndarray) -> dict[str, float | int]:
+    """Mean and p5/p50/p95 of a similarity distribution."""
+    arr = np.asarray(values, dtype=np.float64).ravel()
+    if arr.size == 0:
+        return {"n": 0, "mean": math.nan, "p5": math.nan, "p50": math.nan, "p95": math.nan}
+    p5, p50, p95 = np.percentile(arr, [5, 50, 95])
+    return {"n": int(arr.size), "mean": float(arr.mean()), "p5": float(p5), "p50": float(p50), "p95": float(p95)}

@@ -1,0 +1,128 @@
+{
+  "args": {
+    "data_dir": "/home/ubuntu/data/factual_geometry",
+    "dataset": "/home/ubuntu/data/factual_geometry/pilot_stage",
+    "format": "pilot_csv",
+    "max_groups": null,
+    "expect_groups": 5748,
+    "expect_texts": 22532,
+    "models": [
+      "base",
+      "fof"
+    ],
+    "norm_modes": [
+      "raw",
+      "unicode_ws",
+      "fof_paper_ascii"
+    ],
+    "primary_norm": "raw",
+    "dtype": "float32",
+    "device": "cuda",
+    "batch_size": 64,
+    "cache_dir": "/home/ubuntu/FactTrace-Prod/experiments/factual_geometry/cache",
+    "harrier_cache_dir": null,
+    "collisions": "/home/ubuntu/FactTrace-Prod/experiments/factual_geometry/fixtures/collision_pairs.json",
+    "output_dir": "/home/ubuntu/FactTrace-Prod/experiments/factual_geometry/outputs/fof_eval",
+    "run_retrieval": true,
+    "fit_itq": true,
+    "corpus_size": 100000,
+    "corpus_claims": null,
+    "corpus_embeddings": null,
+    "corpus_ids": null,
+    "itq_sample": 50000,
+    "itq_iters": 50,
+    "seed": 42
+  },
+  "counts": {
+    "n_groups": 5748,
+    "n_texts": 22532,
+    "n_triplets": 12379,
+    "n_surface_groups": 3938,
+    "n_context_groups": 4308,
+    "n_symbol_groups": 1791,
+    "models": [
+      {
+        "model_id": "codefuse-ai/F2LLM-v2-80M",
+        "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a"
+      },
+      {
+        "model_id": "MaxDevv/FOF-80M",
+        "revision": "25ed05b1751db872781c50bf4c81949301b05041"
+      }
+    ],
+    "truncated": {
+      "base_raw": 0,
+      "base_unicode_ws": 0,
+      "base_fof_paper_ascii": 0,
+      "fof_raw": 0,
+      "fof_unicode_ws": 0,
+      "fof_fof_paper_ascii": 0
+    }
+  },
+  "conditions": [
+    {
+      "name": "harrier_raw",
+      "label": "Harrier (raw)",
+      "family": "harrier",
+      "norm_mode": "raw",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "harrier_contradiction_sensitive",
+      "label": "Harrier (contradiction_sensitive)",
+      "family": "harrier",
+      "norm_mode": "raw",
+      "available": true,
+      "notes": "hand-written prompt, unvalidated on retrieval"
+    },
+    {
+      "name": "base_raw",
+      "label": "F2LLM-v2-80M (raw)",
+      "family": "base",
+      "norm_mode": "raw",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "base_unicode_ws",
+      "label": "F2LLM-v2-80M (unicode_ws)",
+      "family": "base",
+      "norm_mode": "unicode_ws",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "base_fof_paper_ascii",
+      "label": "F2LLM-v2-80M (fof_paper_ascii)",
+      "family": "base",
+      "norm_mode": "fof_paper_ascii",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "fof_raw",
+      "label": "FOF-80M (raw)",
+      "family": "fof",
+      "norm_mode": "raw",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "fof_unicode_ws",
+      "label": "FOF-80M (unicode_ws)",
+      "family": "fof",
+      "norm_mode": "unicode_ws",
+      "available": true,
+      "notes": ""
+    },
+    {
+      "name": "fof_fof_paper_ascii",
+      "label": "FOF-80M (fof_paper_ascii)",
+      "family": "fof",
+      "norm_mode": "fof_paper_ascii",
+      "available": true,
+      "notes": ""
+    }
+  ]
+}

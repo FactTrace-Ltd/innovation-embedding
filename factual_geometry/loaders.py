@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -97,6 +98,9 @@ _SURFACE_VERSION_HINTS: tuple[str, ...] = (
     "format",
     "lexical",
     "rewrite",
+    # Pilot Consensus ``version`` values: ``ctx`` = context-enriched (above), ``min`` = minimal
+    # surface rewrite. The ``min`` mapping is an assumption pending confirmation with the dataset owner.
+    "min",
     "s",
     "f",
     "v1",
@@ -668,14 +672,24 @@ def load_claim_groups(
     raise ValueError(f"Unsupported dataset_format: {dataset_format!r}")
 
 
+def _default_local_dir() -> Path:
+    """Local cache for S3 objects that must be memory-mapped (``$FG_DATA_DIR`` overrides)."""
+    env = os.environ.get("FG_DATA_DIR")
+    return Path(env) if env else Path.home() / ".cache" / "factual_geometry"
+
+
 def load_embedding_matrix(
     uri_or_path: str | Path,
     *,
     blobs: Any | None = None,
     max_rows: int | None = None,
     seed: int = 42,
+    local_dir: str | Path | None = None,
 ) -> np.ndarray:
     """Load a 2-D ``float32`` embedding matrix from a local or S3 ``.npy`` or batch ``.json``.
+
+    S3 ``.npy`` objects are copied once into ``local_dir`` (default ``$FG_DATA_DIR`` or
+    ``~/.cache/factual_geometry``) and memory-mapped, so a 4.7 GiB matrix is never fully in RAM.
 
     Supports:
     - Direct ``.npy`` files (local path or ``s3://bucket/key.npy``)
@@ -708,7 +722,20 @@ def load_embedding_matrix(
             return np.asarray(mmap[idx], dtype=np.float32)
         return np.asarray(mmap, dtype=np.float32)
     else:
-        mat = np.asarray(b.get_npy(src), dtype=np.float32)
+        # Copy the object to local disk once (Blobs.download keeps an existing copy) and memory-map
+        # it. get_npy() would hold the whole matrix plus a BytesIO copy in RAM.
+        if b is None or not hasattr(b, "download"):
+            raise ValueError("S3 .npy loading requires a Blobs client with download()")
+        local = Path(local_dir or _default_local_dir()) / Path(src.split("/")[-1]).name
+        local = b.download(src, local)
+        mmap = np.load(local, mmap_mode="r", allow_pickle=False)
+        if mmap.ndim != 2:
+            raise ValueError(f"Expected 2-D embedding matrix at {src}, got shape {mmap.shape}")
+        if max_rows is not None and mmap.shape[0] > max_rows:
+            rng = np.random.RandomState(seed)
+            idx = np.sort(rng.choice(mmap.shape[0], max_rows, replace=False))
+            return np.asarray(mmap[idx], dtype=np.float32)
+        return np.asarray(mmap, dtype=np.float32)
 
     if mat.ndim != 2:
         raise ValueError(f"Expected 2-D embedding matrix at {src}, got shape {mat.shape}")

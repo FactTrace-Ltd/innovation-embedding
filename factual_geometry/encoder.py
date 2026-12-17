@@ -61,10 +61,12 @@ class HarrierEncoder:
 
             device = self.device or ("cuda" if torch.cuda.is_available() else "cpu")
             dtype_name = self.dtype or ("float16" if device.startswith("cuda") else "float32")
+            # ``auto`` matches services/gpu/embedding/embedding_service.py (production loads with dtype="auto").
+            model_dtype = "auto" if dtype_name == "auto" else getattr(torch, dtype_name)
             self._model = SentenceTransformer(
                 self.model_name,
                 device=device,
-                model_kwargs={"dtype": getattr(torch, dtype_name)},
+                model_kwargs={"dtype": model_dtype},
             )
         return self._model
 

@@ -182,3 +182,59 @@ class TestDropInNpzExportAndPCAITQParity:
         assert any(n.startswith("dual_128ret_128") for n in names)
         assert len(fitted) == 6
         assert "Dual-Subspace" in render_transforms_markdown(rows)
+
+
+def _brute_force_step1_recall(groups, vec_map, c, W, distractor_vecs=None, bit_slice=None, k=1):
+    """Reference implementation: explicit per-pair Hamming distances (the pre-vectorized logic)."""
+    sl = bit_slice if bit_slice is not None else slice(None)
+    src = np.stack([vec_map[g.source_text] for g in groups]).astype(np.float32)
+    pool = src if distractor_vecs is None else np.vstack([src, distractor_vecs.astype(np.float32)])
+    pool_bits = (((pool - c) @ W) > 0)[:, sl]
+    hits = total = 0
+    for src_idx, group in enumerate(groups):
+        for v in list(group.consensus) + list(group.conflicts):
+            q = (((vec_map[v.text].astype(np.float32) - c) @ W) > 0)[sl]
+            d = np.sum(q[None, :] != pool_bits, axis=1)
+            rank = int(np.sum(d < d[src_idx])) + 1
+            hits += int(rank <= k)
+            total += 1
+    return hits / total
+
+
+def test_step1_recall_vectorized_matches_bruteforce():
+    from experiments.factual_geometry.loaders import ClaimGroup, ClaimVariant
+    from experiments.factual_geometry.transforms import _step1_recall_at_k
+
+    rng = np.random.default_rng(0)
+    dim, bits = 64, 32
+    W = rng.standard_normal((dim, bits)).astype(np.float32)
+    c = np.zeros(dim, dtype=np.float32)
+    groups, vec_map = [], {}
+    for i in range(20):
+        src = f"src-{i}"
+        vec_map[src] = rng.standard_normal(dim).astype(np.float32)
+        cons, conf = [], []
+        for j in range(3):
+            t = f"cons-{i}-{j}"
+            vec_map[t] = vec_map[src] + 0.3 * rng.standard_normal(dim).astype(np.float32)
+            cons.append(ClaimVariant(variant_id=t, text=t, role="consensus", consensus_subtype="surface"))
+        for j in range(2):
+            t = f"conf-{i}-{j}"
+            vec_map[t] = vec_map[src] + 0.8 * rng.standard_normal(dim).astype(np.float32)
+            conf.append(ClaimVariant(variant_id=t, text=t, role="conflict", conflict_type="Number"))
+        groups.append(ClaimGroup(seed_id=f"g{i}", source_text=src, consensus=tuple(cons), conflicts=tuple(conf)))
+    distractors = rng.standard_normal((15, dim)).astype(np.float32)
+
+    for sl in (None, slice(0, 16), slice(16, 32)):
+        for k in (1, 3):
+            fast = _step1_recall_at_k(groups, vec_map, c, W, distractor_vecs=distractors, bit_slice=sl, k=k)
+            slow = _brute_force_step1_recall(groups, vec_map, c, W, distractor_vecs=distractors, bit_slice=sl, k=k)
+            assert fast == pytest.approx(slow)
+
+
+def test_pilot_version_min_maps_to_surface_and_ctx_to_context():
+    from experiments.factual_geometry.loaders import infer_consensus_subtype
+
+    assert infer_consensus_subtype(version="min") == "surface"
+    assert infer_consensus_subtype(version="MIN") == "surface"
+    assert infer_consensus_subtype(version="ctx") == "context"

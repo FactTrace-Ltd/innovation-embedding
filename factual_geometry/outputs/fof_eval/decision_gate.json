@@ -1,0 +1,110 @@
+[
+  {
+    "candidate": "fof_raw",
+    "checks": [
+      {
+        "slice": "surface",
+        "candidate_sep": 0.7285424073133571,
+        "prompted_sep": 0.867191467750127,
+        "candidate_auc": 0.8137596487332821,
+        "prompted_auc": 0.9073977386774338,
+        "beats": false
+      },
+      {
+        "slice": "Number",
+        "candidate_sep": 0.7305764411027569,
+        "prompted_sep": 0.41729323308270677,
+        "candidate_auc": 0.8378008232616149,
+        "prompted_auc": 0.6305159087477139,
+        "beats": true
+      },
+      {
+        "slice": "Direction",
+        "candidate_sep": 0.17620481927710843,
+        "prompted_sep": 0.5858433734939759,
+        "candidate_auc": 0.44994825979114333,
+        "prompted_auc": 0.7661135203880121,
+        "beats": false
+      }
+    ],
+    "context_sep_candidate": 0.25719591457753016,
+    "context_sep_production": 0.16689879294336118,
+    "hurts_context": false,
+    "recall1000_candidate": 0.7613388309483385,
+    "recall1000_production": 0.9980596652922629,
+    "recall_ok": false,
+    "outcome": "3. Borrow the recipe, not the 80M weights"
+  },
+  {
+    "candidate": "fof_unicode_ws",
+    "checks": [
+      {
+        "slice": "surface",
+        "candidate_sep": 0.7282884713052311,
+        "prompted_sep": 0.867191467750127,
+        "candidate_auc": 0.8136952198326396,
+        "prompted_auc": 0.9073977386774338,
+        "beats": false
+      },
+      {
+        "slice": "Number",
+        "candidate_sep": 0.7305764411027569,
+        "prompted_sep": 0.41729323308270677,
+        "candidate_auc": 0.8378189998937366,
+        "prompted_auc": 0.6305159087477139,
+        "beats": true
+      },
+      {
+        "slice": "Direction",
+        "candidate_sep": 0.17620481927710843,
+        "prompted_sep": 0.5858433734939759,
+        "candidate_auc": 0.45000651689653537,
+        "prompted_auc": 0.7661135203880121,
+        "beats": false
+      }
+    ],
+    "context_sep_candidate": 0.25719591457753016,
+    "context_sep_production": 0.16689879294336118,
+    "hurts_context": false,
+    "recall1000_candidate": null,
+    "recall1000_production": 0.9980596652922629,
+    "recall_ok": null,
+    "outcome": "3. Borrow the recipe, not the 80M weights"
+  },
+  {
+    "candidate": "fof_fof_paper_ascii",
+    "checks": [
+      {
+        "slice": "surface",
+        "candidate_sep": 0.7270187912646013,
+        "prompted_sep": 0.867191467750127,
+        "candidate_auc": 0.8131488486915835,
+        "prompted_auc": 0.9073977386774338,
+        "beats": false
+      },
+      {
+        "slice": "Number",
+        "candidate_sep": 0.7293233082706767,
+        "prompted_sep": 0.41729323308270677,
+        "candidate_auc": 0.8363921342721797,
+        "prompted_auc": 0.6305159087477139,
+        "beats": true
+      },
+      {
+        "slice": "Direction",
+        "candidate_sep": 0.1746987951807229,
+        "prompted_sep": 0.5858433734939759,
+        "candidate_auc": 0.4494940518507986,
+        "prompted_auc": 0.7661135203880121,
+        "beats": false
+      }
+    ],
+    "context_sep_candidate": 0.2574280408542247,
+    "context_sep_production": 0.16689879294336118,
+    "hurts_context": false,
+    "recall1000_candidate": null,
+    "recall1000_production": 0.9980596652922629,
+    "recall_ok": null,
+    "outcome": "3. Borrow the recipe, not the 80M weights"
+  }
+]

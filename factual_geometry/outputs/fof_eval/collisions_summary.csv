@@ -1,0 +1,8 @@
+condition,pair6_cosine,closest_numeric_entity_pair,closest_numeric_entity_cosine,margin_pair6_minus_closest,all_numeric_entity_below_trivial,n_numeric_entity_below_all_trivial,pair4_rank,pair4_below_all_trivial,order_most_to_least_similar
+harrier_raw,0.999558,5,0.999418,0.00013999999999991797,False,0,5,False,6 > 5 > 3 > 7 > 4 > 1 > 2 > 8 > 9
+base_raw,0.9997662305831909,5,0.9948475956916809,0.00491863489151001,False,4,8,True,6 > 9 > 5 > 7 > 8 > 1 > 3 > 4 > 2
+base_unicode_ws,0.9997662305831909,5,0.9948475956916809,0.00491863489151001,False,4,8,True,6 > 9 > 5 > 7 > 8 > 1 > 3 > 4 > 2
+base_fof_paper_ascii,0.9997662305831909,5,0.9948475956916809,0.00491863489151001,False,4,8,True,6 > 9 > 5 > 7 > 8 > 1 > 3 > 4 > 2
+fof_raw,0.9999574422836304,3,0.8259793519973755,0.17397809028625488,True,6,5,True,6 > 9 > 8 > 3 > 4 > 2 > 1 > 5 > 7
+fof_unicode_ws,0.9999574422836304,3,0.8259793519973755,0.17397809028625488,True,6,5,True,6 > 9 > 8 > 3 > 4 > 2 > 1 > 5 > 7
+fof_fof_paper_ascii,0.9999574422836304,3,0.8259793519973755,0.17397809028625488,True,6,8,True,6 > 9 > 8 > 3 > 2 > 1 > 5 > 4 > 7

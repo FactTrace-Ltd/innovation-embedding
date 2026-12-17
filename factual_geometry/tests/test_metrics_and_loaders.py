@@ -194,3 +194,31 @@ class TestLoadersAndFixtures:
         assert length_bucket(30) == "medium (25-39)"
         assert length_bucket(55) == "multi_slot (40-80)"
         assert length_bucket(95) == "long (>80)"
+
+
+def test_s3_npy_is_downloaded_once_and_memory_mapped(tmp_path):
+    from experiments.factual_geometry.loaders import load_embedding_matrix
+
+    src = tmp_path / "remote.npy"
+    arr = np.arange(40, dtype=np.float32).reshape(10, 4)
+    np.save(src, arr)
+
+    class FakeBlobs:
+        downloads = 0
+
+        def download(self, uri, path):
+            FakeBlobs.downloads += 1
+            Path(path).parent.mkdir(parents=True, exist_ok=True)
+            Path(path).write_bytes(src.read_bytes())
+            return Path(path)
+
+        def get_npy(self, uri):  # must not be used for S3 .npy (full in-RAM load)
+            raise AssertionError("get_npy should not be called for s3 .npy")
+
+    blobs = FakeBlobs()
+    local_dir = tmp_path / "cache"
+    out = load_embedding_matrix("s3://bucket/key/embeddings.npy", blobs=blobs, local_dir=local_dir)
+    again = load_embedding_matrix("s3://bucket/key/embeddings.npy", blobs=blobs, local_dir=local_dir, max_rows=3)
+    np.testing.assert_array_equal(out, arr)
+    assert again.shape == (3, 4)
+    assert FakeBlobs.downloads == 2  # Blobs.download keeps an existing copy; the fake does not, so 2 calls

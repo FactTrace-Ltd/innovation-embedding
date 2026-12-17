@@ -1,0 +1,9 @@
+condition,separable,separation_trap_failure,cohesion_context_failure,both_cohesion_and_separation,insufficient_data
+harrier_raw,1741,1920,1368,719,0
+harrier_contradiction_sensitive,2507,1448,1459,334,0
+base_raw,1777,1903,1360,708,0
+base_unicode_ws,1778,1901,1362,707,0
+base_fof_paper_ascii,1784,1896,1361,707,0
+fof_raw,2149,1744,1189,666,0
+fof_unicode_ws,2149,1744,1188,667,0
+fof_fof_paper_ascii,2145,1745,1192,666,0

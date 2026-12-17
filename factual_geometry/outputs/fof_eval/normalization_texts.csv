@@ -1,0 +1,4 @@
+norm_mode,n_texts,n_changed,n_non_ascii_after
+raw,22532,0,4885
+unicode_ws,22532,554,4429
+fof_paper_ascii,22532,4885,0

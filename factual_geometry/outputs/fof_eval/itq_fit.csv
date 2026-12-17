@@ -1,0 +1,3 @@
+condition,label,n_fit,itq_sample,itq_iters,variance_top_bits,bit_balance_min,bit_balance_max,bit_balance_mean,frac_bits_48_51,pilot_bit_balance_min,pilot_bit_balance_max,fit_id,params_path
+base_raw,F2LLM-v2-80M (raw),100000,50000,50,0.9827535196506939,0.49225,0.5063,0.5002180468749999,1.0,0.401384697319368,0.6085123380081662,904c17b4c2a307cb,experiments/factual_geometry/outputs/base_f2llm_pca_itq_params.npz
+fof_raw,FOF-80M (raw),100000,50000,50,0.9991436575472701,0.45701,0.54012,0.500846171875,0.5703125,0.4375554766554234,0.581439730161548,f8d77de4a5bdd6af,experiments/factual_geometry/outputs/fof_pca_itq_params.npz

@@ -530,6 +530,7 @@ def _step1_recall_at_k(
     Queries are all Consensus and Conflict variants (since Step 1 must retrieve the source
     claim for *both* Consensus paraphrases and Conflict contradictions).
     """
+    sl = bit_slice if bit_slice is not None else slice(None)
     source_texts = [g.source_text for g in groups]
     src_mat = np.stack([vec_map[t] for t in source_texts], axis=0).astype(np.float32)
     pool = (
@@ -537,27 +538,35 @@ def _step1_recall_at_k(
         if distractor_vecs is not None and distractor_vecs.size > 0
         else src_mat
     )
-    pool_bits = ((pool - c) @ W) > 0
+    # Binary codes as float32 so Hamming distance is one matrix product per query chunk:
+    # d(a, b) = |a| + |b| - 2 a.b. Exact for <= 2^24 bits, which covers the 256-bit codes.
+    pool_bits = (((pool - c) @ W) > 0)[:, sl].astype(np.float32)
+    pool_ones = pool_bits.sum(axis=1)
+
+    q_texts: list[str] = []
+    q_src: list[int] = []
+    for src_idx, group in enumerate(groups):
+        for v in list(group.consensus) + list(group.conflicts):
+            q_texts.append(v.text)
+            q_src.append(src_idx)
+    if not q_texts:
+        return math.nan
+
+    q_src_arr = np.asarray(q_src, dtype=np.int64)
+    q_mat = np.stack([vec_map[t] for t in q_texts], axis=0).astype(np.float32)
+    q_bits = (((q_mat - c) @ W) > 0)[:, sl].astype(np.float32)
 
     hits = 0
-    total = 0
-    for src_idx, group in enumerate(groups):
-        variants = list(group.consensus) + list(group.conflicts)
-        if not variants:
-            continue
-        q_mat = np.stack([vec_map[v.text] for v in variants], axis=0).astype(np.float32)
-        q_bits = ((q_mat - c) @ W) > 0
-        dists = np.asarray(
-            hamming_distance(q_bits, pool_bits, normalized=False, bit_slice=bit_slice),
-            dtype=np.float64,
-        )
-        # Rank of true source (break ties pessimistically/deterministically by index)
-        for row_d in dists:
-            rank = int(np.sum(row_d < row_d[src_idx])) + 1
-            if rank <= k:
-                hits += 1
-            total += 1
-    return float(hits / total) if total else math.nan
+    chunk = 2048
+    for start in range(0, len(q_texts), chunk):
+        qb = q_bits[start : start + chunk]
+        dists = qb.sum(axis=1)[:, None] + pool_ones[None, :] - 2.0 * (qb @ pool_bits.T)
+        true_d = dists[np.arange(len(qb)), q_src_arr[start : start + chunk]]
+        # Rank = 1 + number of candidates strictly closer than the true source (ties resolved
+        # in the source's favour, matching the previous implementation).
+        ranks = np.sum(dists < true_d[:, None], axis=1) + 1
+        hits += int(np.sum(ranks <= k))
+    return float(hits / len(q_texts))
 
 
 @dataclass

@@ -1,0 +1,113 @@
+{
+  "source": "experiments/factual_geometry/collisions_and_near_neighbors.md (texts verified verbatim against s3://facttrace-pilot-deliverables/scalability/claims; harrier_cosine_stored from scalability embeddings.npy)",
+  "pairs": [
+    {
+      "pair": 1,
+      "tag": "numeric",
+      "change": "Number change: up-regulated 2.1 fold vs 2.34 fold",
+      "claim_id_a": "2fc1fbd5-1886-5e6c-9d8b-5e7f16b0bcd7",
+      "claim_id_b": "6c041185-2ade-5876-b93b-9815b42938a9",
+      "text_a": "The three mitochondrial genes that encode structural proteins located in the outer mitochondrial membrane were up-regulated 2.1 fold in the contrast between the fetal 120 d and postnatal 150 d samples.",
+      "text_b": "The three mitochondrial genes that encode structural proteins located in the outer mitochondrial membrane were up-regulated 2.34 fold in the contrast between the fetal 120 d and postnatal 150 d samples.",
+      "harrier_cosine_report": 0.9979,
+      "harrier_cosine_stored": 0.997931,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 2,
+      "tag": "numeric",
+      "change": "Numbers + condition: 2.20 Å (10 conformations) vs 1.66 Å (100 conformations)",
+      "claim_id_a": "295c8a6c-ceeb-525f-baf1-b27b2d3c62d4",
+      "claim_id_b": "672957b1-e5a2-5fcb-b06e-36b6c970227d",
+      "text_a": "MODPEP2.0 achieved a high sampling accuracy with an average Cα RMSD of 2.20 Å when 10 conformations were considered, compared with 3.41 Å for PEP-FOLD, 3.44 Å for ETKDG, and 3.09 Å for mETKDG.",
+      "text_b": "MODPEP2.0 achieved a high sampling accuracy with an average Cα RMSD of 1.66 Å when 100 conformations were considered, compared with 2.62 Å for PEP-FOLD, 3.16 Å for ETKDG, and 2.72 Å for mETKDG.",
+      "harrier_cosine_report": 0.9978,
+      "harrier_cosine_stored": 0.997816,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 3,
+      "tag": "numeric",
+      "change": "Number change: p = 0.003 vs p = 0.037",
+      "claim_id_a": "1b907f74-da9a-5fa4-bac9-4ec514113ffc",
+      "claim_id_b": "387a91ca-bcdc-5c97-ba3e-9c7fb2de10dc",
+      "text_a": "Only high miR-21 and high miR-200c expression emerged as independent prognostic factors associated with shorter DFS (p = 0.003).",
+      "text_b": "Only high miR-21 and high miR-200c expression emerged as independent prognostic factors associated with shorter DFS (p = 0.037).",
+      "harrier_cosine_report": 0.9993,
+      "harrier_cosine_stored": 0.999312,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 4,
+      "tag": "entity_swap",
+      "change": "Entity IDs: ucqPA.A5–2 / ccqPA.A5–5 vs ucqPA.A5–3 / ccqPA.A5–6",
+      "claim_id_a": "27e88556-37d9-5652-8bc0-4e93e4893e69",
+      "claim_id_b": "6be7df45-a1fc-525c-9d24-5164ee1ff40c",
+      "text_a": "The unconditional QTL ucqPA.A5–2, co-localized with ccqPA.A5–5, still showed additive effects with similar values to the corresponding conditional QTL when the influence of C18:0 on C16:0 was excluded.",
+      "text_b": "The unconditional QTL ucqPA.A5–3, co-localized with ccqPA.A5–6, still showed additive effects with similar values to the corresponding conditional QTL when the influence of C18:0 on C16:0 was excluded.",
+      "harrier_cosine_report": 0.9985,
+      "harrier_cosine_stored": 0.998484,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 5,
+      "tag": "numeric",
+      "change": "Number change: ~31% homology vs ~49% homology",
+      "claim_id_a": "0dac90e4-3bda-508f-a117-ba9675e4156e",
+      "claim_id_b": "773eb70e-0e2b-5be8-9a42-e50b1c85a58e",
+      "text_a": "GBA1 orthologs in D. melanogaster located on chromosome 3 (dGBA1a and dGBA1b) encode proteins with ~31% homology to human GCase, respectively.",
+      "text_b": "GBA1 orthologs in D. melanogaster located on chromosome 3 (dGBA1a and dGBA1b) encode proteins with ~49% homology to human GCase, respectively.",
+      "harrier_cosine_report": 0.9994,
+      "harrier_cosine_stored": 0.999418,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 6,
+      "tag": "trivial",
+      "change": "Trivial paraphrase: 'than in' vs 'than those in'",
+      "claim_id_a": "709e774f-8b68-5a10-9f8a-ab9f9cb7c68a",
+      "claim_id_b": "3997863a-5819-56e5-88f0-a57d15328164",
+      "text_a": "In the dominant model of rs1333045, the serum levels of LDL in the CC genotype were higher than in the TC + TT genotype (P = 0.032).",
+      "text_b": "In the dominant model of rs1333045, the serum levels of LDL in the CC genotype were higher than those in the TC + TT genotype (P = 0.032).",
+      "harrier_cosine_report": 0.9996,
+      "harrier_cosine_stored": 0.999558,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 7,
+      "tag": "numeric",
+      "change": "Number + condition: 22% at 60% intensity vs 61% at 75% intensity",
+      "claim_id_a": "a5ba1045-0e4a-59bf-b265-38dff3a30b0d",
+      "claim_id_b": "5af4fe2a-0978-5143-b29d-e3568832dcc1",
+      "text_a": "The post-exercise increase in ΔBF pulsations in patellar bone (“hyperhemia”) depends on the intensity of the quadriceps femoris contraction, with an increase of 22% in ΔBF for an isotonic exercise intensity of 60% of one repetition maximum.",
+      "text_b": "The post-exercise increase in ΔBF pulsations in patellar bone (“hyperhemia”) depends on the intensity of the quadriceps femoris contraction, with an increase of 61% in ΔBF for an isotonic exercise intensity of 75% of one repetition maximum.",
+      "harrier_cosine_report": 0.9992,
+      "harrier_cosine_stored": 0.999244,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 8,
+      "tag": "trivial",
+      "change": "Trivial paraphrase: 'Of 48 patients' vs 'Out of 48 patients'",
+      "claim_id_a": "7642b89b-ce26-55f0-97eb-11d36a0ff91d",
+      "claim_id_b": "123104eb-557f-5b6b-b591-5844f3db5a54",
+      "text_a": "Of 48 patients who developed barotrauma, 22 (45.8%) presented with pneumomediastinum.",
+      "text_b": "Out of 48 patients who developed barotrauma, 22 (45.8%) presented with pneumomediastinum.",
+      "harrier_cosine_report": 0.9965,
+      "harrier_cosine_stored": 0.996527,
+      "hamming_256bit": 0
+    },
+    {
+      "pair": 9,
+      "tag": "trivial",
+      "change": "Trivial paraphrase: 'The results suggest' vs 'The results obtained suggest'",
+      "claim_id_a": "236d50d1-477d-56e9-bf62-b8c9d2006f55",
+      "claim_id_b": "0a7647b8-8dee-55f3-83e7-22e6914e1ccf",
+      "text_a": "The results suggest that LlGAMYB is coexpressed with LlMIR159 in yellow lupine anthers.",
+      "text_b": "The results obtained suggest that LlGAMYB is coexpressed with LlMIR159 in yellow lupine anthers.",
+      "harrier_cosine_report": 0.9949,
+      "harrier_cosine_stored": 0.994856,
+      "hamming_256bit": 0
+    }
+  ]
+}
