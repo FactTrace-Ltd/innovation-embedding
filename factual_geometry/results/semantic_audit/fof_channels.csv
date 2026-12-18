@@ -1,0 +1,71 @@
+method,fold,channel,auc,firing_rate_negative
+product/linf/r4,0,Number,0.1268525,0.204
+product/linf/r4,0,Direction,0.10025025,0.1125
+product/linf/r4,0,Significance,0.0574565,0.02
+product/linf/r4,0,Scope,0.0486555,0.162
+product/linf/r4,0,Causal wording,0.0327955,0.065
+product/linf/r4,0,Certainty,0.04896375,0.1265
+product/linf/r4,0,Attribution,0.15511675,0.31
+product/linf/r4,1,Number,0.12046325,0.1865
+product/linf/r4,1,Direction,0.107708,0.111
+product/linf/r4,1,Significance,0.059737,0.023
+product/linf/r4,1,Scope,0.03972,0.1745
+product/linf/r4,1,Causal wording,0.0312615,0.0545
+product/linf/r4,1,Certainty,0.0672125,0.153
+product/linf/r4,1,Attribution,0.14747925,0.2975
+product/linf/r4,2,Number,0.1232625,0.1985
+product/linf/r4,2,Direction,0.10762475,0.1145
+product/linf/r4,2,Significance,0.0604265,0.027
+product/linf/r4,2,Scope,0.05101825,0.1685
+product/linf/r4,2,Causal wording,0.03402175,0.0695
+product/linf/r4,2,Certainty,0.037453,0.108
+product/linf/r4,2,Attribution,0.1765165,0.314
+product/linf/r4,3,Number,0.1224065,0.189
+product/linf/r4,3,Direction,0.105141,0.112
+product/linf/r4,3,Significance,0.06238725,0.0235
+product/linf/r4,3,Scope,0.04558075,0.18
+product/linf/r4,3,Causal wording,0.028285,0.053
+product/linf/r4,3,Certainty,0.045056,0.1185
+product/linf/r4,3,Attribution,0.20540825,0.324
+product/linf/r4,4,Number,0.12710625,0.1945
+product/linf/r4,4,Direction,0.1023645,0.1075
+product/linf/r4,4,Significance,0.05813775,0.0235
+product/linf/r4,4,Scope,0.04055125,0.142
+product/linf/r4,4,Causal wording,0.029625,0.0595
+product/linf/r4,4,Certainty,0.048256,0.1145
+product/linf/r4,4,Attribution,0.1712345,0.3585
+product/linf/r8,0,Number,0.10897975,0.22
+product/linf/r8,0,Direction,0.067409,0.1295
+product/linf/r8,0,Significance,0.0500215,0.021
+product/linf/r8,0,Scope,0.0306645,0.164
+product/linf/r8,0,Causal wording,0.030429,0.084
+product/linf/r8,0,Certainty,0.03096825,0.1715
+product/linf/r8,0,Attribution,0.06362,0.21
+product/linf/r8,1,Number,0.106067,0.2135
+product/linf/r8,1,Direction,0.08090125,0.124
+product/linf/r8,1,Significance,0.04621825,0.024
+product/linf/r8,1,Scope,0.0247665,0.1745
+product/linf/r8,1,Causal wording,0.02136525,0.0615
+product/linf/r8,1,Certainty,0.03705075,0.181
+product/linf/r8,1,Attribution,0.0702045,0.2215
+product/linf/r8,2,Number,0.1075465,0.2145
+product/linf/r8,2,Direction,0.07930225,0.1275
+product/linf/r8,2,Significance,0.0508015,0.021
+product/linf/r8,2,Scope,0.032562,0.1665
+product/linf/r8,2,Causal wording,0.033138,0.09
+product/linf/r8,2,Certainty,0.022973,0.125
+product/linf/r8,2,Attribution,0.07489225,0.2555
+product/linf/r8,3,Number,0.1050755,0.2055
+product/linf/r8,3,Direction,0.0749005,0.122
+product/linf/r8,3,Significance,0.04847625,0.0205
+product/linf/r8,3,Scope,0.02925675,0.167
+product/linf/r8,3,Causal wording,0.01950175,0.056
+product/linf/r8,3,Certainty,0.01936825,0.1
+product/linf/r8,3,Attribution,0.093222,0.329
+product/linf/r8,4,Number,0.09952175,0.2205
+product/linf/r8,4,Direction,0.07299825,0.123
+product/linf/r8,4,Significance,0.04430425,0.03
+product/linf/r8,4,Scope,0.022629,0.152
+product/linf/r8,4,Causal wording,0.0226475,0.072
+product/linf/r8,4,Certainty,0.02002675,0.119
+product/linf/r8,4,Attribution,0.0837615,0.2835

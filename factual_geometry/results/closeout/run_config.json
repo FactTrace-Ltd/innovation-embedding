@@ -1,0 +1,30 @@
+{
+  "n_groups": 5748,
+  "n_pairs": 16795,
+  "n_queries": 16795,
+  "pool_size": 105748,
+  "splits_fingerprint": "025a170cf45cc725",
+  "itq_params": "/home/ubuntu/FactTrace-Prod/services/cpu/fingerprint/pca_itq_params.npz",
+  "seed": 42,
+  "corpus_size": 100000,
+  "gate": {
+    "status": "KEEP",
+    "worst_drop_pp": 0.8820798514391881,
+    "drops_pp": {
+      "paraphrase_context": 0.8820798514391881,
+      "conflict_Number": 0.24077046548957037
+    },
+    "tolerance_pp": 1.0
+  },
+  "verdict": {
+    "numeric_status": "READY for Step-4 integration (forward and shorter_to_longer)",
+    "id_status": "DROP",
+    "context_forward_fpr": 0.4642525533890436,
+    "context_reverse_fpr": 61.745589600742804,
+    "context_stl_fpr": 0.8588672237697307,
+    "number_forward": 93.17817014446229,
+    "number_stl": 93.25842696629213,
+    "number_unit_label": 47.8330658105939,
+    "id_either_fpr": 21.007428040854226
+  }
+}

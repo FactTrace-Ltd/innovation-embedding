@@ -204,6 +204,8 @@ class HFEmbeddingEncoder:
         expected_dim: int = EXPECTED_DIM,
         verify_pooling: bool = True,
         backend_factory: Callable[..., Any] | None = None,
+        max_batch_token_sq: int | None = None,
+        checkpoint_every: int = 256,
     ) -> None:
         if norm_mode not in NORM_MODES:
             raise ValueError(f"Unknown norm mode {norm_mode!r}; expected one of {NORM_MODES}")
@@ -213,6 +215,8 @@ class HFEmbeddingEncoder:
         self.device = device
         self.batch_size = batch_size
         self.max_seq_length = max_seq_length
+        self.max_batch_token_sq = max_batch_token_sq
+        self.checkpoint_every = checkpoint_every
         self.cache_dir = Path(cache_dir) if cache_dir is not None else None
         self.expected_dim = expected_dim
         self.verify_pooling = verify_pooling
@@ -316,18 +320,30 @@ class HFEmbeddingEncoder:
             backend = self._get_backend()
             m_keys = list(missing)
             m_texts = [missing[k] for k in m_keys]
-            order = np.argsort([-len(t) for t in m_texts], kind="stable")
-            ordered = [m_texts[i] for i in order]
-            raw = backend.encode(ordered, batch_size=self.batch_size)
-            if raw.shape[1] != self.expected_dim:
-                raise ValueError(f"{self.model_id}: output dim {raw.shape[1]} != expected {self.expected_dim}")
-            restored = np.zeros_like(raw, dtype=np.float32)
-            restored[order] = raw
-            restored = l2_normalize(restored)
             lengths = backend.token_lengths(m_texts)
-            for k, vec, n in zip(m_keys, restored, lengths):
-                store[k] = vec
-                lens_store[k] = int(n)
+            order = np.argsort([-int(n) for n in lengths], kind="stable")
+            start = 0
+            since_save = 0
+            while start < len(order):
+                idx0 = int(order[start])
+                tok = max(1, min(int(lengths[idx0]), self.max_seq_length))
+                if self.max_batch_token_sq is not None:
+                    size = max(1, min(self.batch_size, int(self.max_batch_token_sq) // (tok * tok)))
+                else:
+                    size = self.batch_size
+                idx = [int(i) for i in order[start : start + size]]
+                raw = l2_normalize(backend.encode([m_texts[i] for i in idx], batch_size=len(idx)))
+                if raw.shape[1] != self.expected_dim:
+                    raise ValueError(f"{self.model_id}: output dim {raw.shape[1]} != expected {self.expected_dim}")
+                for i, vec in zip(idx, raw):
+                    store[m_keys[i]] = vec
+                    lens_store[m_keys[i]] = int(lengths[i])
+                start += len(idx)
+                since_save += len(idx)
+                if cache is not None and since_save >= self.checkpoint_every:
+                    cache.save()
+                    since_save = 0
+                    LOG.info("%s/%s: encoded %d / %d missing texts", self.label, self.norm_mode, start, len(order))
             if cache is not None:
                 cache.save()
 

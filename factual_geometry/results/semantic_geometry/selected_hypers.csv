@@ -1,0 +1,11 @@
+encoder,fold,alpha_pooled,alpha_balanced,gamma_pooled/cons,gamma_balanced/cons,gamma_pooled/cons_style,gamma_balanced/cons_style
+raw,0,5.0,5.0,0.1,0.1,0.1,0.1
+raw,1,5.0,5.0,0.1,0.1,0.1,0.1
+raw,2,5.0,5.0,0.1,0.1,0.1,0.1
+raw,3,5.0,5.0,0.1,0.1,0.1,0.1
+raw,4,5.0,5.0,0.1,0.1,0.1,0.1
+prompted,0,2.0,2.0,1.0,1.0,1.0,1.0
+prompted,1,2.0,2.0,1.0,1.0,1.0,1.0
+prompted,2,2.0,2.0,1.0,1.0,1.0,1.0
+prompted,3,2.0,2.0,1.0,1.0,1.0,1.0
+prompted,4,2.0,2.0,1.0,1.0,1.0,1.0

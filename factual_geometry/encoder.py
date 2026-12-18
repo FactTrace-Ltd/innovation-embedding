@@ -46,12 +46,16 @@ class HarrierEncoder:
         dtype: str | None = None,
         batch_size: int = 32,
         cache_dir: str | Path | None = None,
+        max_batch_token_sq: int | None = None,
     ) -> None:
         self.model_name = model_name
         self.device = device
         self.dtype = dtype
         self.batch_size = batch_size
         self.cache_dir = Path(cache_dir) if cache_dir is not None else None
+        # Attention memory grows with ``batch * tokens**2``. With a budget set, long texts go through in
+        # smaller batches (never truncated, as in production); ``None`` keeps fixed ``batch_size`` batches.
+        self.max_batch_token_sq = max_batch_token_sq
         self._model = None
 
     def _load_model(self):
@@ -69,6 +73,19 @@ class HarrierEncoder:
                 model_kwargs={"dtype": model_dtype},
             )
         return self._model
+
+    def unload(self) -> None:
+        """Drop the model from GPU/CPU RAM. Cached vectors on disk are kept."""
+        if self._model is None:
+            return
+        self._model = None
+        try:
+            import torch
+
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+        except ImportError:
+            pass
 
     def _cache_key(self, text: str, prompt: str | None) -> str:
         payload = f"{self.model_name}\n{prompt or ''}\n{text}"
@@ -102,7 +119,9 @@ class HarrierEncoder:
             if k not in cached and k not in missing_map:
                 missing_map[k] = t
 
-        if missing_map:
+        if missing_map and self.max_batch_token_sq is not None:
+            self._encode_budgeted(missing_map, prompt, cached, cache_path)
+        elif missing_map:
             missing_keys = list(missing_map.keys())
             missing_texts = [missing_map[k] for k in missing_keys]
             # Sort longest-first like shared/libs/claim_matcher/embed.py to reduce padding waste.
@@ -121,14 +140,56 @@ class HarrierEncoder:
             restored = l2_normalize(restored)
             for k, vec in zip(missing_keys, restored):
                 cached[k] = vec
-
-            if cache_path is not None:
-                cache_path.parent.mkdir(parents=True, exist_ok=True)
-                all_keys = np.array(list(cached.keys()))
-                all_vecs = np.stack([cached[k] for k in all_keys], axis=0).astype(np.float32)
-                np.savez(cache_path, keys=all_keys, vectors=all_vecs)
+            self._save_cache(cache_path, cached)
 
         return np.stack([cached[k] for k in keys], axis=0).astype(np.float32)
+
+    @staticmethod
+    def _save_cache(cache_path: Path | None, cached: dict[str, np.ndarray]) -> None:
+        if cache_path is None:
+            return
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        all_keys = np.array(list(cached.keys()))
+        all_vecs = np.stack([cached[k] for k in all_keys], axis=0).astype(np.float32)
+        np.savez(cache_path, keys=all_keys, vectors=all_vecs)
+
+    def _encode_budgeted(
+        self,
+        missing_map: dict[str, str],
+        prompt: str | None,
+        cached: dict[str, np.ndarray],
+        cache_path: Path | None,
+        checkpoint_every: int = 1000,
+    ) -> None:
+        """Encode longest-first in batches sized so ``batch * tokens**2`` stays within the budget."""
+        model = self._load_model()
+        keys = list(missing_map.keys())
+        texts = [missing_map[k] for k in keys]
+        n_prompt = len(model.tokenizer(prompt, padding=False, truncation=False)["input_ids"]) if prompt else 0
+        lengths = [len(ids) + n_prompt for ids in model.tokenizer(texts, padding=False, truncation=False)["input_ids"]]
+        order = sorted(range(len(texts)), key=lambda i: -lengths[i])
+        start = 0
+        since_save = 0
+        while start < len(order):
+            longest = max(1, lengths[order[start]])
+            size = max(1, min(self.batch_size, int(self.max_batch_token_sq) // (longest * longest)))
+            idx = order[start : start + size]
+            raw = model.encode(
+                [texts[i] for i in idx],
+                prompt=prompt or None,
+                batch_size=size,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+                show_progress_bar=False,
+            )
+            for i, vec in zip(idx, l2_normalize(np.asarray(raw, dtype=np.float32))):
+                cached[keys[i]] = vec
+            start += size
+            since_save += size
+            if since_save >= checkpoint_every:
+                self._save_cache(cache_path, cached)
+                since_save = 0
+        self._save_cache(cache_path, cached)
 
 
 class PrecomputedEncoder:

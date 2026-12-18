@@ -17,3 +17,10 @@ FIXTURES_DIR = PACKAGE_ROOT / "fixtures"
 RESULTS_DIR = PACKAGE_ROOT / "results"
 CACHE_DIR = PACKAGE_ROOT / "cache"
 DOCS_DIR = PACKAGE_ROOT / "docs"
+
+# Step-2 hybrid benchmark and adaptation ladder (experiments/factual_geometry/step2).
+SPLITS_DIR = RESULTS_DIR / "splits"
+STEP2_RESULTS_DIR = RESULTS_DIR / "step2_hybrid"
+ADAPTATION_DIR = RESULTS_DIR / "regularized_adaptation"
+STEP2_HARRIER_CACHE_DIR = CACHE_DIR / "harrier_step2"
+SEMANTIC_RESULTS_DIR = RESULTS_DIR / "semantic_geometry"

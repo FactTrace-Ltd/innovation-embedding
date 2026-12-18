@@ -1,0 +1,253 @@
+pair,tag,channel,distance,is_winner,linf,method,family,center,clip
+1,,Certainty,0.4,1,0.4,product/linf/r4,1bit,none,n/a
+2,,Certainty,0.4,1,0.4,product/linf/r4,1bit,none,n/a
+3,,Direction,0.4,1,0.4,product/linf/r4,1bit,none,n/a
+4,,Number,0.0,0,0.6,product/linf/r4,1bit,none,n/a
+4,,Direction,0.6,1,0.6,product/linf/r4,1bit,none,n/a
+4,,Significance,0.0,0,0.6,product/linf/r4,1bit,none,n/a
+4,,Scope,0.0,0,0.6,product/linf/r4,1bit,none,n/a
+4,,Causal wording,0.2,0,0.6,product/linf/r4,1bit,none,n/a
+4,,Certainty,0.4,0,0.6,product/linf/r4,1bit,none,n/a
+4,,Attribution,0.0,0,0.6,product/linf/r4,1bit,none,n/a
+5,,Direction,0.6,1,0.6,product/linf/r4,1bit,none,n/a
+6,,Number,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+6,,Direction,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+6,,Significance,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+6,,Scope,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+6,,Causal wording,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+6,,Certainty,0.2,1,0.2,product/linf/r4,1bit,none,n/a
+6,,Attribution,0.0,0,0.2,product/linf/r4,1bit,none,n/a
+7,,Attribution,0.6,1,0.6,product/linf/r4,1bit,none,n/a
+8,,Scope,0.2,1,0.2,product/linf/r4,1bit,none,n/a
+9,,Number,0.0,1,0.0,product/linf/r4,1bit,none,n/a
+1,,Significance,0.6,1,0.6,product/linf/r4,1bit,mean,n/a
+2,,Certainty,1.0,1,1.0,product/linf/r4,1bit,mean,n/a
+3,,Number,0.0,1,0.0,product/linf/r4,1bit,mean,n/a
+4,,Number,0.0,0,0.6,product/linf/r4,1bit,mean,n/a
+4,,Direction,0.0,0,0.6,product/linf/r4,1bit,mean,n/a
+4,,Significance,0.6,1,0.6,product/linf/r4,1bit,mean,n/a
+4,,Scope,0.0,0,0.6,product/linf/r4,1bit,mean,n/a
+4,,Causal wording,0.4,0,0.6,product/linf/r4,1bit,mean,n/a
+4,,Certainty,0.2,0,0.6,product/linf/r4,1bit,mean,n/a
+4,,Attribution,0.2,0,0.6,product/linf/r4,1bit,mean,n/a
+5,,Attribution,1.6,1,1.6,product/linf/r4,1bit,mean,n/a
+6,,Number,0.0,0,0.2,product/linf/r4,1bit,mean,n/a
+6,,Direction,0.0,0,0.2,product/linf/r4,1bit,mean,n/a
+6,,Significance,0.2,1,0.2,product/linf/r4,1bit,mean,n/a
+6,,Scope,0.2,0,0.2,product/linf/r4,1bit,mean,n/a
+6,,Causal wording,0.0,0,0.2,product/linf/r4,1bit,mean,n/a
+6,,Certainty,0.0,0,0.2,product/linf/r4,1bit,mean,n/a
+6,,Attribution,0.0,0,0.2,product/linf/r4,1bit,mean,n/a
+7,,Attribution,1.6,1,1.6,product/linf/r4,1bit,mean,n/a
+8,,Certainty,0.4,1,0.4,product/linf/r4,1bit,mean,n/a
+9,,Number,0.2,1,0.2,product/linf/r4,1bit,mean,n/a
+1,,Direction,0.6,1,0.6,product/linf/r4,1bit,median,n/a
+2,,Significance,1.2,1,1.2,product/linf/r4,1bit,median,n/a
+3,,Number,0.4,1,0.4,product/linf/r4,1bit,median,n/a
+4,,Number,0.4,0,0.8,product/linf/r4,1bit,median,n/a
+4,,Direction,0.2,0,0.8,product/linf/r4,1bit,median,n/a
+4,,Significance,0.0,0,0.8,product/linf/r4,1bit,median,n/a
+4,,Scope,0.2,0,0.8,product/linf/r4,1bit,median,n/a
+4,,Causal wording,0.8,1,0.8,product/linf/r4,1bit,median,n/a
+4,,Certainty,0.4,0,0.8,product/linf/r4,1bit,median,n/a
+4,,Attribution,0.4,0,0.8,product/linf/r4,1bit,median,n/a
+5,,Attribution,2.0,1,2.0,product/linf/r4,1bit,median,n/a
+6,,Number,0.0,1,0.0,product/linf/r4,1bit,median,n/a
+6,,Direction,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+6,,Significance,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+6,,Scope,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+6,,Causal wording,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+6,,Certainty,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+6,,Attribution,0.0,0,0.0,product/linf/r4,1bit,median,n/a
+7,,Significance,1.0,1,1.0,product/linf/r4,1bit,median,n/a
+8,,Significance,0.4,1,0.4,product/linf/r4,1bit,median,n/a
+9,,Number,0.0,1,0.0,product/linf/r4,1bit,median,n/a
+1,,Number,1.9724894505611847,1,1.9724894505611847,product/linf/r4,4bit,none,none
+2,,Number,2.433167724849056,1,2.433167724849056,product/linf/r4,4bit,none,none
+3,,Certainty,1.0292528739883946,1,1.0292528739883946,product/linf/r4,4bit,none,none
+4,,Number,1.8299318670841445,1,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Direction,0.682842712474619,0,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Significance,0.2,0,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Scope,0.2,0,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Causal wording,0.4,0,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Certainty,0.2,0,1.8299318670841445,product/linf/r4,4bit,none,none
+4,,Attribution,0.4,0,1.8299318670841445,product/linf/r4,4bit,none,none
+5,,Number,5.708492152158206,1,5.708492152158206,product/linf/r4,4bit,none,none
+6,,Number,0.0,0,0.6,product/linf/r4,4bit,none,none
+6,,Direction,0.4,0,0.6,product/linf/r4,4bit,none,none
+6,,Significance,0.2,0,0.6,product/linf/r4,4bit,none,none
+6,,Scope,0.0,0,0.6,product/linf/r4,4bit,none,none
+6,,Causal wording,0.0,0,0.6,product/linf/r4,4bit,none,none
+6,,Certainty,0.6,1,0.6,product/linf/r4,4bit,none,none
+6,,Attribution,0.2,0,0.6,product/linf/r4,4bit,none,none
+7,,Number,5.430082546663274,1,5.430082546663274,product/linf/r4,4bit,none,none
+8,,Number,0.9656854249492379,1,0.9656854249492379,product/linf/r4,4bit,none,none
+9,,Number,0.48284271247461896,1,0.48284271247461896,product/linf/r4,4bit,none,none
+1,,Number,2.853724330488787,1,2.853724330488787,product/linf/r4,4bit,none,p1-p99
+2,,Number,5.251605861107265,1,5.251605861107265,product/linf/r4,4bit,none,p1-p99
+3,,Number,2.1988441078828247,1,2.1988441078828247,product/linf/r4,4bit,none,p1-p99
+4,,Number,3.856988448734782,1,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Direction,0.2,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Significance,0.2,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Scope,0.282842712474619,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Causal wording,0.48284271247461896,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Certainty,0.48284271247461896,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+4,,Attribution,0.4,0,3.856988448734782,product/linf/r4,4bit,none,p1-p99
+5,,Number,6.668343172631599,1,6.668343172631599,product/linf/r4,4bit,none,p1-p99
+6,,Number,0.2,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Direction,0.0,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Significance,0.4,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Scope,0.682842712474619,1,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Causal wording,0.2,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Certainty,0.48284271247461896,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+6,,Attribution,0.4,0,0.682842712474619,product/linf/r4,4bit,none,p1-p99
+7,,Number,7.1495012213708975,1,7.1495012213708975,product/linf/r4,4bit,none,p1-p99
+8,,Number,1.1656854249492379,1,1.1656854249492379,product/linf/r4,4bit,none,p1-p99
+9,,Attribution,0.9656854249492379,1,0.9656854249492379,product/linf/r4,4bit,none,p1-p99
+1,,Number,2.6154797933585208,1,2.6154797933585208,product/linf/r4,4bit,none,p0.5-p99.5
+2,,Number,4.410330599486161,1,4.410330599486161,product/linf/r4,4bit,none,p0.5-p99.5
+3,,Certainty,1.5464101615137753,1,1.5464101615137753,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Number,3.4557684028854125,1,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Direction,0.2,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Significance,0.2,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Scope,0.2,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Causal wording,0.4,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Certainty,0.2,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+4,,Attribution,0.2,0,3.4557684028854125,product/linf/r4,4bit,none,p0.5-p99.5
+5,,Number,6.704404087803889,1,6.704404087803889,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Number,0.0,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Direction,0.0,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Significance,0.2,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Scope,0.2,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Causal wording,0.6,1,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Certainty,0.2,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+6,,Attribution,0.2,0,0.6,product/linf/r4,4bit,none,p0.5-p99.5
+7,,Number,6.971485488873323,1,6.971485488873323,product/linf/r4,4bit,none,p0.5-p99.5
+8,,Number,0.9656854249492379,1,0.9656854249492379,product/linf/r4,4bit,none,p0.5-p99.5
+9,,Attribution,1.2292528739883943,1,1.2292528739883943,product/linf/r4,4bit,none,p0.5-p99.5
+1,,Number,0.6,1,0.6,product/linf/r8,1bit,none,n/a
+2,,Scope,1.2,1,1.2,product/linf/r8,1bit,none,n/a
+3,,Causal wording,0.2,1,0.2,product/linf/r8,1bit,none,n/a
+4,,Number,0.2,0,0.4,product/linf/r8,1bit,none,n/a
+4,,Direction,0.4,1,0.4,product/linf/r8,1bit,none,n/a
+4,,Significance,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+4,,Scope,0.2,0,0.4,product/linf/r8,1bit,none,n/a
+4,,Causal wording,0.4,0,0.4,product/linf/r8,1bit,none,n/a
+4,,Certainty,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+4,,Attribution,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+5,,Number,1.6,1,1.6,product/linf/r8,1bit,none,n/a
+6,,Number,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+6,,Direction,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+6,,Significance,0.2,0,0.4,product/linf/r8,1bit,none,n/a
+6,,Scope,0.4,1,0.4,product/linf/r8,1bit,none,n/a
+6,,Causal wording,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+6,,Certainty,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+6,,Attribution,0.0,0,0.4,product/linf/r8,1bit,none,n/a
+7,,Certainty,1.0,1,1.0,product/linf/r8,1bit,none,n/a
+8,,Number,0.4,1,0.4,product/linf/r8,1bit,none,n/a
+9,,Direction,0.2,1,0.2,product/linf/r8,1bit,none,n/a
+1,,Number,1.6,1,1.6,product/linf/r8,1bit,mean,n/a
+2,,Causal wording,1.8,1,1.8,product/linf/r8,1bit,mean,n/a
+3,,Number,0.4,1,0.4,product/linf/r8,1bit,mean,n/a
+4,,Number,0.4,0,1.4,product/linf/r8,1bit,mean,n/a
+4,,Direction,0.2,0,1.4,product/linf/r8,1bit,mean,n/a
+4,,Significance,0.4,0,1.4,product/linf/r8,1bit,mean,n/a
+4,,Scope,0.8,0,1.4,product/linf/r8,1bit,mean,n/a
+4,,Causal wording,0.2,0,1.4,product/linf/r8,1bit,mean,n/a
+4,,Certainty,1.4,1,1.4,product/linf/r8,1bit,mean,n/a
+4,,Attribution,1.2,0,1.4,product/linf/r8,1bit,mean,n/a
+5,,Scope,3.0,1,3.0,product/linf/r8,1bit,mean,n/a
+6,,Number,0.0,0,0.2,product/linf/r8,1bit,mean,n/a
+6,,Direction,0.0,0,0.2,product/linf/r8,1bit,mean,n/a
+6,,Significance,0.0,0,0.2,product/linf/r8,1bit,mean,n/a
+6,,Scope,0.2,1,0.2,product/linf/r8,1bit,mean,n/a
+6,,Causal wording,0.0,0,0.2,product/linf/r8,1bit,mean,n/a
+6,,Certainty,0.0,0,0.2,product/linf/r8,1bit,mean,n/a
+6,,Attribution,0.2,0,0.2,product/linf/r8,1bit,mean,n/a
+7,,Significance,2.0,1,2.0,product/linf/r8,1bit,mean,n/a
+8,,Significance,0.8,1,0.8,product/linf/r8,1bit,mean,n/a
+9,,Number,0.2,1,0.2,product/linf/r8,1bit,mean,n/a
+1,,Attribution,1.4,1,1.4,product/linf/r8,1bit,median,n/a
+2,,Causal wording,2.6,1,2.6,product/linf/r8,1bit,median,n/a
+3,,Number,0.8,1,0.8,product/linf/r8,1bit,median,n/a
+4,,Number,0.4,0,0.6,product/linf/r8,1bit,median,n/a
+4,,Direction,0.6,1,0.6,product/linf/r8,1bit,median,n/a
+4,,Significance,0.2,0,0.6,product/linf/r8,1bit,median,n/a
+4,,Scope,0.2,0,0.6,product/linf/r8,1bit,median,n/a
+4,,Causal wording,0.6,0,0.6,product/linf/r8,1bit,median,n/a
+4,,Certainty,0.2,0,0.6,product/linf/r8,1bit,median,n/a
+4,,Attribution,0.2,0,0.6,product/linf/r8,1bit,median,n/a
+5,,Number,3.4,1,3.4,product/linf/r8,1bit,median,n/a
+6,,Number,0.0,1,0.0,product/linf/r8,1bit,median,n/a
+6,,Direction,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+6,,Significance,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+6,,Scope,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+6,,Causal wording,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+6,,Certainty,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+6,,Attribution,0.0,0,0.0,product/linf/r8,1bit,median,n/a
+7,,Direction,1.6,1,1.6,product/linf/r8,1bit,median,n/a
+8,,Number,0.6,1,0.6,product/linf/r8,1bit,median,n/a
+9,,Causal wording,0.6,1,0.6,product/linf/r8,1bit,median,n/a
+1,,Number,4.318266110488464,1,4.318266110488464,product/linf/r8,4bit,none,none
+2,,Number,5.057597015712094,1,5.057597015712094,product/linf/r8,4bit,none,none
+3,,Number,1.8219705852404686,1,1.8219705852404686,product/linf/r8,4bit,none,none
+4,,Number,2.39541206848243,1,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Direction,0.682842712474619,0,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Significance,0.2,0,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Scope,1.0292528739883946,0,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Causal wording,0.8,0,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Certainty,0.7464101615137755,0,2.39541206848243,product/linf/r8,4bit,none,none
+4,,Attribution,0.4,0,2.39541206848243,product/linf/r8,4bit,none,none
+5,,Number,8.975392941859749,1,8.975392941859749,product/linf/r8,4bit,none,none
+6,,Number,0.0,0,0.8,product/linf/r8,4bit,none,none
+6,,Direction,0.6,0,0.8,product/linf/r8,4bit,none,none
+6,,Significance,0.6,0,0.8,product/linf/r8,4bit,none,none
+6,,Scope,0.0,0,0.8,product/linf/r8,4bit,none,none
+6,,Causal wording,0.2,0,0.8,product/linf/r8,4bit,none,none
+6,,Certainty,0.8,1,0.8,product/linf/r8,4bit,none,none
+6,,Attribution,0.2,0,0.8,product/linf/r8,4bit,none,none
+7,,Number,7.091912407064081,1,7.091912407064081,product/linf/r8,4bit,none,none
+8,,Number,1.1756630355021698,1,1.1756630355021698,product/linf/r8,4bit,none,none
+9,,Attribution,1.1120955864630135,1,1.1120955864630135,product/linf/r8,4bit,none,none
+1,,Number,7.5881691864315375,1,7.5881691864315375,product/linf/r8,4bit,none,p1-p99
+2,,Number,10.030202965480985,1,10.030202965480985,product/linf/r8,4bit,none,p1-p99
+3,,Number,4.242215445409168,1,4.242215445409168,product/linf/r8,4bit,none,p1-p99
+4,,Number,4.60477176231243,1,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Direction,0.4,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Significance,0.682842712474619,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Scope,1.4292528739883945,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Causal wording,0.8292528739883945,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Certainty,1.458505747976789,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+4,,Attribution,0.5464101615137754,0,4.60477176231243,product/linf/r8,4bit,none,p1-p99
+5,,Number,13.527297073523759,1,13.527297073523759,product/linf/r8,4bit,none,p1-p99
+6,,Number,0.2,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Direction,0.2,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Significance,0.6,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Scope,1.1656854249492379,1,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Causal wording,0.48284271247461896,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Certainty,0.765685424949238,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+6,,Attribution,0.682842712474619,0,1.1656854249492379,product/linf/r8,4bit,none,p1-p99
+7,,Number,10.284724221724558,1,10.284724221724558,product/linf/r8,4bit,none,p1-p99
+8,,Number,1.8228766310021278,1,1.8228766310021278,product/linf/r8,4bit,none,p1-p99
+9,,Significance,1.248528137423857,1,1.248528137423857,product/linf/r8,4bit,none,p1-p99
+1,,Number,6.943246856321228,1,6.943246856321228,product/linf/r8,4bit,none,p0.5-p99.5
+2,,Number,8.977383223334353,1,8.977383223334353,product/linf/r8,4bit,none,p0.5-p99.5
+3,,Number,3.4375354767728616,1,3.4375354767728616,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Number,4.206365550924296,1,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Direction,0.2,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Significance,0.8292528739883945,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Scope,1.1656854249492379,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Causal wording,0.6,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Certainty,0.6,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+4,,Attribution,0.9656854249492379,0,4.206365550924296,product/linf/r8,4bit,none,p0.5-p99.5
+5,,Number,12.538072179412204,1,12.538072179412204,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Number,0.0,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Direction,0.0,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Significance,0.6,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Scope,0.4,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Causal wording,0.8,1,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Certainty,0.4,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+6,,Attribution,0.4,0,0.8,product/linf/r8,4bit,none,p0.5-p99.5
+7,,Number,9.98007760399469,1,9.98007760399469,product/linf/r8,4bit,none,p0.5-p99.5
+8,,Number,1.839230484541326,1,1.839230484541326,product/linf/r8,4bit,none,p0.5-p99.5
+9,,Attribution,1.531370849898476,1,1.531370849898476,product/linf/r8,4bit,none,p0.5-p99.5

@@ -1,0 +1,21 @@
+{
+  "n_groups": 5748,
+  "n_pairs": 16795,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_style_groups": 2498,
+  "n_cos99": 2970,
+  "n_cos97": 6625,
+  "parity_continuous_all": 0.8663992208180197,
+  "parity_context_vs_min": 0.7535713698500143,
+  "parity_4bit_auc": 0.8416919434157684,
+  "parity_4bit_balance": 0.4453655231377745,
+  "parity_1bit_auc": 0.7241136804372789,
+  "parity_1bit_balance": 0.9986004262313507,
+  "encode_dtype": "bfloat16"
+}

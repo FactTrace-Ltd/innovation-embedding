@@ -201,6 +201,46 @@ def build_triplets(groups: Sequence[ClaimGroup]) -> list[Triplet]:
     return out
 
 
+def build_group_geometry(
+    g: ClaimGroup,
+    cons_d: np.ndarray,
+    conf_d: np.ndarray,
+    *,
+    cons_sim: Sequence[float] | None = None,
+    conf_sim: Sequence[float] | None = None,
+) -> GroupGeometry:
+    """Gaps and per-variant similarities of one group from its distances to the source.
+
+    ``cons_d`` / ``conf_d`` align with ``g.consensus`` / ``g.conflicts``. Any score where larger
+    means "more equivalent" works: pass ``1 - score`` as the distance and the score itself as
+    ``cons_sim`` / ``conf_sim`` (default ``1 - distance``).
+    """
+    cons_s = [1.0 - float(d) for d in cons_d] if cons_sim is None else [float(s) for s in cons_sim]
+    conf_s = [1.0 - float(d) for d in conf_d] if conf_sim is None else [float(s) for s in conf_sim]
+    subtypes = [v.consensus_subtype for v in g.consensus]
+    d_surf = cons_d[[s == "surface" for s in subtypes]] if len(cons_d) else cons_d
+    d_ctx = cons_d[[s == "context" for s in subtypes]] if len(cons_d) else cons_d
+    gap_all = compute_factual_gap(cons_d, conf_d)
+    gap_surf = compute_factual_gap(d_surf, conf_d)
+    gap_ctx = compute_factual_gap(d_ctx, conf_d)
+    by_type: dict[str, FactualGapResult] = {}
+    types = [v.conflict_type or "Unknown" for v in g.conflicts]
+    for ct in sorted(set(types)):
+        by_type[ct] = compute_factual_gap(cons_d, conf_d[[x == ct for x in types]])
+    return GroupGeometry(
+        seed_id=g.seed_id,
+        length_bucket=g.length_bucket,
+        symbol_heavy=group_symbol_heavy(g),
+        pos=[(v.variant_id, v.consensus_subtype or "surface", s) for v, s in zip(g.consensus, cons_s)],
+        neg=[(v.variant_id, v.conflict_type or "Unknown", s) for v, s in zip(g.conflicts, conf_s)],
+        gap_all=gap_all,
+        gap_surface=gap_surf,
+        gap_context=gap_ctx,
+        gap_by_type=by_type,
+        failure_mode=classify_failure_mode(gap_all, gap_surf, gap_ctx),
+    )
+
+
 def compute_group_geometry(groups: Sequence[ClaimGroup], vec_map: Mapping[str, np.ndarray]) -> dict[str, GroupGeometry]:
     """Cosine geometry of each group around its source claim (the Probe 1 stage-1 computation)."""
     out: dict[str, GroupGeometry] = {}
@@ -216,28 +256,7 @@ def compute_group_geometry(groups: Sequence[ClaimGroup], vec_map: Mapping[str, n
             if g.conflicts
             else np.empty(0)
         )
-        subtypes = [v.consensus_subtype for v in g.consensus]
-        d_surf = cons_d[[s == "surface" for s in subtypes]] if len(cons_d) else cons_d
-        d_ctx = cons_d[[s == "context" for s in subtypes]] if len(cons_d) else cons_d
-        gap_all = compute_factual_gap(cons_d, conf_d)
-        gap_surf = compute_factual_gap(d_surf, conf_d)
-        gap_ctx = compute_factual_gap(d_ctx, conf_d)
-        by_type: dict[str, FactualGapResult] = {}
-        types = [v.conflict_type or "Unknown" for v in g.conflicts]
-        for ct in sorted(set(types)):
-            by_type[ct] = compute_factual_gap(cons_d, conf_d[[x == ct for x in types]])
-        out[g.seed_id] = GroupGeometry(
-            seed_id=g.seed_id,
-            length_bucket=g.length_bucket,
-            symbol_heavy=group_symbol_heavy(g),
-            pos=[(v.variant_id, v.consensus_subtype or "surface", 1.0 - float(d)) for v, d in zip(g.consensus, cons_d)],
-            neg=[(v.variant_id, v.conflict_type or "Unknown", 1.0 - float(d)) for v, d in zip(g.conflicts, conf_d)],
-            gap_all=gap_all,
-            gap_surface=gap_surf,
-            gap_context=gap_ctx,
-            gap_by_type=by_type,
-            failure_mode=classify_failure_mode(gap_all, gap_surf, gap_ctx),
-        )
+        out[g.seed_id] = build_group_geometry(g, cons_d, conf_d)
     return out
 
 
@@ -464,6 +483,16 @@ def load_corpus_slice(
 def load_embedding_row_index(ids_csv: str | Path) -> dict[str, int]:
     with open(ids_csv, newline="") as f:
         return {r["claim_id"]: int(r["row"]) for r in csv.DictReader(f)}
+
+
+def load_stored_rows(embeddings_npy: str | Path, row_index: Mapping[str, int], claim_ids: Sequence[str]) -> np.ndarray:
+    """Stored production vectors for ``claim_ids``, read from the memory-mapped matrix in row order."""
+    emb = np.load(embeddings_npy, mmap_mode="r")
+    rows = np.array([row_index[cid] for cid in claim_ids], dtype=np.int64)
+    order = np.argsort(rows)
+    out = np.empty((len(rows), emb.shape[1]), dtype=np.float32)
+    out[order] = np.asarray(emb[rows[order]], dtype=np.float32)
+    return out
 
 
 def true_source_ranks(
@@ -1038,11 +1067,7 @@ def run_retrieval_and_itq(
             res.retrieval_rows += recall_rows(cond.name, q_sets, ranks, pool_size)
         h = by_name.get("harrier_raw")
         if h is not None and h.vec_map is not None:
-            emb = np.load(args["corpus_embeddings"] or data_dir / "embeddings.npy", mmap_mode="r")
-            rows = np.array([row_index[cid] for cid in corpus_ids], dtype=np.int64)
-            order = np.argsort(rows)
-            distract = np.empty((len(rows), emb.shape[1]), dtype=np.float32)
-            distract[order] = np.asarray(emb[rows[order]], dtype=np.float32)
+            distract = load_stored_rows(args["corpus_embeddings"] or data_dir / "embeddings.npy", row_index, corpus_ids)
             pool = np.concatenate([np.stack([h.vec_map[t] for t in sources]), distract])
             ranks = true_source_ranks(np.stack([h.vec_map[t] for t in q_texts]), pool, true_idx, device=args["device"])
             res.retrieval_rows += recall_rows("harrier_raw", q_sets, ranks, pool_size)

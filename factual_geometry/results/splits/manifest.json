@@ -1,0 +1,125 @@
+{
+  "version": "v1",
+  "seed": 42,
+  "n_folds": 5,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "group_key": "reference_doi (normalized); seed_id fallback when the DOI is missing",
+  "stratification": "paper's majority conflict type",
+  "source": "/home/ubuntu/data/factual_geometry/pilot_stage",
+  "fingerprint": "025a170cf45cc725",
+  "summary": {
+    "n_claims": 8652,
+    "n_dual_claims": 5748,
+    "n_group_keys": 5244,
+    "n_dual_group_keys": 4063,
+    "group_key_kinds": {
+      "doi": 8652
+    },
+    "n_fit_excluded_claims": 15,
+    "n_fit_excluded_dual_claims": 8,
+    "dual_claims_per_cv_fold": {
+      "0": 1150,
+      "1": 1150,
+      "2": 1150,
+      "3": 1149,
+      "4": 1149
+    },
+    "dual_claims_per_split": {
+      "train": 4019,
+      "val": 860,
+      "test": 869
+    },
+    "dual_group_keys_per_split": {
+      "train": 2848,
+      "val": 606,
+      "test": 609
+    },
+    "dual_conflict_types_per_cv_fold": {
+      "0": {
+        "Attribution": 171,
+        "Causal wording": 181,
+        "Certainty": 158,
+        "Direction": 133,
+        "Number": 163,
+        "Scope": 160,
+        "Significance": 184
+      },
+      "1": {
+        "Attribution": 150,
+        "Causal wording": 175,
+        "Certainty": 175,
+        "Direction": 132,
+        "Number": 163,
+        "Scope": 175,
+        "Significance": 180
+      },
+      "2": {
+        "Attribution": 164,
+        "Causal wording": 177,
+        "Certainty": 165,
+        "Direction": 131,
+        "Number": 166,
+        "Scope": 171,
+        "Significance": 176
+      },
+      "3": {
+        "Attribution": 160,
+        "Causal wording": 180,
+        "Certainty": 167,
+        "Direction": 137,
+        "Number": 151,
+        "Scope": 176,
+        "Significance": 178
+      },
+      "4": {
+        "Attribution": 164,
+        "Causal wording": 175,
+        "Certainty": 171,
+        "Direction": 131,
+        "Number": 155,
+        "Scope": 164,
+        "Significance": 189
+      }
+    },
+    "dual_conflict_types_per_split": {
+      "test": {
+        "Attribution": 125,
+        "Causal wording": 141,
+        "Certainty": 130,
+        "Direction": 98,
+        "Number": 117,
+        "Scope": 117,
+        "Significance": 141
+      },
+      "train": {
+        "Attribution": 566,
+        "Causal wording": 620,
+        "Certainty": 574,
+        "Direction": 467,
+        "Number": 553,
+        "Scope": 601,
+        "Significance": 638
+      },
+      "val": {
+        "Attribution": 118,
+        "Causal wording": 127,
+        "Certainty": 132,
+        "Direction": 99,
+        "Number": 128,
+        "Scope": 128,
+        "Significance": 128
+      }
+    }
+  },
+  "audit": {
+    "group_keys_in_multiple_cv_folds": 0,
+    "group_keys_in_multiple_splits": 0,
+    "texts_in_multiple_cv_folds": 0,
+    "texts_in_multiple_splits": 0,
+    "fit_excluded_in_train_or_val": 0
+  }
+}

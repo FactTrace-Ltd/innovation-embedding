@@ -188,6 +188,30 @@ def test_cache_roundtrip_and_reuse(tmp_path):
     assert len(FakeBackend.instances) == 1
 
 
+def test_unload_drops_the_loaded_model_without_touching_the_cache(tmp_path):
+    enc = HarrierEncoder(cache_dir=tmp_path)
+    enc._model = object()
+    enc.unload()
+    assert enc._model is None
+
+
+def test_fof_token_budget_encodes_longest_first_in_small_batches(tmp_path):
+    FakeBackend.instances.clear()
+    texts = [" ".join(["w"] * n) for n in (3, 40, 5, 20)]
+    enc = _encoder(tmp_path, batch_size=8, max_batch_token_sq=1600, checkpoint_every=2)
+    out = enc.encode(texts)
+    calls = FakeBackend.instances[-1].calls
+    assert all(len(batch) <= 8 for batch in calls)
+    assert len(calls[0][0].split()) == 40
+    assert sum(len(batch) for batch in calls) == 4
+    assert out.shape == (4, DIM)
+    # Cache reuse does not call the backend again.
+    FakeBackend.instances.clear()
+    again = _encoder(tmp_path, batch_size=8, max_batch_token_sq=1600).encode(texts)
+    np.testing.assert_array_equal(out, again)
+    assert FakeBackend.instances == []
+
+
 def test_cache_encodes_only_missing_texts(tmp_path):
     FakeBackend.instances.clear()
     _encoder(tmp_path).encode(["a b", "c d"])
@@ -418,3 +442,52 @@ def test_load_harrier_cached_vectors(tmp_path):
     np.testing.assert_array_equal(out["b"], vecs[1])
     assert load_harrier_cached_vectors(["a", "missing"], tmp_path, None) is None
     assert load_harrier_cached_vectors(texts, tmp_path, "Instruct: other") is None
+
+
+class _FakeHarrier:
+    """Stand-in for the SentenceTransformer: one token per word, vector depends only on the text."""
+
+    def __init__(self):
+        self.batches: list[list[str]] = []
+
+    def tokenizer(self, texts, padding=False, truncation=False):
+        if isinstance(texts, str):
+            return {"input_ids": texts.split()}
+        return {"input_ids": [t.split() for t in texts]}
+
+    def encode(self, texts, prompt=None, batch_size=32, **_kwargs):
+        self.batches.append(list(texts))
+        assert len(texts) <= batch_size
+        out = np.zeros((len(texts), 1024), dtype=np.float32)
+        for i, t in enumerate(texts):
+            out[i, len(t.split()) % 1024] = 1.0
+            out[i, 0] += 0.5
+        return out
+
+
+def test_token_budget_shrinks_batches_for_long_texts_and_keeps_input_order(tmp_path):
+    texts = [" ".join(["w"] * n) for n in (3, 40, 5, 20, 4, 6)]
+    fake = _FakeHarrier()
+    enc = HarrierEncoder(cache_dir=tmp_path, batch_size=4, max_batch_token_sq=1600)
+    enc._model = fake
+    out = enc.encode(texts)
+
+    # Longest first; batch * tokens**2 <= 1600 gives 1 x 40, 4 x 20 (capped by batch_size), then the rest.
+    assert [len(b) for b in fake.batches] == [1, 4, 1]
+    assert [len(b[0].split()) for b in fake.batches] == [40, 20, 3]
+    for row, n in zip(out, (3, 40, 5, 20, 4, 6)):
+        assert int(np.argmax(row[1:])) + 1 == n
+    np.testing.assert_allclose(np.linalg.norm(out, axis=1), 1.0, atol=1e-6)
+
+    # Everything was cached: a second encoder answers without a model.
+    again = HarrierEncoder(cache_dir=tmp_path, max_batch_token_sq=1600)
+    np.testing.assert_array_equal(again.encode(texts), out)
+    assert again._model is None
+
+
+def test_token_budget_counts_the_prompt_tokens(tmp_path):
+    fake = _FakeHarrier()
+    enc = HarrierEncoder(cache_dir=tmp_path, batch_size=8, max_batch_token_sq=400)
+    enc._model = fake
+    enc.encode([" ".join(["w"] * 10)] * 1 + [" ".join(["v"] * 10)], prompt=" ".join(["p"] * 10))
+    assert [len(b) for b in fake.batches] == [1, 1]  # 20 tokens each with the prompt: 400 // 400 = 1

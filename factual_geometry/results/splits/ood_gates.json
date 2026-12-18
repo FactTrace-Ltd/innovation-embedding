@@ -1,0 +1,83 @@
+{
+  "policy": "eval-only: never used for training, CV fitting, hyperparameter or checkpoint selection",
+  "gates": [
+    {
+      "name": "exact_collision_pairs",
+      "fixture": "fixtures/collision_pairs.json",
+      "trivial_pairs": [
+        6,
+        8,
+        9
+      ],
+      "numeric_entity_pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "collision_dois": [
+        "10.1186/1471-2164-11-378",
+        "10.1186/s12870-018-1268-7",
+        "10.1186/s12870-021-03085-4",
+        "10.1186/s12881-020-0965-x",
+        "10.1186/s13024-019-0336-2",
+        "10.1186/s13058-018-1001-3",
+        "10.1186/s13321-022-00605-8",
+        "10.1186/s40101-015-0066-2",
+        "10.1186/s42269-022-00880-3"
+      ],
+      "pilot_papers_fit_excluded": [
+        "10.1186/1471-2164-11-378",
+        "10.1186/s12870-018-1268-7",
+        "10.1186/s12881-020-0965-x",
+        "10.1186/s13058-018-1001-3",
+        "10.1186/s13321-022-00605-8",
+        "10.1186/s42269-022-00880-3"
+      ],
+      "pilot_claims_fit_excluded": [
+        "S00070",
+        "S00540",
+        "S01008",
+        "S02071",
+        "S02089",
+        "S03719",
+        "S04285",
+        "S04326",
+        "S04376",
+        "S04447",
+        "S06302",
+        "S06844",
+        "S08420",
+        "S09221",
+        "S09847"
+      ],
+      "pass_rule": "every numeric/entity pair scores below every trivial pair"
+    },
+    {
+      "name": "fof_bench_scientific",
+      "dataset": "MaxDevv/FOF-Bench",
+      "revision": "fcea43775e1cbb4c7448ef1a8fd14f487bc5152c",
+      "split": "test",
+      "sources": [
+        "arxiv",
+        "pubmed"
+      ],
+      "triplets_per_source": 1000,
+      "sample_seed": 42,
+      "flag": "--run-fof-bench-ood",
+      "note": "FOF-80M was trained on this benchmark's train split, so it is in-distribution for FOF-80M and out-of-distribution for everything else."
+    },
+    {
+      "name": "step1_retrieval_recall",
+      "retriever": "frozen raw microsoft/harrier-oss-v1-0.6b, exact cosine",
+      "pool": "pilot sources + 100000 claims.csv distractors (seed 42)",
+      "ks": [
+        100,
+        1000
+      ],
+      "pass_rule": "paraphrase Recall@1000 within 1 pp of raw Harrier"
+    }
+  ]
+}

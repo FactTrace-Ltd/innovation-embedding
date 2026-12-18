@@ -15,10 +15,14 @@ factual_geometry/
   encoder.py, loaders.py, metrics.py, transforms.py, text_norm.py, paths.py
   probes/          Harrier probes 1–4 and the encoder/fingerprint parity check
   fof/             FOF-80M vs F2LLM-v2-80M encoder, eval CLI, and plots
+  step2/           Step-2 hybrid benchmark (splits, numeric features, combiners) and the adaptation ladder
   fixtures/        Curated sanity JSON and the 9 collision pairs
   tests/           CPU unit tests (no model download)
   docs/            Written-up reports
   results/         Probe figures, FOF CSVs/plots, and 320→256 ITQ fits
+    splits/                  Versioned paper-grouped splits and the OOD gate registry
+    step2_hybrid/            Stage 1 tables, CSVs and figures
+    regularized_adaptation/  Stage 2 adapters and Pareto tables (empty until training is approved)
   cache/           Local embedding cache (gitignored)
 ```
 
@@ -26,6 +30,7 @@ factual_geometry/
 | --- | --- |
 | Harrier probes 1–4 | [`docs/RESULTS_REPORT.md`](docs/RESULTS_REPORT.md) |
 | FOF vs F2LLM vs Harrier | [`docs/FOF_RESULTS_REPORT.md`](docs/FOF_RESULTS_REPORT.md) |
+| Step-2 hybrid benchmark (Stage 1) | [`docs/RESULTS_STEP2_REPORT.md`](docs/RESULTS_STEP2_REPORT.md) |
 | Nine fingerprint collisions | [`docs/collisions_and_near_neighbors.md`](docs/collisions_and_near_neighbors.md) |
 | Supervisor brief | [`docs/SUPERVISOR_README.md`](docs/SUPERVISOR_README.md) |
 
@@ -57,6 +62,15 @@ stratified into `surface` vs. `context` rewrites), and factual contradictions $x
 | `fof/fof_encoder.py` | Cached last-token 320-d encoder for `MaxDevv/FOF-80M` and `codefuse-ai/F2LLM-v2-80M` (max 1,024 tokens, dimension and pooling checks) |
 | `fof/eval_fof_benchmark.py` | FOF-80M vs F2LLM-v2-80M vs Harrier on the pilot groups: separability, preference, ROC-AUC, Cohen's d, `Δm`, collision pairs, optional retrieval and 320 → 256 PCA-ITQ fits |
 | `fof/plot_fof_comparison.py` | Figures from the benchmark CSVs (runs under any Python with matplotlib) |
+| `step2/splits.py` | Stage 0: 5-fold CV and a locked 70/15/15 split, both grouped by paper DOI and stratified by conflict type; registry of the three eval-only OOD gates |
+| `step2/numeric_features.py` | Deterministic number / unit / comparator parser and the symmetric and asymmetric pair-mismatch features |
+| `step2/data.py` | Pair table shared by Stage 1 and Stage 2, metrics from any pair score, style-matched views, the balanced selection objective |
+| `step2/eval_step2_hybrid.py` | Stage 1: frozen Step-1 recall, single Step-2 signals, zero-parameter combiners, out-of-fold logistic regression, collision and FOF-Bench gates |
+| `step2/plot_step2.py` | Figures from the Stage 1 CSVs and the WiSE-FT Pareto table (runs under any Python with matplotlib) |
+| `step2/adaptation.py` | Stage 2 shared recipe: triplets per split, balanced batches, losses, export guard |
+| `step2/train_linear_adapter.py` | Rung 2A: residual linear adapter on frozen Harrier vectors, Frobenius decay swept on `val`, `.npz` export |
+| `step2/train_lora_harrier.py` | Rung 2B: LoRA on Harrier (needs `peft`; written, not yet executed) |
+| `step2/eval_wise_ft.py` | Rung 2C: weight interpolation between frozen and tuned, Pareto table, one-time test evaluation |
 
 ## Running the Unit Tests (CPU, No Model Download)
 
@@ -184,3 +198,66 @@ python3 experiments/factual_geometry/fof/plot_fof_comparison.py
 Hardware and runtime (Tesla T4, `float32`): about 50 s per model per normalization mode for the pilot texts, so about
 6 minutes for 2 models x 3 modes; the 100k retrieval/ITQ slice adds about 5 minutes per model. The full 1.23M slice
 needs about 1 hour and 1.6 GB of cache per model. CPU works but is roughly 10x slower.
+
+### Step-2 hybrid benchmark and anti-overfitting adaptation ladder
+
+Step 1 (candidate retrieval) stays frozen raw Harrier in every stage below. Everything in `step2/` scores
+pairs that Step 1 has already retrieved. Results of the Stage 1 run are written up in
+[`docs/RESULTS_STEP2_REPORT.md`](docs/RESULTS_STEP2_REPORT.md).
+
+```bash
+export PYTHONPATH=$(pwd) FG_DATA_DIR=/home/ubuntu/data/factual_geometry
+
+# Stage 0: paper-grouped splits + OOD gate registry -> results/splits/ (about 1 s)
+.venv/bin/python -m experiments.factual_geometry.step2.splits
+
+# Stage 1, dry run: 300 groups, cached vectors only (about 20 s)
+.venv/bin/python -m experiments.factual_geometry.step2.eval_step2_hybrid --max-groups 300 --skip-step1 \
+  --output-dir /tmp/step2_dry_run
+
+# Stage 1, full pilot from cached vectors: Step-1 recall, all scorers, collision gate.
+# --encode-missing loads frozen Harrier once to encode the 18 collision texts with the prompt.
+.venv/bin/python -m experiments.factual_geometry.step2.eval_step2_hybrid --encode-missing
+
+# Stage 1 + the FOF-Bench scientific OOD slice (encodes about 6,000 abstracts with Harrier and FOF-80M)
+nohup .venv/bin/python -m experiments.factual_geometry.step2.eval_step2_hybrid --encode-missing --run-fof-bench-ood \
+  > $FG_DATA_DIR/results/step2_hybrid.log 2>&1 &
+
+# Figures (system python3 has matplotlib; the locked .venv does not)
+python3 experiments/factual_geometry/step2/plot_step2.py
+```
+
+- Splits are grouped by `reference_doi`, so two claims from one paper never sit on opposite sides of a split.
+  Papers that also contain an exact-collision pair are `fit_excluded`: scored, never fitted on.
+- Every combiner number is out-of-fold. The scaler, the logistic-regression weights and `C` are fitted on the
+  training folds only (`C` by an inner grouped 3-fold CV).
+- `--no-fof` drops FOF-80M; `--skip-step1` drops the retrieval and end-to-end tables.
+- FOF-Bench is `cc-by-nc-sa-4.0`. Its text is read from the Hugging Face cache and never written to this repo.
+
+Stage 2 trainers are **opt-in**. Without `--confirm-train` each one prints its plan (data sizes, length
+distributions, the sweep) and exits without fitting anything.
+
+```bash
+# Rung 2A: residual linear adapter on cached Harrier vectors. Plan only:
+.venv/bin/python -m experiments.factual_geometry.step2.train_linear_adapter --input-cache prompted
+
+# Train (alpha swept on val, early stopping on the balanced val objective), export under results/regularized_adaptation/
+.venv/bin/python -m experiments.factual_geometry.step2.train_linear_adapter --input-cache raw \
+  --general-mix-ratio 0.2 --fit-itq --confirm-train
+
+# Rung 2B: LoRA on Harrier. Needs peft: add it to requirements.txt and run `make lock` first. Plan only:
+.venv/bin/python -m experiments.factual_geometry.step2.train_lora_harrier --rank 8 --dropout 0.05
+
+# Rung 2C: WiSE-FT Pareto table for a trained adapter; lambda* is chosen on val
+.venv/bin/python -m experiments.factual_geometry.step2.eval_wise_ft \
+  --adapter experiments/factual_geometry/results/regularized_adaptation/linear_adapter/linear_adapter_raw_mix0.2.npz \
+  --run-fof-bench-ood
+# ... then score the locked test split once, at lambda*
+.venv/bin/python -m experiments.factual_geometry.step2.eval_wise_ft --adapter <same> --evaluate-test
+```
+
+- All Stage 2 artifacts stay under `results/regularized_adaptation/`; the export refuses any other path, including
+  `services/cpu/fingerprint/pca_itq_params.npz`. `--fit-itq` fits a fresh 1024 -> 256 PCA-ITQ on adapted vectors.
+- `--general-mix-ratio` (0, 0.2, 0.4) mixes general corpus claims into each batch and penalizes moving them.
+  It needs general vectors in the adapter's input space, so today it works with `--input-cache raw`.
+- The test split is scored once. `eval_wise_ft.py` writes a marker file and refuses a second run without `--force`.

@@ -1,0 +1,149 @@
+{
+  "n_groups": 5748,
+  "n_pairs": 16795,
+  "n_papers": 4063,
+  "n_fit_excluded_pairs": 21,
+  "splits_fingerprint": "025a170cf45cc725",
+  "seed": 42,
+  "corpus_size": 100000,
+  "gate_lambdas": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "lr_c_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "lr_inner_folds": 3,
+  "lr_feature_sets": {
+    "lr_prompted_fof": [
+      "prompted",
+      "fof"
+    ],
+    "lr_prompted_numeric": [
+      "prompted",
+      "num_flag_asym",
+      "num_max_rel_diff"
+    ],
+    "lr_prompted_fof_numeric": [
+      "prompted",
+      "fof",
+      "num_flag_asym",
+      "num_max_rel_diff"
+    ]
+  },
+  "fof_bench_n": 2000,
+  "fof_bench_revision": "fcea43775e1cbb4c7448ef1a8fd14f487bc5152c",
+  "step1_retriever": "microsoft/harrier-oss-v1-0.6b raw, exact cosine (frozen)",
+  "harrier_encode_parity_min_cosine": {
+    "raw": 0.9999998783002373,
+    "prompted": 0.9999143702837792
+  },
+  "methods": [
+    {
+      "name": "harrier_raw",
+      "family": "single",
+      "label": "Harrier raw cosine",
+      "fitted": "nothing"
+    },
+    {
+      "name": "harrier_prompted",
+      "family": "single",
+      "label": "Harrier prompted cosine",
+      "fitted": "nothing"
+    },
+    {
+      "name": "fof",
+      "family": "single",
+      "label": "FOF-80M cosine",
+      "fitted": "nothing"
+    },
+    {
+      "name": "numeric_sym",
+      "family": "single",
+      "label": "numeric features only (symmetric)",
+      "fitted": "nothing"
+    },
+    {
+      "name": "numeric_asym",
+      "family": "single",
+      "label": "numeric features only (asymmetric)",
+      "fitted": "nothing"
+    },
+    {
+      "name": "avg_prompted_fof",
+      "family": "zero_param",
+      "label": "mean of prompted and FOF cosine",
+      "fitted": "nothing"
+    },
+    {
+      "name": "rankavg_prompted_fof",
+      "family": "zero_param",
+      "label": "mean of prompted and FOF ranks",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_asym_0.25",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 0.25\u00b7numeric flag (asym)",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_asym_0.5",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 0.5\u00b7numeric flag (asym)",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_asym_1",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 1\u00b7numeric flag (asym)",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_sym_0.5",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 0.5\u00b7numeric flag (sym)",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_asym_id_1",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 1\u00b7(numeric flag (asym) or identifier mismatch)",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "gate_asym_cv",
+      "family": "zero_param",
+      "label": "prompted rank \u2212 \u03bb\u00b7numeric flag (asym), \u03bb picked on train folds",
+      "fitted": "rank normalization + 1 parameter (\u03bb from the fixed grid)"
+    },
+    {
+      "name": "prompted_fof_if_numbers",
+      "family": "zero_param",
+      "label": "prompted rank; mean with FOF rank when both claims have numbers",
+      "fitted": "rank normalization on train folds (no labels)"
+    },
+    {
+      "name": "lr_prompted_fof",
+      "family": "oof_lr",
+      "label": "LR[prompted, fof]",
+      "fitted": "scaler + 2 weights + bias; C by inner grouped CV"
+    },
+    {
+      "name": "lr_prompted_numeric",
+      "family": "oof_lr",
+      "label": "LR[prompted, num_flag_asym, num_max_rel_diff]",
+      "fitted": "scaler + 3 weights + bias; C by inner grouped CV"
+    },
+    {
+      "name": "lr_prompted_fof_numeric",
+      "family": "oof_lr",
+      "label": "LR[prompted, fof, num_flag_asym, num_max_rel_diff]",
+      "fitted": "scaler + 4 weights + bias; C by inner grouped CV"
+    }
+  ]
+}

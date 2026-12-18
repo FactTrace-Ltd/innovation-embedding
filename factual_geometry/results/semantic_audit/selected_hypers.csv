@@ -1,0 +1,11 @@
+encoder,fold,alpha_balanced,gamma_balanced_cons
+prompted,0,2.0,1.0
+prompted,1,2.0,1.0
+prompted,2,2.0,1.0
+prompted,3,2.0,1.0
+prompted,4,2.0,1.0
+raw,0,nan,nan
+raw,1,nan,nan
+raw,2,nan,nan
+raw,3,nan,nan
+raw,4,nan,nan

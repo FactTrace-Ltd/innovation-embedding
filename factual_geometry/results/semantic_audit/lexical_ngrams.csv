@@ -1,0 +1,1201 @@
+slice,fold,source,rank,ngram,weight,C
+Number,0,tfidf,1,showed,0.39658035789457063,0.03
+Number,0,tfidf,2,3,-0.34388170575980026,0.03
+Number,0,tfidf,3,2,-0.3106312652312032,0.03
+Number,0,tfidf,4,41,-0.3008729430222797,0.03
+Number,0,tfidf,5,78,-0.2975230419458115,0.03
+Number,0,tfidf,6,21,-0.296774269406748,0.03
+Number,0,tfidf,7,5,-0.29307292065687846,0.03
+Number,0,tfidf,8,was,0.2929717426505341,0.03
+Number,0,tfidf,9,8,-0.2841491414039535,0.03
+Number,0,tfidf,10,observed,0.28272053897065236,0.03
+Number,0,tfidf,11,found,0.280381287175339,0.03
+Number,0,tfidf,12,70,-0.27701947479384303,0.03
+Number,0,tfidf,13,14,-0.2710128293238349,0.03
+Number,0,tfidf,14,4,-0.2655954598248432,0.03
+Number,0,tfidf,15,58,-0.25498037085911285,0.03
+Number,0,corr_axis,1,the,0.21141843764931856,0.03
+Number,0,corr_axis,2,4,0.20451188004773255,0.03
+Number,0,corr_axis,3,in,0.2022848273966156,0.03
+Number,0,corr_axis,4,7,0.19297704505956012,0.03
+Number,0,corr_axis,5,3,0.1898340789290243,0.03
+Number,0,corr_axis,6,70,0.18844069437685146,0.03
+Number,0,corr_axis,7,of,0.18680077718811208,0.03
+Number,0,corr_axis,8,8,0.18039228846095046,0.03
+Number,0,corr_axis,9,and,0.17898162671408374,0.03
+Number,0,corr_axis,10,6,0.17752128243334403,0.03
+Number,0,corr_axis,11,2,0.1759549881699808,0.03
+Number,0,corr_axis,12,9,0.17543566349565998,0.03
+Number,0,corr_axis,13,patients,0.16247403535500052,0.03
+Number,0,corr_axis,14,5,0.15520369088996389,0.03
+Number,0,corr_axis,15,from,0.15286194383482157,0.03
+Direction,0,tfidf,1,showed,0.44020402102146783,0.03
+Direction,0,tfidf,2,was,0.41672753698720666,0.03
+Direction,0,tfidf,3,less,-0.41234724773050174,0.03
+Direction,0,tfidf,4,lower,-0.36840114525656265,0.03
+Direction,0,tfidf,5,to,0.33289526695872446,0.03
+Direction,0,tfidf,6,lowest,-0.3163801519428577,0.03
+Direction,0,tfidf,7,following,0.31238427597107465,0.03
+Direction,0,tfidf,8,observed,0.308615838043557,0.03
+Direction,0,tfidf,9,displayed,0.2940114048534721,0.03
+Direction,0,tfidf,10,not,-0.2778566814797401,0.03
+Direction,0,tfidf,11,worse,-0.27470994592854125,0.03
+Direction,0,tfidf,12,least,-0.2639775578228965,0.03
+Direction,0,tfidf,13,rose,0.263402253778092,0.03
+Direction,0,tfidf,14,smaller,-0.26138606266330483,0.03
+Direction,0,tfidf,15,found,0.2607110256981894,0.03
+Direction,0,corr_axis,1,lower,0.20591561811407397,0.03
+Direction,0,corr_axis,2,less,0.20301773804948028,0.03
+Direction,0,corr_axis,3,lowest,0.16016029647521568,0.03
+Direction,0,corr_axis,4,more,0.15681104298968138,0.03
+Direction,0,corr_axis,5,worse,0.14024441028979834,0.03
+Direction,0,corr_axis,6,decreased,0.1219675601435654,0.03
+Direction,0,corr_axis,7,the lowest,0.1193224732822262,0.03
+Direction,0,corr_axis,8,low,0.11593395575244116,0.03
+Direction,0,corr_axis,9,a lower,0.10911221488434047,0.03
+Direction,0,corr_axis,10,the least,0.10747709171483757,0.03
+Direction,0,corr_axis,11,smaller,0.10585861817807715,0.03
+Direction,0,corr_axis,12,poorly,0.10405802170744625,0.03
+Direction,0,corr_axis,13,showed,-0.09965030109070208,0.03
+Direction,0,corr_axis,14,higher,0.09501530340610106,0.03
+Direction,0,corr_axis,15,lower than,0.09399362608337603,0.03
+Significance,0,tfidf,1,not,-0.6537397632974192,0.03
+Significance,0,tfidf,2,not significantly,-0.5954206166368808,0.03
+Significance,0,tfidf,3,non significant,-0.45683115852028167,0.03
+Significance,0,tfidf,4,non significantly,-0.4089106594213947,0.03
+Significance,0,tfidf,5,no significant,-0.4088361335067835,0.03
+Significance,0,tfidf,6,05,-0.38949187833269505,0.03
+Significance,0,tfidf,7,0 05,-0.3453587840316035,0.03
+Significance,0,tfidf,8,non,-0.3412000013502392,0.03
+Significance,0,tfidf,9,to,0.3250943962604084,0.03
+Significance,0,tfidf,10,no,-0.3158827669884308,0.03
+Significance,0,tfidf,11,a significant,-0.3124277992021544,0.03
+Significance,0,tfidf,12,showed,0.3051757886848592,0.03
+Significance,0,tfidf,13,was,0.28127728822669756,0.03
+Significance,0,tfidf,14,were,0.2588016655367012,0.03
+Significance,0,tfidf,15,found,0.24224963909215455,0.03
+Significance,0,corr_axis,1,not,0.5652601875987001,0.03
+Significance,0,corr_axis,2,not significantly,0.498466912080566,0.03
+Significance,0,corr_axis,3,05,0.36680391967547443,0.03
+Significance,0,corr_axis,4,0 05,0.36291064957518043,0.03
+Significance,0,corr_axis,5,no significant,0.3558648585429662,0.03
+Significance,0,corr_axis,6,was not,0.3456083293509126,0.03
+Significance,0,corr_axis,7,no,0.325034491243177,0.03
+Significance,0,corr_axis,8,non significant,0.2586532854469722,0.03
+Significance,0,corr_axis,9,a significant,0.2564590061853997,0.03
+Significance,0,corr_axis,10,was significantly,0.2517160146356502,0.03
+Significance,0,corr_axis,11,non,0.2485010294960212,0.03
+Significance,0,corr_axis,12,significantly,0.23095684973685868,0.03
+Significance,0,corr_axis,13,were not,0.22657582955425273,0.03
+Significance,0,corr_axis,14,a non,0.21365775592736863,0.03
+Significance,0,corr_axis,15,did not,0.20697630671663547,0.03
+Scope,0,tfidf,1,some,-0.45620368561947217,0.03
+Scope,0,tfidf,2,showed,0.42458125093885907,0.03
+Scope,0,tfidf,3,only,-0.4058599541256332,0.03
+Scope,0,tfidf,4,was,0.40068133853338384,0.03
+Scope,0,tfidf,5,all,-0.3857785107964398,0.03
+Scope,0,tfidf,6,following,0.37798433904098716,0.03
+Scope,0,tfidf,7,were,0.34895373297292476,0.03
+Scope,0,tfidf,8,found,0.34859280381765484,0.03
+Scope,0,tfidf,9,observed,0.29343449301584473,0.03
+Scope,0,tfidf,10,to,0.2807819228325879,0.03
+Scope,0,tfidf,11,every,0.27892084434757575,0.03
+Scope,0,tfidf,12,revealed,0.27717331217104646,0.03
+Scope,0,tfidf,13,had,0.2763584898716629,0.03
+Scope,0,tfidf,14,most,-0.26924496382990415,0.03
+Scope,0,tfidf,15,greater,0.2574320301613911,0.03
+Scope,0,corr_axis,1,the,0.2979939568769454,0.03
+Scope,0,corr_axis,2,only,0.2747705553986166,0.03
+Scope,0,corr_axis,3,of,0.2730682473378182,0.03
+Scope,0,corr_axis,4,in,0.25625049598768773,0.03
+Scope,0,corr_axis,5,and,0.23864406412954484,0.03
+Scope,0,corr_axis,6,all,0.22068597687525335,0.03
+Scope,0,corr_axis,7,some,0.20251665675717273,0.03
+Scope,0,corr_axis,8,female,0.18476399841168464,0.03
+Scope,0,corr_axis,9,a,0.1813306694875099,0.03
+Scope,0,corr_axis,10,of the,0.16687052821518664,0.03
+Scope,0,corr_axis,11,in the,0.16651701341458908,0.03
+Scope,0,corr_axis,12,using miranda,0.15201642932540996,0.03
+Scope,0,corr_axis,13,iav mirna,0.15201642932540996,0.03
+Scope,0,corr_axis,14,from,0.14398293076058413,0.03
+Scope,0,corr_axis,15,theme,0.1438975067703837,0.03
+Causal wording,0,tfidf,1,associated,-0.49679892174038637,0.03
+Causal wording,0,tfidf,2,with,-0.492231284322087,0.03
+Causal wording,0,tfidf,3,showed,0.4510494048593634,0.03
+Causal wording,0,tfidf,4,associated with,-0.44662289025367075,0.03
+Causal wording,0,tfidf,5,linked,0.4368603355846821,0.03
+Causal wording,0,tfidf,6,caused,-0.37991635304509985,0.03
+Causal wording,0,tfidf,7,in association,-0.28718928751622896,0.03
+Causal wording,0,tfidf,8,greater,0.2869860390317986,0.03
+Causal wording,0,tfidf,9,found,0.2807549790451938,0.03
+Causal wording,0,tfidf,10,linked with,0.2751028270050434,0.03
+Causal wording,0,tfidf,11,positively associated,0.2599770609165708,0.03
+Causal wording,0,tfidf,12,rose,0.2588252963598662,0.03
+Causal wording,0,tfidf,13,within,0.2394101310091462,0.03
+Causal wording,0,tfidf,14,causal,-0.2344303293822457,0.03
+Causal wording,0,tfidf,15,produced,0.22847266376549108,0.03
+Causal wording,0,corr_axis,1,associated,0.5054188036382049,0.03
+Causal wording,0,corr_axis,2,associated with,0.4967508403797067,0.03
+Causal wording,0,corr_axis,3,with,0.35532741472012347,0.03
+Causal wording,0,corr_axis,4,association,0.2513632171556163,0.03
+Causal wording,0,corr_axis,5,be associated,0.24347325629287922,0.03
+Causal wording,0,corr_axis,6,correlated,0.21888954047081668,0.03
+Causal wording,0,corr_axis,7,is associated,0.20998424043801825,0.03
+Causal wording,0,corr_axis,8,effect,0.1977936481961893,0.03
+Causal wording,0,corr_axis,9,was associated,0.19576355636245518,0.03
+Causal wording,0,corr_axis,10,with the,0.16901499486005908,0.03
+Causal wording,0,corr_axis,11,correlated with,0.1609356620542759,0.03
+Causal wording,0,corr_axis,12,causal,0.15738080096906656,0.03
+Causal wording,0,corr_axis,13,effect of,0.15672125481659208,0.03
+Causal wording,0,corr_axis,14,no effect,0.15285451398098615,0.03
+Causal wording,0,corr_axis,15,association between,0.1520580457750604,0.03
+Certainty,0,tfidf,1,may,-0.8866881995303043,0.03
+Certainty,0,tfidf,2,appeared,-0.709014223595666,0.03
+Certainty,0,tfidf,3,appeared to,-0.6994496211748571,0.03
+Certainty,0,tfidf,4,likely,-0.5551275799568687,0.03
+Certainty,0,tfidf,5,apparently,-0.4183364905835118,0.03
+Certainty,0,tfidf,6,appears,-0.32241771581514594,0.03
+Certainty,0,tfidf,7,possibly,-0.3171748732030011,0.03
+Certainty,0,tfidf,8,seemed,0.3075961437831403,0.03
+Certainty,0,tfidf,9,appears to,-0.28208967948326275,0.03
+Certainty,0,tfidf,10,by,0.2786854974323524,0.03
+Certainty,0,tfidf,11,showed,0.2766651987223208,0.03
+Certainty,0,tfidf,12,be,-0.2747983418261091,0.03
+Certainty,0,tfidf,13,appear to,-0.25526934462125617,0.03
+Certainty,0,tfidf,14,suggested that,-0.24889098101845344,0.03
+Certainty,0,tfidf,15,to describe,-0.24716614104782575,0.03
+Certainty,0,corr_axis,1,appeared,0.43742034710325445,0.03
+Certainty,0,corr_axis,2,appeared to,0.4333307593296759,0.03
+Certainty,0,corr_axis,3,may,0.40735335244231197,0.03
+Certainty,0,corr_axis,4,be,0.3086699931846103,0.03
+Certainty,0,corr_axis,5,to be,0.25233714776086263,0.03
+Certainty,0,corr_axis,6,may have,0.24087915296591839,0.03
+Certainty,0,corr_axis,7,have been,0.21202876069699889,0.03
+Certainty,0,corr_axis,8,may be,0.21073934217553555,0.03
+Certainty,0,corr_axis,9,to,0.20624617677357315,0.03
+Certainty,0,corr_axis,10,have,0.18709046155670905,0.03
+Certainty,0,corr_axis,11,to have,0.1606310498675756,0.03
+Certainty,0,corr_axis,12,likely,0.1586216419383091,0.03
+Certainty,0,corr_axis,13,may not,0.1555441802872782,0.03
+Certainty,0,corr_axis,14,there appeared,0.15458776756697765,0.03
+Certainty,0,corr_axis,15,be no,0.15089681136037958,0.03
+Attribution,0,tfidf,1,citation,-0.528013028931754,0.03
+Attribution,0,tfidf,2,previous,-0.4577859559685344,0.03
+Attribution,0,tfidf,3,previous studies,-0.33328515585269336,0.03
+Attribution,0,tfidf,4,reported that,-0.2832237877895536,0.03
+Attribution,0,tfidf,5,showed,0.2829963664596826,0.03
+Attribution,0,tfidf,6,citation reported,-0.27040634596310414,0.03
+Attribution,0,tfidf,7,studies citation,-0.2683602111680199,0.03
+Attribution,0,tfidf,8,studies,-0.26083444271083656,0.03
+Attribution,0,tfidf,9,to,0.24360158877268095,0.03
+Attribution,0,tfidf,10,in,0.20971841194467625,0.03
+Attribution,0,tfidf,11,observed,0.19666360143273198,0.03
+Attribution,0,tfidf,12,of,0.18941551444435695,0.03
+Attribution,0,tfidf,13,with,0.1832512596866622,0.03
+Attribution,0,tfidf,14,was,0.18053820032448448,0.03
+Attribution,0,tfidf,15,found,0.1801496043321248,0.03
+Attribution,0,corr_axis,1,citation,0.9058666861352493,0.03
+Attribution,0,corr_axis,2,previous,0.8942192044730838,0.03
+Attribution,0,corr_axis,3,previous studies,0.893683494268814,0.03
+Attribution,0,corr_axis,4,studies citation,0.8900667478453665,0.03
+Attribution,0,corr_axis,5,citation reported,0.8878726747862523,0.03
+Attribution,0,corr_axis,6,reported that,0.8805634622098693,0.03
+Attribution,0,corr_axis,7,studies,0.8591673007160443,0.03
+Attribution,0,corr_axis,8,reported,0.8193343545278582,0.03
+Attribution,0,corr_axis,9,that,0.6501202998426203,0.03
+Attribution,0,corr_axis,10,that in,0.3119867325462719,0.03
+Attribution,0,corr_axis,11,that the,0.31198151185517253,0.03
+Attribution,0,corr_axis,12,support this,0.18447856263676632,0.03
+Attribution,0,corr_axis,13,not support,0.18008818866912704,0.03
+Attribution,0,corr_axis,14,although our,0.17726726366082782,0.03
+Attribution,0,corr_axis,15,our own,0.17323137418074985,0.03
+context_vs_min,0,tfidf,1,in,0.5882582274232899,0.03
+context_vs_min,0,tfidf,2,of,0.460280086772848,0.03
+context_vs_min,0,tfidf,3,the,0.38284565286516536,0.03
+context_vs_min,0,tfidf,4,for,0.3553124754276996,0.03
+context_vs_min,0,tfidf,5,by,0.31160328233582574,0.03
+context_vs_min,0,tfidf,6,among,0.3065932509150438,0.03
+context_vs_min,0,tfidf,7,from,0.2999031655018646,0.03
+context_vs_min,0,tfidf,8,appeared to,-0.2816301873398857,0.03
+context_vs_min,0,tfidf,9,and,0.26758392093749056,0.03
+context_vs_min,0,tfidf,10,appeared,-0.2557057189851737,0.03
+context_vs_min,0,tfidf,11,may,-0.24580074895748777,0.03
+context_vs_min,0,tfidf,12,associated with,-0.24542015019901064,0.03
+context_vs_min,0,tfidf,13,at,0.23847596431774923,0.03
+context_vs_min,0,tfidf,14,as,0.23810202020115415,0.03
+context_vs_min,0,tfidf,15,showed,0.2327257365413741,0.03
+surface_vs_ctx,0,tfidf,1,the,-0.640189935401835,0.03
+surface_vs_ctx,0,tfidf,2,in,-0.5759851687300728,0.03
+surface_vs_ctx,0,tfidf,3,and,-0.5524904727248268,0.03
+surface_vs_ctx,0,tfidf,4,of,-0.33734096999396895,0.03
+surface_vs_ctx,0,tfidf,5,showed,0.3324094213124013,0.03
+surface_vs_ctx,0,tfidf,6,appeared to,-0.2971958521928165,0.03
+surface_vs_ctx,0,tfidf,7,the authors,-0.277449917498153,0.03
+surface_vs_ctx,0,tfidf,8,authors,-0.277449917498153,0.03
+surface_vs_ctx,0,tfidf,9,may,-0.2710465262758301,0.03
+surface_vs_ctx,0,tfidf,10,from,-0.263143416267631,0.03
+surface_vs_ctx,0,tfidf,11,with,-0.25908201413993115,0.03
+surface_vs_ctx,0,tfidf,12,linked,0.24713825242652476,0.03
+surface_vs_ctx,0,tfidf,13,strain,-0.2381752308654684,0.03
+surface_vs_ctx,0,tfidf,14,cells,-0.23408249497230324,0.03
+surface_vs_ctx,0,tfidf,15,2,-0.23249033114205236,0.03
+Number,1,tfidf,1,showed,0.4037477875216281,0.03
+Number,1,tfidf,2,5,-0.3552111261308941,0.03
+Number,1,tfidf,3,3,-0.3391896474513065,0.03
+Number,1,tfidf,4,2,-0.33194139792747046,0.03
+Number,1,tfidf,5,three,-0.3243112994335099,0.03
+Number,1,tfidf,6,4,-0.31219156018503236,0.03
+Number,1,tfidf,7,observed,0.2944068896347589,0.03
+Number,1,tfidf,8,8,-0.2875507792381076,0.03
+Number,1,tfidf,9,was,0.2846612404267032,0.03
+Number,1,tfidf,10,11,-0.2835870407104464,0.03
+Number,1,tfidf,11,two,-0.28122155118622244,0.03
+Number,1,tfidf,12,found,0.27897419319345845,0.03
+Number,1,tfidf,13,to,0.27072604135315337,0.03
+Number,1,tfidf,14,21,-0.2620421039601361,0.03
+Number,1,tfidf,15,7,-0.2550327089250058,0.03
+Number,1,corr_axis,1,8,0.21477611581025838,0.03
+Number,1,corr_axis,2,the,0.20886050311924395,0.03
+Number,1,corr_axis,3,3,0.20485407508820191,0.03
+Number,1,corr_axis,4,4,0.20120657048368337,0.03
+Number,1,corr_axis,5,6,0.2007687829830941,0.03
+Number,1,corr_axis,6,5,0.1986050161285215,0.03
+Number,1,corr_axis,7,of,0.19856797736263707,0.03
+Number,1,corr_axis,8,in,0.1948443824830831,0.03
+Number,1,corr_axis,9,7,0.18757376150282826,0.03
+Number,1,corr_axis,10,2,0.17327404538460836,0.03
+Number,1,corr_axis,11,and,0.17312592994706935,0.03
+Number,1,corr_axis,12,9,0.15832676055269596,0.03
+Number,1,corr_axis,13,from,0.15595752251577022,0.03
+Number,1,corr_axis,14,patients,0.15514506852096738,0.03
+Number,1,corr_axis,15,70,0.1530146963138811,0.03
+Direction,1,tfidf,1,showed,0.44559382678520015,0.03
+Direction,1,tfidf,2,was,0.41131631420802534,0.03
+Direction,1,tfidf,3,less,-0.338873076272776,0.03
+Direction,1,tfidf,4,following,0.33078058268902627,0.03
+Direction,1,tfidf,5,to,0.32858858727745416,0.03
+Direction,1,tfidf,6,lower,-0.327504663953055,0.03
+Direction,1,tfidf,7,lowest,-0.3117147978697337,0.03
+Direction,1,tfidf,8,not,-0.3046773303982895,0.03
+Direction,1,tfidf,9,poorly,-0.28908267455691905,0.03
+Direction,1,tfidf,10,observed,0.28856427939670426,0.03
+Direction,1,tfidf,11,had,0.28829561818596033,0.03
+Direction,1,tfidf,12,more,-0.27415244275343875,0.03
+Direction,1,tfidf,13,within,0.26933043205827156,0.03
+Direction,1,tfidf,14,displayed,0.26799986677402793,0.03
+Direction,1,tfidf,15,higher,-0.25688813182807024,0.03
+Direction,1,corr_axis,1,lower,0.2019155411469229,0.03
+Direction,1,corr_axis,2,lowest,0.1748004648841125,0.03
+Direction,1,corr_axis,3,less,0.17029889130721346,0.03
+Direction,1,corr_axis,4,more,0.14243326910306284,0.03
+Direction,1,corr_axis,5,worse,0.13815398515593746,0.03
+Direction,1,corr_axis,6,the lowest,0.136913306502034,0.03
+Direction,1,corr_axis,7,poorly,0.12957474823961132,0.03
+Direction,1,corr_axis,8,decreased,0.12332074471702342,0.03
+Direction,1,corr_axis,9,the least,0.11726364911619563,0.03
+Direction,1,corr_axis,10,low,0.11410684239422617,0.03
+Direction,1,corr_axis,11,good,0.10549036929619972,0.03
+Direction,1,corr_axis,12,a lower,0.10533254700329549,0.03
+Direction,1,corr_axis,13,better,0.10413942440159299,0.03
+Direction,1,corr_axis,14,poor,0.10136693673077946,0.03
+Direction,1,corr_axis,15,showed,-0.10029029820146886,0.03
+Significance,1,tfidf,1,not,-0.6985967258333501,0.03
+Significance,1,tfidf,2,not significantly,-0.5722668262781175,0.03
+Significance,1,tfidf,3,05,-0.4079967407000074,0.03
+Significance,1,tfidf,4,non significant,-0.4008682907588206,0.03
+Significance,1,tfidf,5,no significant,-0.3936161497031008,0.03
+Significance,1,tfidf,6,non significantly,-0.3834194121166478,0.03
+Significance,1,tfidf,7,non,-0.3545198705415135,0.03
+Significance,1,tfidf,8,0 05,-0.3524162726044407,0.03
+Significance,1,tfidf,9,to,0.31056263173507687,0.03
+Significance,1,tfidf,10,a significant,-0.3093523713733224,0.03
+Significance,1,tfidf,11,was,0.2985461017916381,0.03
+Significance,1,tfidf,12,showed,0.27549823494675885,0.03
+Significance,1,tfidf,13,were,0.26285154556027857,0.03
+Significance,1,tfidf,14,no,-0.2608496317130794,0.03
+Significance,1,tfidf,15,following,0.2505490248012094,0.03
+Significance,1,corr_axis,1,not,0.5742818819463824,0.03
+Significance,1,corr_axis,2,not significantly,0.5034082480586809,0.03
+Significance,1,corr_axis,3,was not,0.36298712834685465,0.03
+Significance,1,corr_axis,4,05,0.35374473898628145,0.03
+Significance,1,corr_axis,5,no significant,0.3520285938037261,0.03
+Significance,1,corr_axis,6,0 05,0.3504610307914127,0.03
+Significance,1,corr_axis,7,no,0.3054239696673774,0.03
+Significance,1,corr_axis,8,a significant,0.26737893952858216,0.03
+Significance,1,corr_axis,9,was significantly,0.26116331101602497,0.03
+Significance,1,corr_axis,10,non significant,0.2523042662498668,0.03
+Significance,1,corr_axis,11,non,0.24566599479368476,0.03
+Significance,1,corr_axis,12,significantly,0.22712442557266374,0.03
+Significance,1,corr_axis,13,were not,0.22002907666056806,0.03
+Significance,1,corr_axis,14,did not,0.21261744563342677,0.03
+Significance,1,corr_axis,15,a non,0.209585135965696,0.03
+Scope,1,tfidf,1,some,-0.44245726037624716,0.03
+Scope,1,tfidf,2,showed,0.44241166502404816,0.03
+Scope,1,tfidf,3,only,-0.4185622754142597,0.03
+Scope,1,tfidf,4,all,-0.39067991897707277,0.03
+Scope,1,tfidf,5,was,0.38854239269935265,0.03
+Scope,1,tfidf,6,following,0.36056757771533005,0.03
+Scope,1,tfidf,7,found,0.3447080284802671,0.03
+Scope,1,tfidf,8,were,0.3323203766408121,0.03
+Scope,1,tfidf,9,to,0.3098685137374641,0.03
+Scope,1,tfidf,10,had,0.297654513428031,0.03
+Scope,1,tfidf,11,observed,0.2896549471061379,0.03
+Scope,1,tfidf,12,every,0.2840656258371995,0.03
+Scope,1,tfidf,13,just,0.2684767465395693,0.03
+Scope,1,tfidf,14,revealed,0.26671457611508487,0.03
+Scope,1,tfidf,15,solely,0.26268502254539094,0.03
+Scope,1,corr_axis,1,the,0.3023796550337218,0.03
+Scope,1,corr_axis,2,of,0.28489758305672214,0.03
+Scope,1,corr_axis,3,only,0.28480633234683533,0.03
+Scope,1,corr_axis,4,in,0.26727504429539894,0.03
+Scope,1,corr_axis,5,and,0.22561381822558657,0.03
+Scope,1,corr_axis,6,all,0.22252704488009228,0.03
+Scope,1,corr_axis,7,of the,0.17331518567562226,0.03
+Scope,1,corr_axis,8,some,0.17201368301199066,0.03
+Scope,1,corr_axis,9,a,0.1715371533756821,0.03
+Scope,1,corr_axis,10,in the,0.16402221181431587,0.03
+Scope,1,corr_axis,11,female,0.1577640820946397,0.03
+Scope,1,corr_axis,12,from,0.15497220945975274,0.03
+Scope,1,corr_axis,13,broad spectrum,0.15346254941300613,0.03
+Scope,1,corr_axis,14,spectrum anti,0.1534625494130061,0.03
+Scope,1,corr_axis,15,women,0.1497758646323624,0.03
+Causal wording,1,tfidf,1,associated,-0.47974265094795193,0.03
+Causal wording,1,tfidf,2,with,-0.4645635528694073,0.03
+Causal wording,1,tfidf,3,associated with,-0.458583342913302,0.03
+Causal wording,1,tfidf,4,linked,0.4041420862687148,0.03
+Causal wording,1,tfidf,5,showed,0.39575526757184454,0.03
+Causal wording,1,tfidf,6,caused,-0.3943545836862649,0.03
+Causal wording,1,tfidf,7,found,0.3183804070062921,0.03
+Causal wording,1,tfidf,8,related to,0.2813593995537526,0.03
+Causal wording,1,tfidf,9,rose,0.2599288591445018,0.03
+Causal wording,1,tfidf,10,in association,-0.2549474928716161,0.03
+Causal wording,1,tfidf,11,is linked,-0.2546644716360299,0.03
+Causal wording,1,tfidf,12,within,0.25298942278674735,0.03
+Causal wording,1,tfidf,13,greater,0.25153072750130384,0.03
+Causal wording,1,tfidf,14,causal,-0.2508181368010253,0.03
+Causal wording,1,tfidf,15,positively associated,0.24767410166333875,0.03
+Causal wording,1,corr_axis,1,associated,0.49665465560189204,0.03
+Causal wording,1,corr_axis,2,associated with,0.4899764769243085,0.03
+Causal wording,1,corr_axis,3,with,0.3508939974858725,0.03
+Causal wording,1,corr_axis,4,association,0.2631256578985455,0.03
+Causal wording,1,corr_axis,5,be associated,0.21107655460893887,0.03
+Causal wording,1,corr_axis,6,was associated,0.2036179755825455,0.03
+Causal wording,1,corr_axis,7,is associated,0.20264506709749094,0.03
+Causal wording,1,corr_axis,8,effect,0.1932205993433191,0.03
+Causal wording,1,corr_axis,9,correlated,0.19268053515216962,0.03
+Causal wording,1,corr_axis,10,association between,0.18055267453460902,0.03
+Causal wording,1,corr_axis,11,associations,0.1749941979150747,0.03
+Causal wording,1,corr_axis,12,with the,0.16361654997197822,0.03
+Causal wording,1,corr_axis,13,effect of,0.15687051379145434,0.03
+Causal wording,1,corr_axis,14,effects,0.1533103270966132,0.03
+Causal wording,1,corr_axis,15,not associated,0.15071645276261206,0.03
+Certainty,1,tfidf,1,may,-0.8812158349640643,0.03
+Certainty,1,tfidf,2,appeared to,-0.7388511442611118,0.03
+Certainty,1,tfidf,3,appeared,-0.6956989539354073,0.03
+Certainty,1,tfidf,4,likely,-0.578463019770858,0.03
+Certainty,1,tfidf,5,apparently,-0.4468593463803356,0.03
+Certainty,1,tfidf,6,possibly,-0.31246220768012495,0.03
+Certainty,1,tfidf,7,appears,-0.299385985021604,0.03
+Certainty,1,tfidf,8,seemed,0.2919198531632047,0.03
+Certainty,1,tfidf,9,showed,0.27608175990265565,0.03
+Certainty,1,tfidf,10,suggested that,-0.2663110337750309,0.03
+Certainty,1,tfidf,11,appears to,-0.2657840402595574,0.03
+Certainty,1,tfidf,12,appear to,-0.2554515900390573,0.03
+Certainty,1,tfidf,13,by,0.2554253795647178,0.03
+Certainty,1,tfidf,14,be,-0.24769917448212952,0.03
+Certainty,1,tfidf,15,appear,-0.22056920807036917,0.03
+Certainty,1,corr_axis,1,appeared,0.4459956927408172,0.03
+Certainty,1,corr_axis,2,appeared to,0.4356898279812978,0.03
+Certainty,1,corr_axis,3,may,0.3984771035103132,0.03
+Certainty,1,corr_axis,4,be,0.3232603200970553,0.03
+Certainty,1,corr_axis,5,to be,0.25402935037935603,0.03
+Certainty,1,corr_axis,6,may have,0.23019267926924544,0.03
+Certainty,1,corr_axis,7,may be,0.22636681677313056,0.03
+Certainty,1,corr_axis,8,have been,0.20292636489741384,0.03
+Certainty,1,corr_axis,9,to,0.19960166687317818,0.03
+Certainty,1,corr_axis,10,have,0.1912500759999943,0.03
+Certainty,1,corr_axis,11,to have,0.17046301173860992,0.03
+Certainty,1,corr_axis,12,likely,0.1650056990207182,0.03
+Certainty,1,corr_axis,13,appear,0.1599165138655301,0.03
+Certainty,1,corr_axis,14,appear to,0.15901199585930068,0.03
+Certainty,1,corr_axis,15,may not,0.1478209664298377,0.03
+Attribution,1,tfidf,1,citation,-0.5277237561646415,0.03
+Attribution,1,tfidf,2,previous,-0.4585849812240338,0.03
+Attribution,1,tfidf,3,previous studies,-0.34316558488106513,0.03
+Attribution,1,tfidf,4,studies,-0.2901165322612474,0.03
+Attribution,1,tfidf,5,showed,0.28671306904173877,0.03
+Attribution,1,tfidf,6,studies citation,-0.26870663436201553,0.03
+Attribution,1,tfidf,7,reported that,-0.2644576455430244,0.03
+Attribution,1,tfidf,8,citation reported,-0.2574689097831106,0.03
+Attribution,1,tfidf,9,to,0.25167052953170604,0.03
+Attribution,1,tfidf,10,in,0.21670287765527013,0.03
+Attribution,1,tfidf,11,observed,0.19589889923168358,0.03
+Attribution,1,tfidf,12,of,0.1917809415469023,0.03
+Attribution,1,tfidf,13,reported,-0.18296609766402927,0.03
+Attribution,1,tfidf,14,was,0.18180530362355563,0.03
+Attribution,1,tfidf,15,had,0.18112638739021994,0.03
+Attribution,1,corr_axis,1,citation,0.8971424390274387,0.03
+Attribution,1,corr_axis,2,previous studies,0.8940477684280905,0.03
+Attribution,1,corr_axis,3,previous,0.8899360978164074,0.03
+Attribution,1,corr_axis,4,studies citation,0.8887061563484253,0.03
+Attribution,1,corr_axis,5,citation reported,0.8841859647103089,0.03
+Attribution,1,corr_axis,6,reported that,0.8769440619288396,0.03
+Attribution,1,corr_axis,7,studies,0.8615021889347341,0.03
+Attribution,1,corr_axis,8,reported,0.8200671292109983,0.03
+Attribution,1,corr_axis,9,that,0.6458625662449344,0.03
+Attribution,1,corr_axis,10,that in,0.3253286306005072,0.03
+Attribution,1,corr_axis,11,that the,0.30884304658424183,0.03
+Attribution,1,corr_axis,12,support this,0.18622215114796029,0.03
+Attribution,1,corr_axis,13,not support,0.18223153406832482,0.03
+Attribution,1,corr_axis,14,although our,0.17980003169725325,0.03
+Attribution,1,corr_axis,15,our own,0.1760216571438336,0.03
+context_vs_min,1,tfidf,1,in,0.5792215089346117,0.03
+context_vs_min,1,tfidf,2,of,0.4251638762468676,0.03
+context_vs_min,1,tfidf,3,the,0.39236846331986713,0.03
+context_vs_min,1,tfidf,4,by,0.3360573823583339,0.03
+context_vs_min,1,tfidf,5,for,0.3297041954220751,0.03
+context_vs_min,1,tfidf,6,and,0.30414950438675453,0.03
+context_vs_min,1,tfidf,7,among,0.2931152671671921,0.03
+context_vs_min,1,tfidf,8,from,0.28553328838309344,0.03
+context_vs_min,1,tfidf,9,appeared to,-0.27646726955252376,0.03
+context_vs_min,1,tfidf,10,appeared,-0.26721282510860644,0.03
+context_vs_min,1,tfidf,11,associated with,-0.24704324115569767,0.03
+context_vs_min,1,tfidf,12,may,-0.24574642720427706,0.03
+context_vs_min,1,tfidf,13,at,0.24543951223826876,0.03
+context_vs_min,1,tfidf,14,associated,-0.23109997122188827,0.03
+context_vs_min,1,tfidf,15,as,0.22605167573043827,0.03
+surface_vs_ctx,1,tfidf,1,the,-0.6074947261619656,0.03
+surface_vs_ctx,1,tfidf,2,in,-0.581060192258854,0.03
+surface_vs_ctx,1,tfidf,3,and,-0.5359265115865747,0.03
+surface_vs_ctx,1,tfidf,4,showed,0.31483708544130107,0.03
+surface_vs_ctx,1,tfidf,5,of,-0.3108144892666716,0.03
+surface_vs_ctx,1,tfidf,6,may,-0.3066254658192909,0.03
+surface_vs_ctx,1,tfidf,7,appeared to,-0.29784787920220196,0.03
+surface_vs_ctx,1,tfidf,8,the authors,-0.28877209779397367,0.03
+surface_vs_ctx,1,tfidf,9,authors,-0.283148318299793,0.03
+surface_vs_ctx,1,tfidf,10,from,-0.2687253199621343,0.03
+surface_vs_ctx,1,tfidf,11,with,-0.2626328435764483,0.03
+surface_vs_ctx,1,tfidf,12,linked,0.2515576744438432,0.03
+surface_vs_ctx,1,tfidf,13,2,-0.24359997235394892,0.03
+surface_vs_ctx,1,tfidf,14,3,-0.236151563560754,0.03
+surface_vs_ctx,1,tfidf,15,greater,0.2247479639192615,0.03
+Number,2,tfidf,1,showed,0.3791925412568557,0.03
+Number,2,tfidf,2,3,-0.36861304413232054,0.03
+Number,2,tfidf,3,2,-0.3202497259433586,0.03
+Number,2,tfidf,4,5,-0.31482044166683953,0.03
+Number,2,tfidf,5,8,-0.3129370911898796,0.03
+Number,2,tfidf,6,three,-0.2928310090465987,0.03
+Number,2,tfidf,7,21,-0.29150437102490107,0.03
+Number,2,tfidf,8,observed,0.2811517638429315,0.03
+Number,2,tfidf,9,11,-0.27810864961101467,0.03
+Number,2,tfidf,10,78,-0.2744989513285317,0.03
+Number,2,tfidf,11,4,-0.27066985785186337,0.03
+Number,2,tfidf,12,7,-0.2704074300047285,0.03
+Number,2,tfidf,13,two,-0.26895010563339683,0.03
+Number,2,tfidf,14,58,-0.2681484652095706,0.03
+Number,2,tfidf,15,to,0.2672999893837872,0.03
+Number,2,corr_axis,1,the,0.20586316262667073,0.03
+Number,2,corr_axis,2,4,0.2050321961913312,0.03
+Number,2,corr_axis,3,of,0.19808122197672898,0.03
+Number,2,corr_axis,4,3,0.19659000000590612,0.03
+Number,2,corr_axis,5,7,0.1929847828059001,0.03
+Number,2,corr_axis,6,8,0.19054222882429334,0.03
+Number,2,corr_axis,7,6,0.18729114460262417,0.03
+Number,2,corr_axis,8,in,0.18571002647734844,0.03
+Number,2,corr_axis,9,5,0.18078062835044623,0.03
+Number,2,corr_axis,10,and,0.17509001102265057,0.03
+Number,2,corr_axis,11,2,0.16749484686939317,0.03
+Number,2,corr_axis,12,70,0.16551504339110276,0.03
+Number,2,corr_axis,13,28,0.1629554932180188,0.03
+Number,2,corr_axis,14,patients,0.15967515864928308,0.03
+Number,2,corr_axis,15,9,0.15660075018864816,0.03
+Direction,2,tfidf,1,showed,0.445896776229478,0.03
+Direction,2,tfidf,2,less,-0.4255818504783306,0.03
+Direction,2,tfidf,3,was,0.40781136727322725,0.03
+Direction,2,tfidf,4,lower,-0.35080605329820164,0.03
+Direction,2,tfidf,5,lowest,-0.3220995436676195,0.03
+Direction,2,tfidf,6,poorly,-0.3192355643434531,0.03
+Direction,2,tfidf,7,not,-0.3157518839929126,0.03
+Direction,2,tfidf,8,following,0.31089311164326366,0.03
+Direction,2,tfidf,9,observed,0.29312041460771676,0.03
+Direction,2,tfidf,10,to,0.28426056912878767,0.03
+Direction,2,tfidf,11,within,0.28422928159563754,0.03
+Direction,2,tfidf,12,low,-0.2791708414639586,0.03
+Direction,2,tfidf,13,had,0.27725534265575585,0.03
+Direction,2,tfidf,14,displayed,0.2715970326219103,0.03
+Direction,2,tfidf,15,rose,0.2697203658575585,0.03
+Direction,2,corr_axis,1,lower,0.19895234704297513,0.03
+Direction,2,corr_axis,2,less,0.1825426965494093,0.03
+Direction,2,corr_axis,3,lowest,0.1645149068930814,0.03
+Direction,2,corr_axis,4,worse,0.13948386251626596,0.03
+Direction,2,corr_axis,5,the lowest,0.13719272262073257,0.03
+Direction,2,corr_axis,6,poorly,0.1361854484497496,0.03
+Direction,2,corr_axis,7,more,0.12830756435976648,0.03
+Direction,2,corr_axis,8,was lower,0.12370969947018133,0.03
+Direction,2,corr_axis,9,low,0.12361338299295473,0.03
+Direction,2,corr_axis,10,poor,0.12229860633738475,0.03
+Direction,2,corr_axis,11,the least,0.11320022832474433,0.03
+Direction,2,corr_axis,12,good,0.11108457818375307,0.03
+Direction,2,corr_axis,13,decreased,0.10425627888202221,0.03
+Direction,2,corr_axis,14,showed,-0.10202524067181847,0.03
+Direction,2,corr_axis,15,negative,0.10022126794652024,0.03
+Significance,2,tfidf,1,not,-0.6202525019180379,0.03
+Significance,2,tfidf,2,not significantly,-0.6037577629708244,0.03
+Significance,2,tfidf,3,non significantly,-0.42070758612005066,0.03
+Significance,2,tfidf,4,05,-0.40663200682164063,0.03
+Significance,2,tfidf,5,non significant,-0.3890381787755479,0.03
+Significance,2,tfidf,6,no significant,-0.38717498072540535,0.03
+Significance,2,tfidf,7,0 05,-0.35545132574087257,0.03
+Significance,2,tfidf,8,non,-0.3420387230973123,0.03
+Significance,2,tfidf,9,a significant,-0.33107499583274647,0.03
+Significance,2,tfidf,10,to,0.32016718244604614,0.03
+Significance,2,tfidf,11,was,0.3112404284792638,0.03
+Significance,2,tfidf,12,no,-0.3032513409843632,0.03
+Significance,2,tfidf,13,showed,0.27850061283925703,0.03
+Significance,2,tfidf,14,not statistically,-0.24885566591555364,0.03
+Significance,2,tfidf,15,following,0.24159897387894755,0.03
+Significance,2,corr_axis,1,not,0.5722356147843538,0.03
+Significance,2,corr_axis,2,not significantly,0.5018940122463325,0.03
+Significance,2,corr_axis,3,05,0.3686068370310098,0.03
+Significance,2,corr_axis,4,0 05,0.3685214429084389,0.03
+Significance,2,corr_axis,5,no significant,0.36075902451744696,0.03
+Significance,2,corr_axis,6,was not,0.3557209685114814,0.03
+Significance,2,corr_axis,7,no,0.3225263633055822,0.03
+Significance,2,corr_axis,8,was significantly,0.2670572190977597,0.03
+Significance,2,corr_axis,9,a significant,0.26223924646125557,0.03
+Significance,2,corr_axis,10,non significant,0.23780747430903987,0.03
+Significance,2,corr_axis,11,non,0.2306346638122437,0.03
+Significance,2,corr_axis,12,significantly,0.229838010078703,0.03
+Significance,2,corr_axis,13,were not,0.2246715786601456,0.03
+Significance,2,corr_axis,14,did not,0.19980341823470646,0.03
+Significance,2,corr_axis,15,a non,0.19825075550388488,0.03
+Scope,2,tfidf,1,some,-0.4567257339849647,0.03
+Scope,2,tfidf,2,only,-0.44066203139269655,0.03
+Scope,2,tfidf,3,showed,0.41178076886953546,0.03
+Scope,2,tfidf,4,was,0.38817727901725035,0.03
+Scope,2,tfidf,5,all,-0.3766659343097115,0.03
+Scope,2,tfidf,6,following,0.3559739712339074,0.03
+Scope,2,tfidf,7,to,0.3255239673737747,0.03
+Scope,2,tfidf,8,found,0.3244163789552739,0.03
+Scope,2,tfidf,9,were,0.32094567303990396,0.03
+Scope,2,tfidf,10,had,0.30388709422801086,0.03
+Scope,2,tfidf,11,observed,0.28786928974904796,0.03
+Scope,2,tfidf,12,revealed,0.28029487854986107,0.03
+Scope,2,tfidf,13,most,-0.2740383717541183,0.03
+Scope,2,tfidf,14,greater,0.27217707734519647,0.03
+Scope,2,tfidf,15,certain,0.27020875825108026,0.03
+Scope,2,corr_axis,1,the,0.3028778808587931,0.03
+Scope,2,corr_axis,2,only,0.27760185370937873,0.03
+Scope,2,corr_axis,3,of,0.2724077143430446,0.03
+Scope,2,corr_axis,4,in,0.2684474005237144,0.03
+Scope,2,corr_axis,5,and,0.23992954109830042,0.03
+Scope,2,corr_axis,6,all,0.21926188243947672,0.03
+Scope,2,corr_axis,7,some,0.20782409106693325,0.03
+Scope,2,corr_axis,8,a,0.1687591982210706,0.03
+Scope,2,corr_axis,9,in the,0.16804923743585046,0.03
+Scope,2,corr_axis,10,of the,0.1633763135928897,0.03
+Scope,2,corr_axis,11,female,0.16003685182317826,0.03
+Scope,2,corr_axis,12,most,0.1597412361181424,0.03
+Scope,2,corr_axis,13,from,0.15375137823704027,0.03
+Scope,2,corr_axis,14,for,0.1462207306416707,0.03
+Scope,2,corr_axis,15,at,0.14220423247062663,0.03
+Causal wording,2,tfidf,1,with,-0.4844355920547141,0.03
+Causal wording,2,tfidf,2,associated,-0.46427264791150624,0.03
+Causal wording,2,tfidf,3,associated with,-0.4399914113554057,0.03
+Causal wording,2,tfidf,4,caused,-0.43569466156785314,0.03
+Causal wording,2,tfidf,5,showed,0.4297840007741418,0.03
+Causal wording,2,tfidf,6,linked,0.40469862970029896,0.03
+Causal wording,2,tfidf,7,greater,0.3173319633057673,0.03
+Causal wording,2,tfidf,8,found,0.297359381693283,0.03
+Causal wording,2,tfidf,9,related to,0.29142806921705705,0.03
+Causal wording,2,tfidf,10,linked with,0.29045520213649617,0.03
+Causal wording,2,tfidf,11,in association,-0.27567409008759586,0.03
+Causal wording,2,tfidf,12,rose,0.260552611479614,0.03
+Causal wording,2,tfidf,13,within,0.2588744913463408,0.03
+Causal wording,2,tfidf,14,elevated,0.2542436105092105,0.03
+Causal wording,2,tfidf,15,was linked,0.24747429457955658,0.03
+Causal wording,2,corr_axis,1,associated,0.5121868582958369,0.03
+Causal wording,2,corr_axis,2,associated with,0.5027342652264427,0.03
+Causal wording,2,corr_axis,3,with,0.34953379424622244,0.03
+Causal wording,2,corr_axis,4,association,0.26738191962957364,0.03
+Causal wording,2,corr_axis,5,be associated,0.24602814350061997,0.03
+Causal wording,2,corr_axis,6,is associated,0.21676608478379675,0.03
+Causal wording,2,corr_axis,7,correlated,0.20221202812331412,0.03
+Causal wording,2,corr_axis,8,effect,0.19875926913110528,0.03
+Causal wording,2,corr_axis,9,was associated,0.19029614376785572,0.03
+Causal wording,2,corr_axis,10,associations,0.1784208298386824,0.03
+Causal wording,2,corr_axis,11,association between,0.16683069109850085,0.03
+Causal wording,2,corr_axis,12,with the,0.16201695192133125,0.03
+Causal wording,2,corr_axis,13,not associated,0.1563814286006328,0.03
+Causal wording,2,corr_axis,14,correlated with,0.15533766745640187,0.03
+Causal wording,2,corr_axis,15,no effect,0.1536384105736727,0.03
+Certainty,2,tfidf,1,may,-0.8350533368042447,0.03
+Certainty,2,tfidf,2,appeared to,-0.7065185711621361,0.03
+Certainty,2,tfidf,3,appeared,-0.6941101141655032,0.03
+Certainty,2,tfidf,4,likely,-0.5482832693117844,0.03
+Certainty,2,tfidf,5,apparently,-0.3911179058572927,0.03
+Certainty,2,tfidf,6,seemed,0.30451328955833507,0.03
+Certainty,2,tfidf,7,appears,-0.2941855313043932,0.03
+Certainty,2,tfidf,8,showed,0.2767520985596204,0.03
+Certainty,2,tfidf,9,be,-0.26081162905279637,0.03
+Certainty,2,tfidf,10,appears to,-0.24910775074511693,0.03
+Certainty,2,tfidf,11,suggests,-0.24184663330351694,0.03
+Certainty,2,tfidf,12,indicated,0.23716163479329874,0.03
+Certainty,2,tfidf,13,suggested that,-0.23633671698203587,0.03
+Certainty,2,tfidf,14,appear to,-0.2356734446235765,0.03
+Certainty,2,tfidf,15,by,0.23441222484632035,0.03
+Certainty,2,corr_axis,1,appeared,0.44019246499723813,0.03
+Certainty,2,corr_axis,2,appeared to,0.43263772686762547,0.03
+Certainty,2,corr_axis,3,may,0.38054093941425793,0.03
+Certainty,2,corr_axis,4,be,0.32210709497961326,0.03
+Certainty,2,corr_axis,5,to be,0.267233090824947,0.03
+Certainty,2,corr_axis,6,may have,0.22283307163879804,0.03
+Certainty,2,corr_axis,7,may be,0.212778173798991,0.03
+Certainty,2,corr_axis,8,to,0.20575321934694013,0.03
+Certainty,2,corr_axis,9,have,0.17830245690635096,0.03
+Certainty,2,corr_axis,10,have been,0.17471312950955575,0.03
+Certainty,2,corr_axis,11,appear to,0.16978608414258006,0.03
+Certainty,2,corr_axis,12,likely,0.16921541122185307,0.03
+Certainty,2,corr_axis,13,be no,0.16265429634299497,0.03
+Certainty,2,corr_axis,14,there appeared,0.1576916611635307,0.03
+Certainty,2,corr_axis,15,may not,0.1572579504877195,0.03
+Attribution,2,tfidf,1,citation,-0.5119204084817452,0.03
+Attribution,2,tfidf,2,previous,-0.48642912784134956,0.03
+Attribution,2,tfidf,3,previous studies,-0.3440078697432702,0.03
+Attribution,2,tfidf,4,showed,0.29759067018641827,0.03
+Attribution,2,tfidf,5,studies citation,-0.2737000362572226,0.03
+Attribution,2,tfidf,6,citation reported,-0.26613437928822253,0.03
+Attribution,2,tfidf,7,studies,-0.26530791980621427,0.03
+Attribution,2,tfidf,8,reported that,-0.2615793504611122,0.03
+Attribution,2,tfidf,9,to,0.25284094131215173,0.03
+Attribution,2,tfidf,10,in,0.21988068004043274,0.03
+Attribution,2,tfidf,11,observed,0.19820094538951458,0.03
+Attribution,2,tfidf,12,of,0.1910644252441411,0.03
+Attribution,2,tfidf,13,with,0.190496712791626,0.03
+Attribution,2,tfidf,14,had,0.189891692939399,0.03
+Attribution,2,tfidf,15,was,0.18619621152658,0.03
+Attribution,2,corr_axis,1,citation,0.9000440960804383,0.03
+Attribution,2,corr_axis,2,previous,0.8955146341030611,0.03
+Attribution,2,corr_axis,3,previous studies,0.8918334709459461,0.03
+Attribution,2,corr_axis,4,studies citation,0.8867796299745476,0.03
+Attribution,2,corr_axis,5,citation reported,0.8861330536188374,0.03
+Attribution,2,corr_axis,6,reported that,0.8758637233992524,0.03
+Attribution,2,corr_axis,7,studies,0.8552626271988106,0.03
+Attribution,2,corr_axis,8,reported,0.8181460573502276,0.03
+Attribution,2,corr_axis,9,that,0.643342598771182,0.03
+Attribution,2,corr_axis,10,that in,0.31054917627728595,0.03
+Attribution,2,corr_axis,11,that the,0.3064059311223137,0.03
+Attribution,2,corr_axis,12,support this,0.18409438046389423,0.03
+Attribution,2,corr_axis,13,not support,0.18409438046389423,0.03
+Attribution,2,corr_axis,14,our own,0.1801223611435241,0.03
+Attribution,2,corr_axis,15,although our,0.1801223611435241,0.03
+context_vs_min,2,tfidf,1,in,0.617504524204246,0.03
+context_vs_min,2,tfidf,2,of,0.4528665621206329,0.03
+context_vs_min,2,tfidf,3,the,0.4296130303288373,0.03
+context_vs_min,2,tfidf,4,for,0.34729266065295467,0.03
+context_vs_min,2,tfidf,5,by,0.3170048079392756,0.03
+context_vs_min,2,tfidf,6,among,0.30562635260257714,0.03
+context_vs_min,2,tfidf,7,from,0.2843470697347424,0.03
+context_vs_min,2,tfidf,8,and,0.2775224571060618,0.03
+context_vs_min,2,tfidf,9,appeared,-0.2750333030747678,0.03
+context_vs_min,2,tfidf,10,appeared to,-0.26528913122695547,0.03
+context_vs_min,2,tfidf,11,associated with,-0.25060632829207397,0.03
+context_vs_min,2,tfidf,12,at,0.24474488258073837,0.03
+context_vs_min,2,tfidf,13,showed,0.23923850746191236,0.03
+context_vs_min,2,tfidf,14,associated,-0.23800173634443197,0.03
+context_vs_min,2,tfidf,15,may,-0.23227830115373482,0.03
+surface_vs_ctx,2,tfidf,1,the,-0.6268822794315955,0.03
+surface_vs_ctx,2,tfidf,2,in,-0.587900417031348,0.03
+surface_vs_ctx,2,tfidf,3,and,-0.5434960951173066,0.03
+surface_vs_ctx,2,tfidf,4,appeared to,-0.3328847864410245,0.03
+surface_vs_ctx,2,tfidf,5,showed,0.32840862237178586,0.03
+surface_vs_ctx,2,tfidf,6,of,-0.2935460001713027,0.03
+surface_vs_ctx,2,tfidf,7,from,-0.2778362323162541,0.03
+surface_vs_ctx,2,tfidf,8,with,-0.2650472575958736,0.03
+surface_vs_ctx,2,tfidf,9,linked,0.2606220507134974,0.03
+surface_vs_ctx,2,tfidf,10,the authors,-0.26010567214467645,0.03
+surface_vs_ctx,2,tfidf,11,authors,-0.25391875946654174,0.03
+surface_vs_ctx,2,tfidf,12,may,-0.2525392945023466,0.03
+surface_vs_ctx,2,tfidf,13,2,-0.2380665628499752,0.03
+surface_vs_ctx,2,tfidf,14,cells,-0.23645146566734557,0.03
+surface_vs_ctx,2,tfidf,15,1,-0.23634049685185377,0.03
+Number,3,tfidf,1,showed,0.4019254462512168,0.03
+Number,3,tfidf,2,3,-0.34833969223668126,0.03
+Number,3,tfidf,3,three,-0.333429905524639,0.03
+Number,3,tfidf,4,2,-0.33114111188460243,0.03
+Number,3,tfidf,5,70,-0.3122743956329006,0.03
+Number,3,tfidf,6,5,-0.3078080243152746,0.03
+Number,3,tfidf,7,8,-0.28903514936081565,0.03
+Number,3,tfidf,8,21,-0.2863750652104657,0.03
+Number,3,tfidf,9,observed,0.2836068461633743,0.03
+Number,3,tfidf,10,41,-0.2795854937274443,0.03
+Number,3,tfidf,11,4,-0.2786360508564031,0.03
+Number,3,tfidf,12,11,-0.2737542658488321,0.03
+Number,3,tfidf,13,found,0.2734170149094194,0.03
+Number,3,tfidf,14,was,0.2656463763339049,0.03
+Number,3,tfidf,15,6,-0.2649609430595802,0.03
+Number,3,corr_axis,1,the,0.21649418176637195,0.03
+Number,3,corr_axis,2,of,0.20362147967511132,0.03
+Number,3,corr_axis,3,in,0.20138781322503418,0.03
+Number,3,corr_axis,4,6,0.2011533619335961,0.03
+Number,3,corr_axis,5,3,0.19728543778006755,0.03
+Number,3,corr_axis,6,7,0.19640600430312063,0.03
+Number,3,corr_axis,7,4,0.1960470663285074,0.03
+Number,3,corr_axis,8,5,0.19084906216306427,0.03
+Number,3,corr_axis,9,and,0.18794492006828703,0.03
+Number,3,corr_axis,10,70,0.17430809229315367,0.03
+Number,3,corr_axis,11,9,0.17077498953284617,0.03
+Number,3,corr_axis,12,2,0.16068225174422202,0.03
+Number,3,corr_axis,13,patients,0.15737234897537122,0.03
+Number,3,corr_axis,14,8,0.15662840108461892,0.03
+Number,3,corr_axis,15,from,0.15505293721811306,0.03
+Direction,3,tfidf,1,showed,0.43935180001920615,0.03
+Direction,3,tfidf,2,was,0.4175659396232763,0.03
+Direction,3,tfidf,3,less,-0.40340883571921177,0.03
+Direction,3,tfidf,4,not,-0.3617593116839947,0.03
+Direction,3,tfidf,5,were,0.3276452179258963,0.03
+Direction,3,tfidf,6,least,-0.32606354422518796,0.03
+Direction,3,tfidf,7,to,0.3223289491806472,0.03
+Direction,3,tfidf,8,lower,-0.3156658451319808,0.03
+Direction,3,tfidf,9,following,0.3099788697042465,0.03
+Direction,3,tfidf,10,displayed,0.28107364555347164,0.03
+Direction,3,tfidf,11,lowest,-0.2790428344444981,0.03
+Direction,3,tfidf,12,is,0.2752889192367061,0.03
+Direction,3,tfidf,13,observed,0.27451618318685034,0.03
+Direction,3,tfidf,14,worse,-0.27284730474871816,0.03
+Direction,3,tfidf,15,within,0.2711676322804283,0.03
+Direction,3,corr_axis,1,less,0.19485207984834932,0.03
+Direction,3,corr_axis,2,more,0.1591475176954887,0.03
+Direction,3,corr_axis,3,lower,0.15879309438391886,0.03
+Direction,3,corr_axis,4,lowest,0.15300064692944676,0.03
+Direction,3,corr_axis,5,decreased,0.13714094224210305,0.03
+Direction,3,corr_axis,6,worse,0.13649019078929633,0.03
+Direction,3,corr_axis,7,the least,0.12632187256080774,0.03
+Direction,3,corr_axis,8,the lowest,0.12229849535835384,0.03
+Direction,3,corr_axis,9,was lower,0.10872059423560144,0.03
+Direction,3,corr_axis,10,least,0.10867599166854704,0.03
+Direction,3,corr_axis,11,not,0.10260455314010525,0.03
+Direction,3,corr_axis,12,low,0.10190382493264838,0.03
+Direction,3,corr_axis,13,showed,-0.10189506239603055,0.03
+Direction,3,corr_axis,14,negative,0.09859160350544256,0.03
+Direction,3,corr_axis,15,poorly,0.09850711360964017,0.03
+Significance,3,tfidf,1,not,-0.6604349348678508,0.03
+Significance,3,tfidf,2,not significantly,-0.5807470218242207,0.03
+Significance,3,tfidf,3,no significant,-0.4726539893598738,0.03
+Significance,3,tfidf,4,non significantly,-0.4149434379352247,0.03
+Significance,3,tfidf,5,05,-0.40270786852720586,0.03
+Significance,3,tfidf,6,non significant,-0.3722945956283682,0.03
+Significance,3,tfidf,7,0 05,-0.3461264435520921,0.03
+Significance,3,tfidf,8,non,-0.3344341648984182,0.03
+Significance,3,tfidf,9,a significant,-0.317399058903743,0.03
+Significance,3,tfidf,10,to,0.3128325775648834,0.03
+Significance,3,tfidf,11,showed,0.2880831975725211,0.03
+Significance,3,tfidf,12,was,0.28759999653229185,0.03
+Significance,3,tfidf,13,no,-0.2613550530854241,0.03
+Significance,3,tfidf,14,were,0.25282169411882743,0.03
+Significance,3,tfidf,15,not statistically,-0.24873238776559842,0.03
+Significance,3,corr_axis,1,not,0.5633826663478595,0.03
+Significance,3,corr_axis,2,not significantly,0.4958826131454664,0.03
+Significance,3,corr_axis,3,no significant,0.38175086509367034,0.03
+Significance,3,corr_axis,4,05,0.366850935232391,0.03
+Significance,3,corr_axis,5,0 05,0.3648086929699604,0.03
+Significance,3,corr_axis,6,was not,0.36340657840175145,0.03
+Significance,3,corr_axis,7,no,0.3335421743117215,0.03
+Significance,3,corr_axis,8,was significantly,0.2644891626511625,0.03
+Significance,3,corr_axis,9,a significant,0.2550686558248302,0.03
+Significance,3,corr_axis,10,non significant,0.2333340777015251,0.03
+Significance,3,corr_axis,11,non,0.22983940196015162,0.03
+Significance,3,corr_axis,12,were not,0.2268010768362582,0.03
+Significance,3,corr_axis,13,significantly,0.21494826101141024,0.03
+Significance,3,corr_axis,14,a non,0.20819764851784392,0.03
+Significance,3,corr_axis,15,did not,0.20658773784659823,0.03
+Scope,3,tfidf,1,some,-0.5035758342950056,0.03
+Scope,3,tfidf,2,showed,0.41213437373437456,0.03
+Scope,3,tfidf,3,was,0.4052466365063965,0.03
+Scope,3,tfidf,4,only,-0.38902657649035016,0.03
+Scope,3,tfidf,5,all,-0.3608773479595144,0.03
+Scope,3,tfidf,6,were,0.3299674158098469,0.03
+Scope,3,tfidf,7,found,0.3264004126015591,0.03
+Scope,3,tfidf,8,to,0.32181804684261534,0.03
+Scope,3,tfidf,9,following,0.30896244905407033,0.03
+Scope,3,tfidf,10,had,0.3067664468440421,0.03
+Scope,3,tfidf,11,observed,0.2715629615289624,0.03
+Scope,3,tfidf,12,female,-0.2647191037042603,0.03
+Scope,3,tfidf,13,revealed,0.26276447078029164,0.03
+Scope,3,tfidf,14,within,0.25786400418549343,0.03
+Scope,3,tfidf,15,every,0.2553987657047561,0.03
+Scope,3,corr_axis,1,the,0.2981907166839717,0.03
+Scope,3,corr_axis,2,of,0.2911361645997829,0.03
+Scope,3,corr_axis,3,only,0.2694286640920798,0.03
+Scope,3,corr_axis,4,in,0.2628154567079043,0.03
+Scope,3,corr_axis,5,and,0.24023990393618086,0.03
+Scope,3,corr_axis,6,some,0.22328186383516266,0.03
+Scope,3,corr_axis,7,all,0.21509541610310004,0.03
+Scope,3,corr_axis,8,of the,0.17257118567564184,0.03
+Scope,3,corr_axis,9,a,0.17093336708052098,0.03
+Scope,3,corr_axis,10,female,0.16921084718469603,0.03
+Scope,3,corr_axis,11,in the,0.1581653946947336,0.03
+Scope,3,corr_axis,12,for,0.15425943287554722,0.03
+Scope,3,corr_axis,13,iav mirna,0.14881772736085394,0.03
+Scope,3,corr_axis,14,screening strategy,0.14881772736085394,0.03
+Scope,3,corr_axis,15,using miranda,0.14881772736085394,0.03
+Causal wording,3,tfidf,1,associated,-0.47037663952140624,0.03
+Causal wording,3,tfidf,2,showed,0.4672138235625107,0.03
+Causal wording,3,tfidf,3,associated with,-0.45085455548106784,0.03
+Causal wording,3,tfidf,4,with,-0.42218163268319003,0.03
+Causal wording,3,tfidf,5,caused,-0.39715986718156276,0.03
+Causal wording,3,tfidf,6,linked,0.3920004845437622,0.03
+Causal wording,3,tfidf,7,found,0.3225008604523803,0.03
+Causal wording,3,tfidf,8,linked with,0.2956837720944557,0.03
+Causal wording,3,tfidf,9,greater,0.28862589032248215,0.03
+Causal wording,3,tfidf,10,within,0.26459662067323314,0.03
+Causal wording,3,tfidf,11,causal,-0.25777507878453093,0.03
+Causal wording,3,tfidf,12,correlated,-0.2574025823966805,0.03
+Causal wording,3,tfidf,13,in association,-0.25386147528857383,0.03
+Causal wording,3,tfidf,14,correlate,-0.23971142566115577,0.03
+Causal wording,3,tfidf,15,cause,-0.23396130061510112,0.03
+Causal wording,3,corr_axis,1,associated,0.4696578531102968,0.03
+Causal wording,3,corr_axis,2,associated with,0.4657456601889823,0.03
+Causal wording,3,corr_axis,3,with,0.33071111250400365,0.03
+Causal wording,3,corr_axis,4,association,0.276915536584343,0.03
+Causal wording,3,corr_axis,5,effect,0.22924833949888357,0.03
+Causal wording,3,corr_axis,6,be associated,0.2260193576630914,0.03
+Causal wording,3,corr_axis,7,correlated,0.21726968901793803,0.03
+Causal wording,3,corr_axis,8,was associated,0.18534775019750763,0.03
+Causal wording,3,corr_axis,9,is associated,0.18466825030196465,0.03
+Causal wording,3,corr_axis,10,effect of,0.18319740179573427,0.03
+Causal wording,3,corr_axis,11,associations,0.18146758076432984,0.03
+Causal wording,3,corr_axis,12,association between,0.17464811656934084,0.03
+Causal wording,3,corr_axis,13,causal,0.1715236585911514,0.03
+Causal wording,3,corr_axis,14,no effect,0.16787540234247708,0.03
+Causal wording,3,corr_axis,15,between,0.16008723322017465,0.03
+Certainty,3,tfidf,1,may,-0.8780749343302449,0.03
+Certainty,3,tfidf,2,appeared,-0.7001875254499376,0.03
+Certainty,3,tfidf,3,appeared to,-0.6662248912766647,0.03
+Certainty,3,tfidf,4,likely,-0.571419822043111,0.03
+Certainty,3,tfidf,5,apparently,-0.40892398463474283,0.03
+Certainty,3,tfidf,6,possibly,-0.3072814786124465,0.03
+Certainty,3,tfidf,7,seemed,0.28161701538508144,0.03
+Certainty,3,tfidf,8,by,0.28064877883076783,0.03
+Certainty,3,tfidf,9,showed,0.2739359757890621,0.03
+Certainty,3,tfidf,10,appear to,-0.2738527318994987,0.03
+Certainty,3,tfidf,11,appears,-0.27046830224513563,0.03
+Certainty,3,tfidf,12,be,-0.25991392365066435,0.03
+Certainty,3,tfidf,13,suggested that,-0.2431389348664233,0.03
+Certainty,3,tfidf,14,could,-0.23168830289582446,0.03
+Certainty,3,tfidf,15,to describe,-0.23150223202023784,0.03
+Certainty,3,corr_axis,1,appeared,0.42947523843321544,0.03
+Certainty,3,corr_axis,2,appeared to,0.4205066000943283,0.03
+Certainty,3,corr_axis,3,may,0.40626811080629843,0.03
+Certainty,3,corr_axis,4,be,0.31060346659097626,0.03
+Certainty,3,corr_axis,5,to be,0.24893691860008968,0.03
+Certainty,3,corr_axis,6,may have,0.23884196264283777,0.03
+Certainty,3,corr_axis,7,may be,0.21542469944448736,0.03
+Certainty,3,corr_axis,8,have been,0.2025560411466616,0.03
+Certainty,3,corr_axis,9,to,0.18403209107307245,0.03
+Certainty,3,corr_axis,10,likely,0.17791298576635617,0.03
+Certainty,3,corr_axis,11,have,0.173432626082099,0.03
+Certainty,3,corr_axis,12,appear,0.16520734885532273,0.03
+Certainty,3,corr_axis,13,appear to,0.16490843818246367,0.03
+Certainty,3,corr_axis,14,be no,0.16274570566277463,0.03
+Certainty,3,corr_axis,15,there appeared,0.15586583621215114,0.03
+Attribution,3,tfidf,1,citation,-0.5167217213725084,0.03
+Attribution,3,tfidf,2,previous,-0.4732797217712068,0.03
+Attribution,3,tfidf,3,previous studies,-0.34607043504416446,0.03
+Attribution,3,tfidf,4,showed,0.2830069499174638,0.03
+Attribution,3,tfidf,5,studies citation,-0.2812131990028064,0.03
+Attribution,3,tfidf,6,citation reported,-0.2669914319820586,0.03
+Attribution,3,tfidf,7,reported that,-0.25688467723407044,0.03
+Attribution,3,tfidf,8,studies,-0.24746928560880185,0.03
+Attribution,3,tfidf,9,in,0.24179101896431854,0.03
+Attribution,3,tfidf,10,to,0.23195915635413353,0.03
+Attribution,3,tfidf,11,observed,0.19296836134488266,0.03
+Attribution,3,tfidf,12,of,0.18975276984430137,0.03
+Attribution,3,tfidf,13,had,0.18860421901283994,0.03
+Attribution,3,tfidf,14,support this,-0.18692701997865244,0.03
+Attribution,3,tfidf,15,not support,-0.18605518092792567,0.03
+Attribution,3,corr_axis,1,citation,0.8976535626454657,0.03
+Attribution,3,corr_axis,2,previous studies,0.8910359562535701,0.03
+Attribution,3,corr_axis,3,previous,0.8900564147818021,0.03
+Attribution,3,corr_axis,4,studies citation,0.8861412287351478,0.03
+Attribution,3,corr_axis,5,citation reported,0.8836336704888569,0.03
+Attribution,3,corr_axis,6,reported that,0.8744227646213608,0.03
+Attribution,3,corr_axis,7,studies,0.8565793441561792,0.03
+Attribution,3,corr_axis,8,reported,0.8193141388499785,0.03
+Attribution,3,corr_axis,9,that,0.6484731152346004,0.03
+Attribution,3,corr_axis,10,that the,0.31527743874491754,0.03
+Attribution,3,corr_axis,11,that in,0.3034873360591337,0.03
+Attribution,3,corr_axis,12,support this,0.18125542700808192,0.03
+Attribution,3,corr_axis,13,not support,0.17735851081685453,0.03
+Attribution,3,corr_axis,14,although our,0.17232689030752035,0.03
+Attribution,3,corr_axis,15,our own,0.16852184622835614,0.03
+context_vs_min,3,tfidf,1,in,0.6066984877806942,0.03
+context_vs_min,3,tfidf,2,of,0.430391571247758,0.03
+context_vs_min,3,tfidf,3,the,0.42333822177925073,0.03
+context_vs_min,3,tfidf,4,by,0.3298745311239734,0.03
+context_vs_min,3,tfidf,5,for,0.3280376756768034,0.03
+context_vs_min,3,tfidf,6,among,0.28878746872286626,0.03
+context_vs_min,3,tfidf,7,and,0.2730030391490773,0.03
+context_vs_min,3,tfidf,8,from,0.27288918252062744,0.03
+context_vs_min,3,tfidf,9,appeared to,-0.26641198840191394,0.03
+context_vs_min,3,tfidf,10,appeared,-0.26014550490069593,0.03
+context_vs_min,3,tfidf,11,showed,0.2524077790416386,0.03
+context_vs_min,3,tfidf,12,may,-0.24746484807847774,0.03
+context_vs_min,3,tfidf,13,at,0.24489333661563303,0.03
+context_vs_min,3,tfidf,14,associated with,-0.24001490491377456,0.03
+context_vs_min,3,tfidf,15,associated,-0.23615616692199917,0.03
+surface_vs_ctx,3,tfidf,1,the,-0.6261378146763054,0.03
+surface_vs_ctx,3,tfidf,2,and,-0.5856239604459533,0.03
+surface_vs_ctx,3,tfidf,3,in,-0.5736104733626471,0.03
+surface_vs_ctx,3,tfidf,4,of,-0.3241762496496741,0.03
+surface_vs_ctx,3,tfidf,5,showed,0.3238266798526307,0.03
+surface_vs_ctx,3,tfidf,6,appeared to,-0.3186888934983902,0.03
+surface_vs_ctx,3,tfidf,7,may,-0.3095634447399168,0.03
+surface_vs_ctx,3,tfidf,8,with,-0.28460500389439986,0.03
+surface_vs_ctx,3,tfidf,9,the authors,-0.28382761771188814,0.03
+surface_vs_ctx,3,tfidf,10,authors,-0.27774695990492326,0.03
+surface_vs_ctx,3,tfidf,11,from,-0.2532349768853493,0.03
+surface_vs_ctx,3,tfidf,12,linked,0.24856232543483542,0.03
+surface_vs_ctx,3,tfidf,13,3,-0.24291490636234994,0.03
+surface_vs_ctx,3,tfidf,14,strain,-0.22911904049584714,0.03
+surface_vs_ctx,3,tfidf,15,cells,-0.22789746684731652,0.03
+Number,4,tfidf,1,showed,0.38639950697094994,0.03
+Number,4,tfidf,2,3,-0.34530695637421105,0.03
+Number,4,tfidf,3,21,-0.31462094478105374,0.03
+Number,4,tfidf,4,5,-0.31352100383964165,0.03
+Number,4,tfidf,5,three,-0.30709965464169164,0.03
+Number,4,tfidf,6,4,-0.30164301933198695,0.03
+Number,4,tfidf,7,41,-0.29982963887575603,0.03
+Number,4,tfidf,8,8,-0.2918932987636583,0.03
+Number,4,tfidf,9,2,-0.2823114467522604,0.03
+Number,4,tfidf,10,observed,0.2797161190599813,0.03
+Number,4,tfidf,11,found,0.27334989974223967,0.03
+Number,4,tfidf,12,6,-0.26939430321342756,0.03
+Number,4,tfidf,13,was,0.26751538787923634,0.03
+Number,4,tfidf,14,two,-0.2584347633600271,0.03
+Number,4,tfidf,15,78,-0.25636805334032026,0.03
+Number,4,corr_axis,1,the,0.21556690482179003,0.03
+Number,4,corr_axis,2,6,0.1972746167269011,0.03
+Number,4,corr_axis,3,of,0.19606832031551893,0.03
+Number,4,corr_axis,4,7,0.19515047475228942,0.03
+Number,4,corr_axis,5,in,0.19412863597565763,0.03
+Number,4,corr_axis,6,4,0.19136750574483302,0.03
+Number,4,corr_axis,7,8,0.1891608087292632,0.03
+Number,4,corr_axis,8,3,0.1819099762491909,0.03
+Number,4,corr_axis,9,and,0.17384781067808477,0.03
+Number,4,corr_axis,10,70,0.16566611309411403,0.03
+Number,4,corr_axis,11,2,0.16415203258239927,0.03
+Number,4,corr_axis,12,9,0.16060665720566458,0.03
+Number,4,corr_axis,13,28,0.1604037285097024,0.03
+Number,4,corr_axis,14,patients,0.15841387243793303,0.03
+Number,4,corr_axis,15,5,0.1581835136114144,0.03
+Direction,4,tfidf,1,showed,0.4772409267941304,0.03
+Direction,4,tfidf,2,less,-0.38618773406542045,0.03
+Direction,4,tfidf,3,was,0.3849143798614389,0.03
+Direction,4,tfidf,4,lower,-0.35822182627165455,0.03
+Direction,4,tfidf,5,following,0.32928168248724093,0.03
+Direction,4,tfidf,6,low,-0.3245900150853792,0.03
+Direction,4,tfidf,7,to,0.31551655572633674,0.03
+Direction,4,tfidf,8,lowest,-0.3114658859242684,0.03
+Direction,4,tfidf,9,observed,0.2903662965545114,0.03
+Direction,4,tfidf,10,poorly,-0.28698220331915564,0.03
+Direction,4,tfidf,11,not,-0.2737283708342967,0.03
+Direction,4,tfidf,12,least,-0.27228111080153006,0.03
+Direction,4,tfidf,13,rose,0.27041761884584214,0.03
+Direction,4,tfidf,14,found,0.26525761111608903,0.03
+Direction,4,tfidf,15,were,0.24970854833231013,0.03
+Direction,4,corr_axis,1,lower,0.20532297313844272,0.03
+Direction,4,corr_axis,2,less,0.18927417473959507,0.03
+Direction,4,corr_axis,3,lowest,0.15676114307173747,0.03
+Direction,4,corr_axis,4,more,0.1430809780697556,0.03
+Direction,4,corr_axis,5,poorly,0.13948122865625978,0.03
+Direction,4,corr_axis,6,worse,0.1313975022536352,0.03
+Direction,4,corr_axis,7,the lowest,0.12753790462135062,0.03
+Direction,4,corr_axis,8,low,0.12005101219441648,0.03
+Direction,4,corr_axis,9,decreased,0.11746543165701014,0.03
+Direction,4,corr_axis,10,the least,0.11551486737310915,0.03
+Direction,4,corr_axis,11,good,0.11073714291686956,0.03
+Direction,4,corr_axis,12,showed,-0.10970359462158026,0.03
+Direction,4,corr_axis,13,was lower,0.10963502138455548,0.03
+Direction,4,corr_axis,14,a lower,0.10050773500244956,0.03
+Direction,4,corr_axis,15,least,0.09907238700875315,0.03
+Significance,4,tfidf,1,not,-0.6355244373289194,0.03
+Significance,4,tfidf,2,not significantly,-0.5837922298252608,0.03
+Significance,4,tfidf,3,non significant,-0.4332028598534103,0.03
+Significance,4,tfidf,4,no significant,-0.3864687475634532,0.03
+Significance,4,tfidf,5,05,-0.3837683033275014,0.03
+Significance,4,tfidf,6,non significantly,-0.376440734617361,0.03
+Significance,4,tfidf,7,0 05,-0.34576138759509184,0.03
+Significance,4,tfidf,8,non,-0.3411409267859471,0.03
+Significance,4,tfidf,9,showed,0.30661153603788144,0.03
+Significance,4,tfidf,10,a significant,-0.3012289849260814,0.03
+Significance,4,tfidf,11,was,0.2953616083320441,0.03
+Significance,4,tfidf,12,to,0.2942891931829321,0.03
+Significance,4,tfidf,13,no,-0.2857176649066803,0.03
+Significance,4,tfidf,14,were,0.2609187932531714,0.03
+Significance,4,tfidf,15,greater,0.2417486652229349,0.03
+Significance,4,corr_axis,1,not,0.57120453377373,0.03
+Significance,4,corr_axis,2,not significantly,0.5038510858489941,0.03
+Significance,4,corr_axis,3,05,0.3563158707560001,0.03
+Significance,4,corr_axis,4,was not,0.3535507319979056,0.03
+Significance,4,corr_axis,5,no significant,0.3507697070765199,0.03
+Significance,4,corr_axis,6,0 05,0.3506692316021826,0.03
+Significance,4,corr_axis,7,no,0.31308301518967124,0.03
+Significance,4,corr_axis,8,was significantly,0.26717209846181056,0.03
+Significance,4,corr_axis,9,a significant,0.24739251051513098,0.03
+Significance,4,corr_axis,10,non significant,0.2459721443487661,0.03
+Significance,4,corr_axis,11,non,0.2375858067932413,0.03
+Significance,4,corr_axis,12,did not,0.21777364277785993,0.03
+Significance,4,corr_axis,13,were not,0.21520305272037393,0.03
+Significance,4,corr_axis,14,significantly,0.2140465131566505,0.03
+Significance,4,corr_axis,15,did,0.20952621794522946,0.03
+Scope,4,tfidf,1,showed,0.45894545705379425,0.03
+Scope,4,tfidf,2,some,-0.44218767939685527,0.03
+Scope,4,tfidf,3,only,-0.4336969572694029,0.03
+Scope,4,tfidf,4,was,0.3943161408585627,0.03
+Scope,4,tfidf,5,following,0.3781176135116584,0.03
+Scope,4,tfidf,6,all,-0.3561813247801347,0.03
+Scope,4,tfidf,7,were,0.33835835444115536,0.03
+Scope,4,tfidf,8,observed,0.33108677544768256,0.03
+Scope,4,tfidf,9,found,0.32703667648860685,0.03
+Scope,4,tfidf,10,to,0.3121738955001472,0.03
+Scope,4,tfidf,11,revealed,0.2731479394988631,0.03
+Scope,4,tfidf,12,every,0.273127116736828,0.03
+Scope,4,tfidf,13,most,-0.2704660823731429,0.03
+Scope,4,tfidf,14,had,0.2617568361008763,0.03
+Scope,4,tfidf,15,female,-0.25130023556029313,0.03
+Scope,4,corr_axis,1,the,0.29123509306178186,0.03
+Scope,4,corr_axis,2,of,0.27814951129487997,0.03
+Scope,4,corr_axis,3,in,0.25821107382875363,0.03
+Scope,4,corr_axis,4,only,0.253879816427923,0.03
+Scope,4,corr_axis,5,and,0.2324499144952233,0.03
+Scope,4,corr_axis,6,all,0.22542866956394575,0.03
+Scope,4,corr_axis,7,some,0.20796511051946232,0.03
+Scope,4,corr_axis,8,female,0.17716904633299677,0.03
+Scope,4,corr_axis,9,of the,0.1769557263120349,0.03
+Scope,4,corr_axis,10,a,0.1747606678841084,0.03
+Scope,4,corr_axis,11,the european,0.15592744214159812,0.03
+Scope,4,corr_axis,12,in the,0.15431401414411802,0.03
+Scope,4,corr_axis,13,from,0.1505906800456326,0.03
+Scope,4,corr_axis,14,most,0.14969025095489097,0.03
+Scope,4,corr_axis,15,miranda software,0.14836772307368007,0.03
+Causal wording,4,tfidf,1,with,-0.4898093819635389,0.03
+Causal wording,4,tfidf,2,associated,-0.4514810876076772,0.03
+Causal wording,4,tfidf,3,showed,0.4472222801256242,0.03
+Causal wording,4,tfidf,4,associated with,-0.42596348912673887,0.03
+Causal wording,4,tfidf,5,linked,0.40412191778865114,0.03
+Causal wording,4,tfidf,6,caused,-0.3612375342691989,0.03
+Causal wording,4,tfidf,7,found,0.3319384781997033,0.03
+Causal wording,4,tfidf,8,linked with,0.2916655225170834,0.03
+Causal wording,4,tfidf,9,greater,0.28773084373970215,0.03
+Causal wording,4,tfidf,10,within,0.27898657692973045,0.03
+Causal wording,4,tfidf,11,in association,-0.27294762113054244,0.03
+Causal wording,4,tfidf,12,positively associated,0.2499158573817886,0.03
+Causal wording,4,tfidf,13,rose,0.23233344174685847,0.03
+Causal wording,4,tfidf,14,correlated,-0.22739484517544734,0.03
+Causal wording,4,tfidf,15,related to,0.22317063513454885,0.03
+Causal wording,4,corr_axis,1,associated,0.4885022702797348,0.03
+Causal wording,4,corr_axis,2,associated with,0.4803132071913682,0.03
+Causal wording,4,corr_axis,3,with,0.3343834629939234,0.03
+Causal wording,4,corr_axis,4,be associated,0.24751157183546726,0.03
+Causal wording,4,corr_axis,5,association,0.23820268791999952,0.03
+Causal wording,4,corr_axis,6,effect,0.23067353558034295,0.03
+Causal wording,4,corr_axis,7,correlated,0.21861998116155273,0.03
+Causal wording,4,corr_axis,8,was associated,0.20605939745768245,0.03
+Causal wording,4,corr_axis,9,no effect,0.18833645753728534,0.03
+Causal wording,4,corr_axis,10,correlated with,0.1846420300141003,0.03
+Causal wording,4,corr_axis,11,is associated,0.1682757534220996,0.03
+Causal wording,4,corr_axis,12,effect of,0.1653688720533525,0.03
+Causal wording,4,corr_axis,13,not associated,0.15760730149885455,0.03
+Causal wording,4,corr_axis,14,associations,0.15022911075186024,0.03
+Causal wording,4,corr_axis,15,association between,0.1437897580725552,0.03
+Certainty,4,tfidf,1,may,-0.8696302580263284,0.03
+Certainty,4,tfidf,2,appeared to,-0.719725950173149,0.03
+Certainty,4,tfidf,3,appeared,-0.7124280627856836,0.03
+Certainty,4,tfidf,4,likely,-0.5804606012222085,0.03
+Certainty,4,tfidf,5,apparently,-0.422759847426834,0.03
+Certainty,4,tfidf,6,seemed,0.33166310570687474,0.03
+Certainty,4,tfidf,7,appear to,-0.2972279882306997,0.03
+Certainty,4,tfidf,8,suggested that,-0.29282781564591526,0.03
+Certainty,4,tfidf,9,showed,0.28872900505336613,0.03
+Certainty,4,tfidf,10,appears,-0.28757512575420807,0.03
+Certainty,4,tfidf,11,be,-0.2552314884796309,0.03
+Certainty,4,tfidf,12,by,0.25307071046962537,0.03
+Certainty,4,tfidf,13,found,0.2458179562094215,0.03
+Certainty,4,tfidf,14,to describe,-0.24399853289382503,0.03
+Certainty,4,tfidf,15,appear,-0.2419025439467854,0.03
+Certainty,4,corr_axis,1,appeared,0.42566875482982436,0.03
+Certainty,4,corr_axis,2,appeared to,0.41584741213760973,0.03
+Certainty,4,corr_axis,3,may,0.39984947920158415,0.03
+Certainty,4,corr_axis,4,be,0.33354927738107976,0.03
+Certainty,4,corr_axis,5,to be,0.25310466863339504,0.03
+Certainty,4,corr_axis,6,may be,0.2515486731618559,0.03
+Certainty,4,corr_axis,7,may have,0.2401426853624669,0.03
+Certainty,4,corr_axis,8,have been,0.2010368977379434,0.03
+Certainty,4,corr_axis,9,to,0.1890723548455291,0.03
+Certainty,4,corr_axis,10,have,0.17892881370960126,0.03
+Certainty,4,corr_axis,11,be no,0.17268272874412083,0.03
+Certainty,4,corr_axis,12,there appeared,0.16388493687360076,0.03
+Certainty,4,corr_axis,13,likely,0.15731439790606,0.03
+Certainty,4,corr_axis,14,appear to,0.1533658944058786,0.03
+Certainty,4,corr_axis,15,appear,0.148980283956387,0.03
+Attribution,4,tfidf,1,citation,-0.5409757712523613,0.03
+Attribution,4,tfidf,2,previous,-0.4699313315865517,0.03
+Attribution,4,tfidf,3,previous studies,-0.3264477919312357,0.03
+Attribution,4,tfidf,4,showed,0.2975216231168844,0.03
+Attribution,4,tfidf,5,studies citation,-0.2670164096182039,0.03
+Attribution,4,tfidf,6,citation reported,-0.26185927314510254,0.03
+Attribution,4,tfidf,7,reported that,-0.26020700011322934,0.03
+Attribution,4,tfidf,8,studies,-0.25229370371111576,0.03
+Attribution,4,tfidf,9,to,0.22523946929155816,0.03
+Attribution,4,tfidf,10,in,0.212117007456237,0.03
+Attribution,4,tfidf,11,reported,-0.20867297276628607,0.03
+Attribution,4,tfidf,12,of,0.20527818700195574,0.03
+Attribution,4,tfidf,13,observed,0.197142534169377,0.03
+Attribution,4,tfidf,14,had,0.18287521158458542,0.03
+Attribution,4,tfidf,15,support this,-0.17391167711520109,0.03
+Attribution,4,corr_axis,1,citation,0.9000440093572081,0.03
+Attribution,4,corr_axis,2,previous,0.889908912932839,0.03
+Attribution,4,corr_axis,3,previous studies,0.8870688936218656,0.03
+Attribution,4,corr_axis,4,studies citation,0.8837904043588812,0.03
+Attribution,4,corr_axis,5,citation reported,0.8822801728655436,0.03
+Attribution,4,corr_axis,6,reported that,0.8721099933544286,0.03
+Attribution,4,corr_axis,7,studies,0.8570469074257661,0.03
+Attribution,4,corr_axis,8,reported,0.8223844140412855,0.03
+Attribution,4,corr_axis,9,that,0.6417865618149692,0.03
+Attribution,4,corr_axis,10,that the,0.3084232905908923,0.03
+Attribution,4,corr_axis,11,that in,0.30768788659653595,0.03
+Attribution,4,corr_axis,12,support this,0.18453085274085942,0.03
+Attribution,4,corr_axis,13,not support,0.18070183506619988,0.03
+Attribution,4,corr_axis,14,although our,0.1752179975507095,0.03
+Attribution,4,corr_axis,15,our own,0.17128626207777625,0.03
+context_vs_min,4,tfidf,1,in,0.5932213797885627,0.03
+context_vs_min,4,tfidf,2,of,0.44011287220397266,0.03
+context_vs_min,4,tfidf,3,the,0.39656005759012947,0.03
+context_vs_min,4,tfidf,4,for,0.3457002060973968,0.03
+context_vs_min,4,tfidf,5,by,0.31818957997840813,0.03
+context_vs_min,4,tfidf,6,among,0.2878555728583176,0.03
+context_vs_min,4,tfidf,7,and,0.28070714021056,0.03
+context_vs_min,4,tfidf,8,appeared to,-0.2762187033394542,0.03
+context_vs_min,4,tfidf,9,at,0.26528646636080666,0.03
+context_vs_min,4,tfidf,10,appeared,-0.2651319756637292,0.03
+context_vs_min,4,tfidf,11,from,0.26224239869428023,0.03
+context_vs_min,4,tfidf,12,showed,0.24757691122072167,0.03
+context_vs_min,4,tfidf,13,associated with,-0.24288790131065546,0.03
+context_vs_min,4,tfidf,14,as,0.24003169019668072,0.03
+context_vs_min,4,tfidf,15,across,0.23639540013412852,0.03
+surface_vs_ctx,4,tfidf,1,the,-0.6421564685301234,0.03
+surface_vs_ctx,4,tfidf,2,and,-0.6064845862869901,0.03
+surface_vs_ctx,4,tfidf,3,in,-0.5639150691751751,0.03
+surface_vs_ctx,4,tfidf,4,showed,0.33154641428701564,0.03
+surface_vs_ctx,4,tfidf,5,appeared to,-0.32855029886609455,0.03
+surface_vs_ctx,4,tfidf,6,of,-0.30507070666729075,0.03
+surface_vs_ctx,4,tfidf,7,with,-0.28508386676451536,0.03
+surface_vs_ctx,4,tfidf,8,the authors,-0.2722203058818506,0.03
+surface_vs_ctx,4,tfidf,9,authors,-0.26722179942689017,0.03
+surface_vs_ctx,4,tfidf,10,linked,0.26645904533633424,0.03
+surface_vs_ctx,4,tfidf,11,from,-0.26507330151242053,0.03
+surface_vs_ctx,4,tfidf,12,may,-0.2574589292097442,0.03
+surface_vs_ctx,4,tfidf,13,not significantly,-0.2446951607082372,0.03
+surface_vs_ctx,4,tfidf,14,2,-0.23805269991858963,0.03
+surface_vs_ctx,4,tfidf,15,strain,-0.22838559227614055,0.03

@@ -1,0 +1,23 @@
+{
+  "n_groups": 5748,
+  "n_pairs": 16795,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_cos99": 2970,
+  "n_cos99_pos": 1596,
+  "n_cos99_neg": 1374,
+  "n_cos97": 6625,
+  "raw_cache": "/home/ubuntu/data/factual_geometry/harrier_cache/microsoft__harrier-oss-v1-0.6b__e3b0c44298fc.npz",
+  "prompted_cache": "/home/ubuntu/data/factual_geometry/harrier_cache/microsoft__harrier-oss-v1-0.6b__ba57b1f68ed4.npz",
+  "collision_raw": "/home/ubuntu/data/factual_geometry/embeddings.npy",
+  "collision_prompted": "/home/ubuntu/FactTrace-Prod/experiments/factual_geometry/cache/harrier_step2",
+  "geneig_gamma": 0.1,
+  "selection_rank": 32,
+  "n_style_groups": 2498,
+  "n_prompted_cos99": 2687
+}

@@ -1,0 +1,109 @@
+slice,subset,method,axis,n_pos,n_neg,roc_auc,separable_rate
+Number,all,tfidf_diff,energy/Number/r32,1148,1246,0.9698295870828463,0.9636591478696742
+Number,all,linear_axis,energy/Number/r32,1148,1246,0.9076501249993009,0.8583959899749374
+Number,all,product/linf/r4,energy/Number/r32,1148,1246,0.8006296105726478,0.681704260651629
+Number,all,surface_diff,energy/Number/r32,1148,1246,0.7456833994217035,0.6416040100250626
+Number,trigger_present,tfidf_diff,energy/Number/r32,185,196,0.9539161610590182,0.9937888198757764
+Number,trigger_present,linear_axis,energy/Number/r32,185,196,0.8627688913403199,0.9006211180124224
+Number,trigger_present,product/linf/r4,energy/Number/r32,185,196,0.7764754550468836,0.7763975155279503
+Number,trigger_present,surface_diff,energy/Number/r32,185,196,0.7088527302813017,0.7142857142857143
+Number,trigger_absent,tfidf_diff,energy/Number/r32,573,621,0.9704889653292416,0.9720930232558139
+Number,trigger_absent,linear_axis,energy/Number/r32,573,621,0.9163455890825191,0.8930232558139535
+Number,trigger_absent,product/linf/r4,energy/Number/r32,573,621,0.7994171423111404,0.7302325581395349
+Number,trigger_absent,surface_diff,energy/Number/r32,573,621,0.7696166460109096,0.7023255813953488
+Direction,all,tfidf_diff,energy/Direction/r16,936,1082,0.9134541328972937,0.875
+Direction,all,linear_axis,energy/Direction/r16,936,1082,0.9725520166832551,0.9548192771084337
+Direction,all,product/linf/r4,energy/Direction/r16,936,1082,0.9625298197386922,0.9352409638554217
+Direction,all,surface_diff,energy/Direction/r16,936,1082,0.8179949286696052,0.7319277108433735
+Direction,trigger_present,tfidf_diff,energy/Direction/r16,248,272,0.9154560009487666,0.95
+Direction,trigger_present,linear_axis,energy/Direction/r16,248,272,0.9806985294117647,0.96
+Direction,trigger_present,product/linf/r4,energy/Direction/r16,248,272,0.9761029411764706,0.955
+Direction,trigger_present,surface_diff,energy/Direction/r16,248,272,0.7773363377609108,0.755
+Direction,trigger_absent,tfidf_diff,energy/Direction/r16,305,368,0.8955140769779045,0.8634538152610441
+Direction,trigger_absent,linear_axis,energy/Direction/r16,305,368,0.96928011404134,0.9598393574297188
+Direction,trigger_absent,product/linf/r4,energy/Direction/r16,305,368,0.9600766215253029,0.9518072289156626
+Direction,trigger_absent,surface_diff,energy/Direction/r16,305,368,0.8304882394868139,0.7710843373493976
+Significance,all,tfidf_diff,energy/Significance/r16,1303,1235,0.9742326179697428,0.9669239250275634
+Significance,all,linear_axis,energy/Significance/r16,1303,1235,0.9661485019000066,0.9459757442116868
+Significance,all,product/linf/r4,energy/Significance/r16,1303,1235,0.9580755714778415,0.9316427783902976
+Significance,all,surface_diff,energy/Significance/r16,1303,1235,0.6718392001019137,0.5644983461962514
+Significance,trigger_present,tfidf_diff,energy/Significance/r16,471,561,0.9608259439656966,0.958128078817734
+Significance,trigger_present,linear_axis,energy/Significance/r16,471,561,0.9661621838467099,0.9482758620689655
+Significance,trigger_present,product/linf/r4,energy/Significance/r16,471,561,0.9574046951341818,0.9334975369458128
+Significance,trigger_present,surface_diff,energy/Significance/r16,471,561,0.7191169847595476,0.6625615763546798
+Significance,trigger_absent,tfidf_diff,energy/Significance/r16,67,65,0.8886337543053962,0.8928571428571429
+Significance,trigger_absent,linear_axis,energy/Significance/r16,67,65,0.8296211251435132,0.8035714285714286
+Significance,trigger_absent,product/linf/r4,energy/Significance/r16,67,65,0.8087256027554535,0.75
+Significance,trigger_absent,surface_diff,energy/Significance/r16,67,65,0.6032146957520091,0.5
+Scope,all,tfidf_diff,energy/Scope/r16,1196,1266,0.9264088562718277,0.9137115839243499
+Scope,all,linear_axis,energy/Scope/r16,1196,1266,0.6972511055810046,0.5390070921985816
+Scope,all,product/linf/r4,energy/Scope/r16,1196,1266,0.6511733424210243,0.4787234042553192
+Scope,all,surface_diff,energy/Scope/r16,1196,1266,0.8213713959644312,0.7742316784869976
+Scope,trigger_present,tfidf_diff,energy/Scope/r16,334,335,0.9148449369916882,0.9413919413919414
+Scope,trigger_present,linear_axis,energy/Scope/r16,334,335,0.7658325140763249,0.7106227106227107
+Scope,trigger_present,product/linf/r4,energy/Scope/r16,334,335,0.7502279024041469,0.6556776556776557
+Scope,trigger_present,surface_diff,energy/Scope/r16,334,335,0.770024130842792,0.7985347985347986
+Scope,trigger_absent,tfidf_diff,energy/Scope/r16,368,402,0.9295641358425265,0.9108910891089109
+Scope,trigger_absent,linear_axis,energy/Scope/r16,368,402,0.7134030932295047,0.6270627062706271
+Scope,trigger_absent,product/linf/r4,energy/Scope/r16,368,402,0.6303401470906338,0.5082508250825083
+Scope,trigger_absent,surface_diff,energy/Scope/r16,368,402,0.8376054510058404,0.8250825082508251
+Causal wording,all,tfidf_diff,geneig/Causal wording/r1,1289,1258,0.9480309726054261,0.9414414414414415
+Causal wording,all,linear_axis,geneig/Causal wording/r1,1289,1258,0.9349867596798642,0.9234234234234234
+Causal wording,all,product/linf/r4,geneig/Causal wording/r1,1289,1258,0.8709078037102498,0.8400900900900901
+Causal wording,all,surface_diff,geneig/Causal wording/r1,1289,1258,0.6763910353103982,0.581081081081081
+Causal wording,trigger_present,tfidf_diff,geneig/Causal wording/r1,530,596,0.9378339875902242,0.9406175771971497
+Causal wording,trigger_present,linear_axis,geneig/Causal wording/r1,530,596,0.9304989236418894,0.9358669833729216
+Causal wording,trigger_present,product/linf/r4,geneig/Causal wording/r1,530,596,0.8593199949347854,0.8408551068883611
+Causal wording,trigger_present,surface_diff,geneig/Causal wording/r1,530,596,0.6986513866025073,0.6294536817102138
+Causal wording,trigger_absent,tfidf_diff,geneig/Causal wording/r1,102,101,0.8834206950106775,0.8641975308641975
+Causal wording,trigger_absent,linear_axis,geneig/Causal wording/r1,102,101,0.841681226946224,0.8395061728395061
+Causal wording,trigger_absent,product/linf/r4,geneig/Causal wording/r1,102,101,0.861289070083479,0.8518518518518519
+Causal wording,trigger_absent,surface_diff,geneig/Causal wording/r1,102,101,0.5267909143855563,0.4691358024691358
+Certainty,all,tfidf_diff,geneig/Certainty/r1,1208,1236,0.9837618412310594,0.9736842105263158
+Certainty,all,linear_axis,geneig/Certainty/r1,1208,1236,0.9403658726076427,0.9342105263157895
+Certainty,all,product/linf/r4,geneig/Certainty/r1,1208,1236,0.8473532705373026,0.7763157894736842
+Certainty,all,surface_diff,geneig/Certainty/r1,1208,1236,0.8153799374182902,0.7583732057416268
+Certainty,trigger_present,tfidf_diff,geneig/Certainty/r1,155,202,0.9888534014691792,0.9852941176470589
+Certainty,trigger_present,linear_axis,geneig/Certainty/r1,155,202,0.9139572021718301,0.9044117647058824
+Certainty,trigger_present,product/linf/r4,geneig/Certainty/r1,155,202,0.7516129032258064,0.7352941176470589
+Certainty,trigger_present,surface_diff,geneig/Certainty/r1,155,202,0.8473011817310764,0.8235294117647058
+Certainty,trigger_absent,tfidf_diff,geneig/Certainty/r1,169,164,0.917556645980661,0.8620689655172413
+Certainty,trigger_absent,linear_axis,geneig/Certainty/r1,169,164,0.8387213162072449,0.8620689655172413
+Certainty,trigger_absent,product/linf/r4,geneig/Certainty/r1,169,164,0.7667051522586231,0.7241379310344828
+Certainty,trigger_absent,surface_diff,geneig/Certainty/r1,169,164,0.8376028286910088,0.7844827586206896
+Attribution,all,tfidf_diff,energy/Attribution/r2,1166,1226,0.9996544284918811,1.0
+Attribution,all,linear_axis,energy/Attribution/r2,1166,1226,0.9993039602215016,1.0
+Attribution,all,product/linf/r4,energy/Attribution/r2,1166,1226,0.9948066338536959,0.9938195302843016
+Attribution,all,surface_diff,energy/Attribution/r2,1166,1226,0.9087306472960078,0.8974042027194067
+Attribution,trigger_present,tfidf_diff,energy/Attribution/r2,649,843,0.9998629152981043,1.0
+Attribution,trigger_present,linear_axis,energy/Attribution/r2,649,843,0.9987570987028132,1.0
+Attribution,trigger_present,product/linf/r4,energy/Attribution/r2,649,843,0.9931238313529164,0.9908925318761385
+Attribution,trigger_present,surface_diff,energy/Attribution/r2,649,843,0.9077401678282311,0.930783242258652
+Attribution,trigger_absent,tfidf_diff,energy/Attribution/r2,8,8,1.0,1.0
+Attribution,trigger_absent,linear_axis,energy/Attribution/r2,8,8,1.0,1.0
+Attribution,trigger_absent,product/linf/r4,energy/Attribution/r2,8,8,0.984375,1.0
+Attribution,trigger_absent,surface_diff,energy/Attribution/r2,8,8,0.828125,0.8571428571428571
+context_vs_min,all,tfidf_diff,geneig/Certainty/r1,2926,2926,0.9988059301924107,0.9986329460013671
+context_vs_min,all,linear_axis,geneig/Certainty/r1,2926,2926,0.5190991600046534,0.5252904989747095
+context_vs_min,all,product/linf/r4,geneig/Certainty/r1,2926,2926,0.7537337019925069,0.7593984962406015
+context_vs_min,all,surface_diff,geneig/Certainty/r1,2926,2926,0.8568798183864558,0.8485987696514012
+context_vs_min,trigger_present,tfidf_diff,geneig/Certainty/r1,681,681,0.9970372670405662,0.9955947136563876
+context_vs_min,trigger_present,linear_axis,geneig/Certainty/r1,681,681,0.58456618818745,0.5859030837004405
+context_vs_min,trigger_present,product/linf/r4,geneig/Certainty/r1,681,681,0.6551909280858028,0.6666666666666666
+context_vs_min,trigger_present,surface_diff,geneig/Certainty/r1,681,681,0.7860945616384302,0.7914831130690162
+context_vs_min,trigger_absent,tfidf_diff,geneig/Certainty/r1,51,51,0.9919261822376009,0.9803921568627451
+context_vs_min,trigger_absent,linear_axis,geneig/Certainty/r1,51,51,0.6155324875048058,0.5686274509803921
+context_vs_min,trigger_absent,product/linf/r4,geneig/Certainty/r1,51,51,0.8189158016147635,0.8627450980392157
+context_vs_min,trigger_absent,surface_diff,geneig/Certainty/r1,51,51,0.8881199538638985,0.9215686274509803
+surface_vs_ctx,all,tfidf_diff,energy/Number/r32,2969,2969,0.9979886468017272,0.9973054900639946
+surface_vs_ctx,all,linear_axis,energy/Number/r32,2969,2969,0.9946646389019759,0.9969686763219939
+surface_vs_ctx,all,product/linf/r4,energy/Number/r32,2969,2969,0.9785261670471372,0.984506567867969
+surface_vs_ctx,all,surface_diff,energy/Number/r32,2969,2969,0.7133573251203267,0.725496800269451
+surface_vs_ctx,trigger_present,tfidf_diff,energy/Number/r32,1120,1120,0.9976139987244897,0.9973214285714286
+surface_vs_ctx,trigger_present,linear_axis,energy/Number/r32,1120,1120,0.9950199298469388,0.9973214285714286
+surface_vs_ctx,trigger_present,product/linf/r4,energy/Number/r32,1120,1120,0.9801913265306123,0.9839285714285714
+surface_vs_ctx,trigger_present,surface_diff,energy/Number/r32,1120,1120,0.7246053890306122,0.7348214285714286
+surface_vs_ctx,trigger_absent,tfidf_diff,energy/Number/r32,76,76,0.9826869806094183,0.9868421052631579
+surface_vs_ctx,trigger_absent,linear_axis,energy/Number/r32,76,76,0.9603531855955678,0.9868421052631579
+surface_vs_ctx,trigger_absent,product/linf/r4,energy/Number/r32,76,76,0.9636426592797784,0.9605263157894737
+surface_vs_ctx,trigger_absent,surface_diff,energy/Number/r32,76,76,0.7290512465373962,0.7763157894736842
